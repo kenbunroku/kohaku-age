@@ -1,0 +1,1916 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>平均44歳の紅白に、44歳がいない</title>
+<meta name="description" content="2026年のNHK紅白歌合戦で35〜44歳の出演者が史上初のゼロに。平均年齢は過去最高の43.9歳、中央値は34歳。全77回・のべ3,696組のデータとヒットチャート59年分から、出演者の年齢構造の変化をたどる。">
+<link rel="canonical" href="https://kenbunroku.github.io/kohaku-age/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="平均44歳の紅白に、44歳がいない">
+<meta property="og:description" content="35〜44歳は史上初のゼロ。77回の出演者の年齢をたどる。">
+<meta property="og:url" content="https://kenbunroku.github.io/kohaku-age/">
+<meta name="twitter:card" content="summary">
+<meta name="claude:search" content="NHK紅白歌合戦の全77回、のべ3,696組の年齢を並べ、出演者の年齢がどう動いてきたかをたどる記事。2026年に35〜44歳の出演者がゼロになったことを起点に、中央値、年齢の幅、生まれた年代、ヒットチャート59年分、ほかの年末音楽番組と比べる。年や年齢の区切りを動かしたり、歌手名で検索したりできる。赤が紅白、青がヒットチャート。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* 色：紅、白、墨、灰。藍はヒットチャートだけに使う */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151515);--ink:light-dark(#171717,#f1f1f1);--sub:light-dark(#5e5e5e,#b3b3b3);--line:light-dark(#dcdcdc,#3b3b3b);--soft:light-dark(#efefef,#262626);--k:light-dark(#c8203a,#ea4757);--c:light-dark(#1f4f96,#7eaaf0);--none:light-dark(#bfbfbf,#6b6b6b);--en:light-dark(#6d0d1c,#f4d3d7);--jn:light-dark(#e3929d,#8a3440);--ot:var(--k);--wa:light-dark(#8f1226,#7d1222);--shiro:light-dark(#fff,#e6e2de);--jigasuri:light-dark(#e9e6e3,#151515);--maku:light-dark(#c8203a,#c62a3d);
+--min:"Shippori Mincho B1","Hiragino Mincho ProN","Noto Serif CJK JP",serif;--got:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans CJK JP",sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.95 var(--got);overflow-x:clip;line-break:strict;text-wrap:pretty;--gut:max(28px,calc((100vw - 1184px)/2))}
+.nw{white-space:nowrap}
+p{margin:0 0 1.3em}a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+i.q{font-style:normal}
+
+/* 冒頭：丈が年齢の幕。1組が1枚、35〜44歳は10枚分の空き */
+.hero{--u:calc(100vw/58);--ex:0px;background:var(--jigasuri);--rh:62px;--H:clamp(640px,100svh,1000px);--y:calc((var(--H) - var(--rh) - 40px)/89);position:relative;height:var(--H);overflow:hidden}
+#tsuna{position:absolute;inset:0 0 auto;width:100%;height:var(--rh);overflow:visible}
+.obi{position:absolute;z-index:1;inset:26px 0 auto;font-size:14px;line-height:34px;color:#fff}
+.obi span{position:absolute;left:calc(var(--u)*1.1);white-space:nowrap}.obi span:nth-child(2){left:calc(var(--u)*30.5 + var(--ex)/2);transform:translateX(-50%);color:var(--ink)}.obi span:nth-child(3){left:calc(var(--u)*36.1 + var(--ex))}
+.maku{position:absolute;inset:var(--rh) 0 0 calc(var(--u)*.5)}
+.maku div{position:absolute;top:0;left:calc(var(--u)*var(--i));width:var(--u);height:calc(var(--y)*var(--a) + 22px)}
+.maku div:not(.e)::before{content:"";position:absolute;inset:-1px calc(var(--u)*-.23) 22px calc(var(--u)*.77);background:var(--shiro)}
+.maku b{position:absolute;inset:-1px 23% 22px;background:var(--maku);color:#fff;writing-mode:vertical-rl;font-weight:500;font-size:clamp(11px,calc(var(--u)*.47),17px);line-height:calc(var(--u)*.54);padding-top:9px;white-space:nowrap;letter-spacing:.03em;overflow:hidden}
+.maku small{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:12px;line-height:18px;font-weight:700}
+.maku div.r{left:calc(var(--u)*var(--i) + var(--ex))}.maku .la{line-height:calc(var(--u)*.54 - 3px)}.maku div:hover b{background:#171717}.maku.gl div:hover b{background:none}
+#nuno{position:absolute;inset:calc(var(--rh) - 1px) 0 0;width:100%;height:calc(100% - var(--rh) + 1px);pointer-events:none}.maku.gl b{background:none;transform-origin:0 0}.maku.gl div::before{display:none}.maku small{transition:opacity .2s}.maku small.mada{opacity:0;transition:none}
+h1{position:absolute;margin:0;top:calc(var(--rh) + 26px);left:calc(var(--u)*25.42);width:calc(var(--u)*10.16 + var(--ex));writing-mode:vertical-rl;font:800 min(calc(var(--u)*3.8),calc((var(--H) - 130px)/9.4))/1.2 var(--min);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;letter-spacing:.03em}
+h1 span{display:block}h1,h2{font-feature-settings:"vpal"}
+h1 .q,h2 .q,.ten .q{display:inline-block;writing-mode:horizontal-tb;width:1em;line-height:1;letter-spacing:-.05em;text-indent:-.05em;text-align:center;white-space:nowrap}h1 .q{position:relative;top:-.045em;height:.92em;line-height:.92em;letter-spacing:-.07em;text-indent:-.12em}
+.lead{position:absolute;left:var(--gut);width:calc(var(--u)*24.6 - var(--gut));max-width:640px;bottom:32px}.lead p{margin:0}.lead .d{font-size:clamp(16px,1.18vw,21px);line-height:1.95}.lead .by{margin-top:14px;font-size:13px;line-height:1.75;color:var(--sub)}
+
+.meibo{display:none}.meibo ol{list-style:none;margin:10px 0 0;padding:0;columns:2;column-gap:24px;font-size:14px;line-height:1.5}.meibo li{display:flex;gap:10px;padding:4px 0;break-inside:avoid}.meibo li span{width:2.2em;font-weight:700;flex:none}
+
+/* 節：左に縦の見出し、右に本文と図 */
+section{display:grid;grid-template-columns:88px minmax(0,1040px);gap:0 56px;padding:0 var(--gut);margin-top:112px}section.turn{margin-top:216px;position:relative}.watari{position:absolute;top:-134px;left:0;width:100%;height:60px}#wari{margin-top:14px}.key .mr{width:14px;height:14px;border-radius:50%;border:3px solid var(--ink);box-sizing:border-box}.key .mr.f{background:var(--ink)}
+@media(min-width:1240px){#p1{width:calc(100% + var(--gut) - 28px)}}@media(min-width:1000px){.fure{display:none}}
+.c{grid-column:2}
+h2{grid-column:1;justify-self:start;align-self:start;position:sticky;top:28px;margin:4px 0 0;writing-mode:vertical-rl;font:800 40px/1.3 var(--min);letter-spacing:.06em;white-space:nowrap}
+.t{max-width:660px}
+figure{margin:44px 0 48px}figcaption,.note{font-size:14px;line-height:1.7;color:var(--sub);margin:0}.ft{font-weight:700;font-size:20px;line-height:1.5;margin:0 0 2px;text-wrap:balance;word-break:auto-phrase}.src{font-size:13px;line-height:1.6;color:var(--sub);margin:12px 0 0}
+h3{margin:0 0 4px;font-size:17px;text-wrap:balance;font-weight:700;line-height:1.5}
+svg,canvas{display:block;width:100%}svg{overflow:visible}svg text{font-family:inherit;fill:var(--ink)}svg text,svg path{pointer-events:none}
+.num{font-family:var(--min);font-weight:800;line-height:1.15}
+.kt,.ct{font-weight:700;display:inline-block;white-space:nowrap}.kt::before,.ct::before{content:"";display:inline-block;width:.42em;height:1em;margin-right:.35em;vertical-align:-.12em;background:var(--k)}.ct::before{background:var(--c)}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;margin:6px 0 16px}.key i{display:inline-block;width:8px;height:16px;margin-right:6px;vertical-align:-3px}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);font-size:14px;line-height:1.5;padding:7px 11px;max-width:270px;opacity:0;left:0;top:0;transition:opacity .06s ease-out}
+
+/* つまみとボタン */
+.ctl{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;margin:20px 0 6px}.ctl output{font-size:clamp(30px,4.4vw,44px);font-variant-numeric:tabular-nums}.ctl input{flex:1 1 220px}
+input[type=range]{-webkit-appearance:none;appearance:none;height:44px;margin:0;background:linear-gradient(var(--ink),var(--ink)) center/100% 2px no-repeat;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:34px;background:var(--ink);border:0;border-radius:0;transition:background-color .15s ease}input[type=range]:active::-webkit-slider-thumb{background:var(--k)}input[type=range]:active::-moz-range-thumb{background:var(--k)}input[type=range]::-moz-range-thumb{width:14px;height:34px;background:var(--ink);border:0;border-radius:0}
+.ctl button,.pick button{min-height:44px;padding:0 18px;border:0;background:var(--ink);color:var(--bg);font-weight:700;border-radius:0;cursor:pointer}.ctl button,.pick button{transition:scale .15s ease-out,background-color .15s ease}.ctl button:active,.pick button:active{scale:.97}@media(hover:hover) and (pointer:fine){.ctl button:hover,.pick button:hover{background:var(--k);color:#fff}}#play{min-width:calc(6.9em + 36px)}#ps.iri rect{animation:iri .18s ease-out backwards;animation-delay:calc(var(--d)*1ms)}@keyframes iri{from{opacity:0}}
+
+/* 空いた10席 */
+.ten{display:grid;grid-template-columns:repeat(10,1fr);margin:30px 0 8px;border-top:4px solid var(--ink)}
+.ten>div{min-height:292px;padding-top:6px;text-align:center;border-left:1px solid var(--line);line-height:1.4}.ten>div:last-child{border-right:1px solid var(--line)}
+.ten .a{display:block;font-size:14px;color:var(--sub)}.ten [role] .a{font-weight:700;color:var(--ink)}
+.ten .v{display:inline-block;writing-mode:vertical-rl;text-align:left;margin-top:8px;white-space:nowrap}.ten b{font:800 23px/1.4 var(--min);letter-spacing:.06em}.ten small{font-size:12.5px;color:var(--sub);margin-top:12px}.ten small .q{margin-block:2px}
+
+/* 77回分の図版 */
+#p1{height:680px}.pl2{display:grid;grid-template-columns:30px 21fr 56fr;margin-top:30px}.pl2 .cc{grid-column:1/3;padding-right:62px}.pl2 .cp{grid-column:3;margin-left:-30px}#p2{height:470px}
+.caps{display:grid;grid-template-columns:1fr 1fr;gap:24px 56px;margin-top:22px;max-width:760px}.caps p,.side p,.cc p{margin:0;font-size:15px;line-height:1.85}
+.side{margin-top:72px}.side>div:first-child{max-width:660px;margin-bottom:18px}.side .src{font-size:13px;line-height:1.6;margin-top:12px}#p3{height:236px}#p4{height:500px}
+
+/* 組と割合 */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px 56px}.pair p{margin:0 0 4px;font-weight:700;font-size:16px}
+.band{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin-top:10px}.band>div{border-top:2px solid var(--k);padding:12px 0 0;line-height:1.7;font-size:15px;overflow:hidden}.band.live>div{height:var(--h0)}.band.live>div+div{height:var(--h1)}@media(min-width:561px){.band.live>div,.band.live>div+div{height:max(var(--h0),var(--h1))}}.band>div+div{border-color:var(--c)}.band .num{font-size:28px;display:block}.maku.gl{-webkit-user-select:none;user-select:none}.mei,.hoka,.chuo{transition:opacity .15s ease-out}.saisei .mei{opacity:0;transition:none}.saisei .hoka{opacity:.35}.saisei .chuo{opacity:0}.nin{opacity:0;font-family:var(--min)}.saisei .nin{opacity:1;transition:opacity .15s ease-out}.saisei #duo{pointer-events:none}
+ol.songs{list-style:none;margin:14px 0 10px;padding:0}.songs li{display:grid;grid-template-columns:72px 1fr auto;gap:12px;align-items:baseline;border-top:1px solid var(--line);padding:9px 0;line-height:1.5}.songs .num{font-size:22px;white-space:nowrap}.songs small{display:block;font-size:14px;color:var(--sub)}
+.hb{--bw:66%}.hb h4{margin:18px 0 6px;font-size:15px;font-weight:700}.hb div{display:grid;grid-template-columns:112px 1fr;align-items:center;margin:3px 0;font-size:15px;line-height:1.3}.hb div>span:last-child{display:flex;align-items:center;gap:10px}.hb i{display:block;height:22px;flex:none}.hb b{white-space:nowrap}
+.dm{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;align-items:start;margin-top:20px}.dm .g{display:grid;grid-template-columns:minmax(0,1fr) repeat(4,58px);gap:3px;font-size:15px;line-height:1.35;align-items:center}.dm .g+.g{margin-top:32px}.dm .gt{grid-column:1/-1;font-weight:700;font-size:17px;padding-bottom:4px}.dm .h{font-size:13px;color:var(--sub);text-align:center}.dm .nm{padding:3px 4px 3px 0;font-weight:500;text-wrap:balance;word-break:auto-phrase}.dm .x{height:28px;display:flex;align-items:center;justify-content:center;color:var(--sub);border:1px solid var(--line)}.dm .x::before{content:"−"}.dm .o{background:var(--none);border-color:transparent}.dm .o::before{content:""}.dm .o.r{background:var(--k)}
+.seki{margin:26px 0 34px}.seki .v span{display:block}.seki .v{font-size:15px;line-height:1.55;font-weight:500;letter-spacing:.04em}.seki>div{min-height:216px}
+.gt2{display:grid;grid-template-columns:minmax(112px,190px) repeat(11,minmax(0,1fr));gap:5px 0;align-items:center;font-size:14px;line-height:1.3}.gt2 .h{font-size:13px;color:var(--sub);text-align:center}.gt2 .h s{display:none;text-decoration:none}.gt2 .h.z{color:var(--ink);font-weight:700}.gt2 .n{font-weight:500;padding-right:6px}.gt2 .x{height:20px;position:relative;border-left:1px solid var(--line)}.gt2 .on::before{content:"";position:absolute;inset:0 0 0 -1px;background:var(--q)}.gt2 .out::before{content:"";position:absolute;left:calc(50% - 2px);top:2px;width:4px;height:16px;background:var(--p)}.gt2 .z{background:var(--soft)}
+.seat{display:grid;grid-template-columns:repeat(4,1fr);gap:20px 32px;margin-top:18px}.seat p{margin:0;font-weight:700;font-size:16px}
+.old{margin-top:14px}.old .r{display:grid;grid-template-columns:290px 1fr 84px;gap:0 16px;align-items:center;border-top:1px solid var(--line);padding:7px 0;line-height:1.4;font-size:15px}.old small{display:block;font-size:13px;color:var(--sub)}.old .tr{position:relative;height:22px}.old .tr i{position:absolute;top:3px;width:4px;height:16px;margin-left:-2px;background:var(--none)}.old .tr i.l{background:var(--k);width:8px;height:22px;top:0;margin-left:-8px}.old .tr u{position:absolute;top:9px;height:4px;background:var(--k)}.old .w1{text-align:right;font-weight:700;white-space:nowrap}.old .ax{border:0;font-size:13px;color:var(--sub);padding:0}.old .ax .tr span{position:absolute;transform:translateX(-50%)}.old .ax .tr .z{right:0;transform:none;color:var(--ink);font-weight:700}.old .btm{border-top:1px solid var(--line)}.kosa{display:flex;flex-wrap:wrap;gap:0 10px;margin:4px 0 0;font-size:13px;color:var(--sub)}.kosa span{display:inline-flex;align-items:center;gap:4px}.kosa i{width:14px;height:10px;background:var(--k)}
+.avg{position:relative}#avg{overflow:hidden}.two .nw{display:inline-block}.two{display:flex;margin-top:-1px}.two>div{border-right:2px solid var(--ink);padding:8px 16px 0 0;width:calc(24.667% + 1px);text-align:right}.two>div+div{border-right:0;border-left:2px solid var(--ink);margin-left:calc(13.333% - 2px);padding:8px 0 0 16px;width:auto;text-align:left}.two b{font-size:15px;display:block;font-weight:700}.two .num{font-size:64px;line-height:1.1;display:block}.two>div>span:last-child{font-size:14px;line-height:1.6;display:block;color:var(--sub)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.5}th,td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:right}th:first-child,td:first-child{text-align:left}
+.sum{margin:0 0 36px}.sum td{text-align:left;font-size:15px;line-height:1.7;text-wrap:balance;word-break:auto-phrase;padding:13px 16px 13px 0;vertical-align:top;width:27%}.sum td:nth-child(2){font-weight:700}.sum td:last-child{width:auto;padding-right:0}.sum caption{text-align:left;font-weight:700;font-size:18px;padding:0 0 8px;border-bottom:2px solid var(--ink)}
+.pick form{display:flex;gap:8px;flex-wrap:wrap}.pick input{flex:1 1 200px;height:48px;font-size:17px;padding:0 14px;border:2px solid var(--ink);border-radius:0;background:var(--bg)}.pick .r{margin:18px 0 0;font-size:16px;min-height:4em}.pick .r button{min-height:40px;padding:0 12px;margin:0 6px 6px 0;font-size:15px}
+.m h3{margin:30px 0 6px;font-size:18px}.m p,.m li{font-size:14px;line-height:1.85}#tb{font-size:14px}.m ul{padding-left:1.2em;margin:0 0 1.3em}details{border-top:2px solid var(--ink);padding:14px 0;margin-top:32px}summary{cursor:pointer;font-weight:700;min-height:32px}footer{height:110px}
+
+/* 五つの年、折りたたみ */
+.lead .su{font-weight:700;font-size:clamp(17px,1.45vw,25px);line-height:1.5;margin-bottom:12px}.itsu{display:grid;grid-template-columns:repeat(5,1fr);gap:24px 28px;margin-top:22px}.itsu p{margin:0;line-height:1.4;font-size:15px;display:flex;align-items:baseline;gap:8px;white-space:nowrap}.itsu .num{font-size:27px}.itsu svg{margin:6px 0 4px}.itsu .nn{display:block;font-size:14px}
+.sm{border-bottom:3px solid var(--ink);font-weight:700}.more{margin:32px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.more figure{margin:20px 0 24px}
+.key .mr.z{width:10px;height:10px;border:0;background:var(--none);vertical-align:0}#conv{margin-bottom:12px}@media(min-width:760px){#conv{display:grid;grid-template-rows:repeat(8,auto);grid-auto-flow:column;column-gap:56px;--bw:46%}}.sw{display:inline-block;width:9px;height:15px;background:var(--ink);margin:0 4px 0 2px;vertical-align:-2px}@media(max-width:860px){.itsu{grid-template-columns:1fr 1fr;gap:26px 20px}.itsu>div:last-child{grid-column:1/-1}}
+
+/* 文章に合わせて動く図 */
+#sD .st,#sM .st{--sh:580px}.isu.dr .zero{opacity:0!important}
+.sc{display:grid;grid-template-columns:minmax(0,1fr) 292px;gap:0 48px;margin:34px 0 64px}.st{position:sticky;--sh:740px;top:max(16px,calc((100svh - var(--sh))/2));height:min(calc(100svh - 32px),var(--sh));display:flex;flex-direction:column}.st>*{flex:none}.st .cv{flex:1 1 0;min-height:0;position:relative}.st .cv>canvas,.st .cv>svg{position:absolute;inset:0;width:100%;height:100%}.st .src{margin:8px 0 0;font-size:12.5px}.st figure{margin:0}
+.yy{font-size:clamp(30px,3.4vw,46px);margin:0 0 8px;font-variant-numeric:tabular-nums}.yl{display:flex;justify-content:space-between;align-items:baseline}.nk{margin:0;font-weight:900;font-size:26px;color:var(--k)}
+.sp{padding-bottom:28svh}.srcm{display:none}.gy .pk{opacity:1;paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}.gy.un .pk,#sedai.kuro .pk{opacity:0}.more #p1{width:100%}#kA{margin:0 0 4px}.s:first-child{min-height:88svh}.s{min-height:58svh;display:flex;align-items:center}.s>div{border-top:3px solid var(--line);padding-top:14px;transition:border-color .25s ease}.s h3{word-break:keep-all;overflow-wrap:anywhere;font-size:21px;line-height:1.5;margin:0 0 8px}.s p{margin:0;font-size:17px;line-height:1.9;color:var(--sub);transition:color .25s ease}.s.on>div{border-color:var(--ink)}.s.on p{color:var(--ink)}
+b.m{padding:1px 6px;font-weight:700;color:#fff;-webkit-box-decoration-break:clone;box-decoration-break:clone}b.m.k{background:var(--maku)}b.m.i{background:var(--ink);color:var(--bg)}b.m.c{background:var(--c);color:var(--bg)}b.m.e{background:var(--en);color:var(--bg)}b.m.j{background:var(--jn);color:var(--ink)}
+#sedai .gy{transition:opacity .35s ease}#sedai .gy.un{opacity:.2}#sedai.kuro .g0,#sedai.kuro .g2{opacity:.3}.kazu .nin{opacity:1}.kazu .chuo{opacity:0}#back{position:absolute;right:0;bottom:6px;background:var(--ink);color:var(--bg);border:0;padding:9px 14px;font:700 14px/1.3 inherit;font-family:inherit;cursor:pointer;visibility:hidden}#back.on{visibility:visible}#msl.ani #mc rect{transition:width .9s cubic-bezier(.45,0,.2,1)}.mp{opacity:0;transition:opacity .25s ease}.mp.on{opacity:1;transition-delay:.35s}#msl:not(.ani) .mp.on{transition:none}
+.isu{overflow:hidden;border-top:3px solid var(--ink)}.isu .cols{position:absolute;inset:0;display:grid;grid-template-columns:repeat(10,1fr)}.isu .cols span{border-left:1px solid var(--line);text-align:center;font-size:14px;line-height:24px;color:var(--sub)}.isu .cols span:last-child{border-right:1px solid var(--line)}
+.isu>b{position:absolute;left:0;top:0;width:var(--bw);height:var(--ch);writing-mode:vertical-rl;line-height:var(--bw);font-size:15px;font-weight:700;padding-top:7px;white-space:nowrap;overflow:hidden;color:#fff;background:var(--maku);opacity:0;pointer-events:none;letter-spacing:.02em}.isu>b.la{line-height:calc(var(--bw) - 3px);letter-spacing:0;font-size:14px}.isu>b.e{background:var(--en);color:var(--bg)}.isu>b.j{background:var(--jn);color:var(--ink)}.isu>b.in,.isu>b.ou,.isu>b.up{opacity:1;pointer-events:auto}.isu.ani>b{transition:transform .75s cubic-bezier(.45,0,.2,1),opacity .5s ease}
+.isu>b.ou,.isu>b.fou{background:var(--line);color:var(--sub)}.isu .cols{z-index:0}.shelf{position:absolute;left:0;right:0;top:var(--sy);margin:0;border-top:1px dashed var(--sub);background:var(--bg);font-size:13px;line-height:26px;color:var(--sub);opacity:0;transition:opacity .3s ease}.isu.sh .shelf{opacity:1}.isu>b.up,.isu>b.fup{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 2px var(--k)}b.m.w{color:var(--ink);box-shadow:inset 0 0 0 2px var(--k)}.shelf i{display:inline-block;width:11px;height:11px;background:var(--line);margin-right:5px;vertical-align:-1px}.shelf i.w{background:none;box-shadow:inset 0 0 0 2px var(--k);margin-left:16px}.isu.dr>b,.isu.dr .shelf{opacity:0!important;pointer-events:none}.zero{position:absolute;inset:20% 0 auto;text-align:center;margin:0;font-size:clamp(56px,9vw,104px);color:var(--k);opacity:0;transition:opacity .4s ease}.isu.nil .zero{opacity:1}.door{position:absolute;inset:26px 0 0;background:var(--bg);padding:14px 0 0;opacity:0;pointer-events:none;transition:opacity .4s ease;display:flex;flex-direction:column}.door p{margin:0 0 6px;font-weight:700;font-size:16px}.door div{flex:0 1 76px;display:grid;grid-template-columns:92px 1fr auto;align-items:center;border-top:1px solid var(--line);font-size:17px}.door b{font-size:clamp(18px,2.2vw,26px)}.door div span:last-child{color:var(--k);font-weight:700}.isu.dr .door{opacity:1}
+.led{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:15px;line-height:1.7;border-top:1px solid var(--line);padding-top:8px;min-height:36px}.led b{font-size:18px}
+#na35{position:relative;margin-top:18px}#na35 .g{display:grid;align-items:end;border-bottom:2px solid var(--ink);min-height:270px}#na35 .g>div{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;min-height:270px}#na35 .z{background:var(--soft)}#na35 .g b{writing-mode:vertical-rl;background:var(--ink);color:var(--bg);font-size:14px;line-height:22px;width:22px;padding:6px 0;font-weight:700;white-space:nowrap}#na35 .g b.la{line-height:20px}#na35 .none7{position:absolute;right:0;top:66px;margin:0;text-align:center;font-weight:700;font-size:15px;line-height:1.6}#na35 .none7 .num{display:block;font-size:44px;color:var(--k)}#na35 .ax{position:relative;height:28px;font-size:13px}#na35 .ax span{position:absolute;top:5px;transform:translateX(-50%)}#na35 .ax span:first-child{transform:none;margin-left:-10px}#na35 .ax span:last-child{transform:none;left:auto!important;right:0;font-weight:700}
+#un35 h4{margin:18px 0 4px;font-size:16px}.u{display:grid;grid-template-columns:104px 1fr 116px;gap:0 14px;align-items:center;border-top:1px solid var(--line);padding:9px 0;font-size:15px;line-height:1.4}.sq{display:flex;flex-wrap:wrap;gap:3px}.sq i{width:17px;height:17px;background:var(--none)}.sq i.g{background:var(--k)}.u .n{text-align:right;white-space:nowrap}.u .n b{font-size:19px;margin-left:4px}.u.hot .n b{color:var(--k)}
+@media(min-width:1000px){#sB .ctl{margin:4px 0}#sB .st .note{font-size:13px}#sB .band{margin-top:6px}#sB .band .num{font-size:22px;line-height:1.3}#sB .band>div{padding-top:6px;font-size:14px;line-height:1.55}}
+@media(max-width:999px){.sc{display:block;margin:24px 0 40px}.st{top:0;height:min(62svh,var(--mh,590px));background:var(--bg);z-index:3;padding-top:10px;border-bottom:2px solid var(--ink)}.st .src{display:none}.srcm{display:block;font-size:12.5px;margin:0}.yy{font-size:27px;margin:0 0 4px}.nk{font-size:22px}.s{min-height:56svh;align-items:flex-start;padding-top:26px}.s:first-child{min-height:54svh}.sp{padding-bottom:4svh}.s>div{border:0;padding:0}.s h3{font-size:19px}.s p{font-size:16.5px;line-height:1.85}.s>div{max-width:620px}.st .key{margin:2px 0 8px;font-size:13px}.led{font-size:14px;gap:0 14px;padding:5px 0 7px;min-height:32px}.isu>b{padding-top:4px}.shelf{font-size:12px;line-height:20px}
+#sB .st{--mh:400px}#sD .st{--mh:470px}.led .pc{display:none}#sB .st .note,#sB .band,#sB #play{display:none}#sB .ctl{margin:0;gap:10px}#sB .ctl output{font-size:30px}#sB .ft{display:none}#na35 .g b{font-size:12.5px;width:14px;line-height:14px;padding:4px 0}#na35 .g b.la{line-height:13px}.u{grid-template-columns:88px 1fr;gap:4px 10px}.u .n{grid-column:2;text-align:left}.sq i{width:14px;height:14px}}
+@media(max-height:520px) and (min-width:640px) and (max-width:999px){.sc{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0 28px}.st,#sB .st,#sD .st{height:100svh;padding-top:6px;border-bottom:0}.s,.s:first-child{min-height:88svh;align-items:center;padding-top:0}.yy{font-size:22px;margin:0}.st .key{margin:0 0 4px}}
+@media(prefers-reduced-motion:reduce){.isu.ani>b,#msl.ani #mc rect,.mp,.zero,.shelf,.door,#sedai .gy,.s>div,.s p{transition:none}}
+@media print{.st{position:static}.s{min-height:0}}
+@media(max-width:1239px){section{grid-template-columns:64px minmax(0,1040px);gap:0 40px}.dm{gap:0 36px}.dm .g{grid-template-columns:minmax(0,1fr) repeat(4,46px)}}
+@media(max-width:1139px){
+.seki{display:block;border-top-width:4px}.seki>div{display:flex;gap:14px;min-height:0;padding:7px 0;text-align:left;border:0!important;border-bottom:1px solid var(--line)!important;line-height:1.6}.seki .a{flex:none;width:1.6em;font-size:15px;line-height:1.55}.seki .v span{display:block}.seki .v{writing-mode:horizontal-tb;white-space:normal;margin:0;letter-spacing:0}.seki .v span{display:inline}.seki .v span:not(:last-child)::after{content:"、"}
+}
+@media(max-width:999px){
+.maku small{display:none}.maku div.m small{display:block;left:-10px;right:-10px;font-size:12px}.maku div.m:first-child small{left:0;right:auto}.maku div.m:last-child small{left:auto;right:0}.maku div.r1 small{left:auto!important;right:calc(100% + 1px)!important}.maku b{inset:-1px calc(var(--u)/2 - 1px) 22px 1px}.maku div:not(.e)::before{inset:-1px -1px 22px calc(var(--u)/2 + 1px)}
+.pl2{display:block}.pl2 .cc{padding:0;margin-bottom:20px;max-width:660px}.pl2 .cp{margin-left:0}
+.maku b{font-size:0}.meibo{display:block;border-top:1px solid var(--line);margin-top:20px;padding:12px 0 0}
+section{grid-template-columns:44px minmax(0,1fr);gap:0 28px;padding:0 20px;margin-top:100px}section.turn{margin-top:190px}.watari{top:-120px}h2{font-size:33px}
+.pair,.dm{grid-template-columns:1fr}.dm{max-width:520px;gap:32px}#p1{height:480px}#p2{height:400px}
+.seat{grid-template-columns:1fr 1fr;gap:20px}
+.old .r{grid-template-columns:1fr auto;gap:0 10px}.old .tr{grid-column:1/-1;grid-row:2;margin:4px 0 2px}.old .ax .w1,.old .ax>:first-child{display:none}.old .ax .tr{grid-row:1}
+.hero{--rh:56px;--H:620px;height:auto;overflow:clip visible}.maku{height:560px;bottom:auto}.obi{inset:21px 0 auto;font-size:12px;line-height:32px}.obi b{font-size:12px}
+h1{top:calc(var(--rh) + 24px);font-size:min(calc((var(--u)*10 + var(--ex))*.36),44px);letter-spacing:.03em}
+.lead{position:static;width:auto;max-width:660px;padding:614px 20px 0}
+}
+@media(max-width:699px){
+section{display:block;margin-top:92px}section.turn{margin-top:170px}.watari{top:-112px}
+h2{font-feature-settings:"palt";position:static;writing-mode:horizontal-tb;white-space:normal;font-size:31px;letter-spacing:.02em;line-height:1.35;margin:0 0 18px;text-wrap:balance}h2 .q{display:inline;letter-spacing:0;text-indent:0}
+
+.obi span:nth-child(2){white-space:normal;width:5em;text-align:center;line-height:1.35;top:4px}
+.caps{grid-template-columns:1fr;gap:18px}.pl2{display:block}.pl2 .cc{padding:0;margin-bottom:20px}.pl2 .cp{margin-left:0}#p1{height:410px}#p2{height:350px}#p3{height:210px}#p4{height:460px}
+.two{gap:20px;margin-top:16px}.two>div,.two>div+div{width:50%;margin:0;padding:0;border:0;text-align:left}.two .num{font-size:52px}
+}
+@media(max-width:560px){
+body{font-size:16.5px}.ft{font-size:18px}
+.band{grid-template-columns:1fr}.band>div{padding-bottom:14px}.hb{--bw:42%}.hb div{grid-template-columns:96px 1fr}
+.gt2{grid-template-columns:104px repeat(11,minmax(0,1fr));font-size:13px}.gt2 .h b{display:none}.gt2 .h s{display:inline}
+.pick input{flex:1 0 100%}.pick form button{flex:1}
+.ten b{font-size:19px}.ten:not(.seki)>div{min-height:268px}.ten small{font-size:12px}
+.sum tr{display:block;border-bottom:1px solid var(--line);padding:12px 0}.sum td{display:block;width:auto!important;border:0;padding:0!important}.sum td:first-child{color:var(--sub)}.sum td{text-wrap:pretty}
+}
+@media(prefers-reduced-motion:reduce){.ctl button,.pick button{transition-property:background-color}.ctl button:active,.pick button:active{scale:1}#ps.iri rect{animation:none}}
+</style>
+</head>
+<body>
+<header class="hero" id="hero">
+<svg id="tsuna" aria-hidden="true"></svg>
+<div class="obi" aria-hidden="true"><span>34歳以下 <b>25組</b></span><span>35〜44歳 <b>0組</b></span><span>45歳以上 <b>22組</b></span></div>
+<div class="maku" id="maku" role="img" aria-label="2026年紅白の出演47組を年齢順に吊った幕。34歳以下25組、35〜44歳0組、45〜54歳5組、55歳以上17組"></div>
+<h1 aria-label="平均44歳の紅白に、44歳がいない"><span>平均<i class="q">44</i>歳の紅白に、</span><span><i class="q">44</i>歳がいない</span></h1>
+<div class="lead"><p class="su">35〜44歳は史上初のゼロ。<br>77回の出演者の年齢をたどる</p><p class="d">今年（<span class="nw">2026年</span>）の紅白歌合戦<span class="nw">47組</span>に、<span class="nw">35〜44歳</span>の組がない（グループはメンバーの平均年齢）。ジャーナリストの松谷創一郎氏が<a href="https://news.yahoo.co.jp/expert/articles/6aaf27bdc5d25797501fa250d78690a4061c04b3">記事</a>で伝えた。全<span class="nw">77回</span>をさかのぼると、出演者の平均年齢は初回（<span class="nw">1951年</span>）の<span class="nw">39歳</span>から<span class="nw">1970年代</span>前半に<span class="nw">27歳</span>前後まで下がり、<span class="nw">2026年</span>は過去最高の<span class="nw">43.9歳</span>になった。だが、その<span class="nw">44歳</span>前後の組は一つもない。</p>
+<p class="by">幕の1枚が出演者1組、全47組。幕の長さ（丈）は年齢で、グループはメンバーの平均。<span class="fure">触れると名前が表示される。</span><br>データ収集、集計、文：Claude（2026年12月26日時点の発表による）</p>
+<details class="meibo"><summary>47組の名前と年齢</summary><ol id="meibo"></ol></details></div>
+</header>
+
+<section><h2>空白の年</h2><div class="c"><div class="t">
+<p>きっかけは、松谷氏が<span class="nw">2026年</span>12月26日に公開した<a href="https://news.yahoo.co.jp/expert/articles/6aaf27bdc5d25797501fa250d78690a4061c04b3">「『紅白歌合戦』から中年が消えていく」</a>（Yahoo!ニュース エキスパート）だった。<span class="nw">35〜44歳</span>の出演者が史上はじめてゼロになったことに加え、旧ジャニーズと演歌・歌謡の歌手がこの年代から減ったこと、米津玄師のように売れていても出演しない歌手がいることは、松谷氏がすでに指摘している。</p>
+<p>この記事では問いを<span class="nw">77回</span>分に広げた。紅白に出演する歌手はもともと何歳くらいだったのか。その年齢はいつ、どう動いてきたのか。</p>
+<p>若い出演者の年齢は<span class="nw">60年</span>以上ほぼ20代のままで、年上の出演者の年齢が上昇した。若い組とベテランのあいだの出演者は<span class="nw">2000年代</span>にも少なくなっており、<span class="nw">35〜44歳</span>は<span class="nw">2010年代</span>に一度戻ったあと、<span class="nw">2020年代</span>に再び減って<span class="nw">2026年</span>はゼロになった。<span class="nw">2020年</span>からの<span class="nw">7年</span>間、前の年に出演して翌年<span class="nw">35歳</span>になった組で、続けて出演した組は一組もない。</p></div>
+<div class="w"><figure><p class="ft"><span class="nw">10歳</span>幅の年齢層に入る出演組数</p><p class="note">つまみで年齢層をずらすと、<span class="nw">77回</span>分の棒グラフが描き直される</p>
+<div class="ctl"><output class="num" id="wo" for="wr" style="min-width:5.4em"><span class="nw">35〜44歳</span></output><input id="wr" type="range" min="25" max="50" value="35" aria-label="年齢層の下限"></div>
+<p id="wt" style="margin:0 0 6px;font-weight:700" aria-live="polite"></p>
+<svg id="strip" height="218" role="img" aria-label="選んだ年齢層の出演組数の推移"></svg><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></div>
+<div class="t">
+<p>年齢の区切りを少し動かしても、<span class="nw">2026年</span>の少なさは変わらない。<span class="nw">34〜43歳</span>なら<span class="nw">2組</span>、<span class="nw">36〜45歳</span>なら<span class="nw">1組</span>で、どちらも過去のどの年より少ない。</p>
+<p>グループはメンバーの平均年齢で<span class="nw">1組</span>と数えている。個人で見ると、<span class="nw">35〜44歳</span>は少なくとも5人いる。</p>
+<div class="ten" role="list"><div aria-hidden=true><span class="a">35</span></div><div aria-hidden=true><span class="a">36</span></div><div role=listitem><span class="a">37</span><span class="v"><b>田辺由明</b><small>マカロニえんぴつ　平均<i class="q">34</i>歳</small></span></div><div role=listitem><span class="a">38</span><span class="v"><b>サカイ<i class="q">Jr.</i></b><small>モナキ　平均<i class="q">34</i>歳</small></span></div><div role=listitem><span class="a">39</span><span class="v"><b>じん</b><small>モナキ　平均<i class="q">34</i>歳</small></span></div><div role=listitem><span class="a">40</span><span class="v"><b>後上翔太</b><small>純烈　平均<i class="q">47</i>歳</small></span></div><div aria-hidden=true><span class="a">41</span></div><div aria-hidden=true><span class="a">42</span></div><div role=listitem><span class="a">43</span><span class="v"><b>岡崎英美</b><small>サカナクション　平均<i class="q">45</i>歳</small></span></div><div aria-hidden=true><span class="a">44</span></div></div></div></div></section>
+
+<section><h2>全<i class="q">77</i>回分の年齢の動き</h2><div class="c"><div class="t"><p><span class="nw">2026年</span>だけを見ていても、<span class="nw">35〜44歳</span>のゼロがどれほど珍しいのかは分からない。<span class="nw">77回</span>分の出演者を同じ物差しで並べる。</p></div>
+<div class="sc" id="sA"><div class="st"><p class="yy num" id="yA"></p><div class="key" id="kA"></div><div class="cv"><canvas id="cA" role="img" aria-label="1951年から2026年までの紅白出演者の年齢。中央値は1970年に24歳、2001年に43歳、2026年に34歳"></canvas></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia、オリコン、Billboard JAPAN。生年はWikidataなど</p></div><div class="sp"><div class="s"><div><h3>2026年の47組</h3><p>バー1本が<span class="nw">1組</span>で、上にあるほど年齢が高い。<b class="m i"><span class="nw">35〜44歳</span></b>の高さだけ、バーが1本もない。</p></div></div><div class="s"><div><h3>77回分を並べる</h3><p>初回から<span class="nw">2026年</span>まで、年齢の分かる<span class="nw">3,696組</span>を同じように並べた。左端が<span class="nw">1951年</span>、右端が<span class="nw">2026年</span>。同じ年に同じ年齢の組がいるとバーが重なり、色が濃くなる。</p></div></div><div class="s"><div><h3>常連は斜めに推移する</h3><p><b class="m i">北島三郎</b>は<span class="nw">27歳</span>で初出演し、<span class="nw">2013年</span>までほぼ毎年出演した。<span class="nw">1年</span>に<span class="nw">1歳</span>ずつ上がるため、バーは斜めに並ぶ。同じ顔ぶれが出演し続ければ、番組全体も同じように上がっていく。</p></div></div><div class="s"><div><h3><span class="nw">1962〜79年</span>は20代の番組</h3><p>線はその年の出演者を年齢順に並べたときの中央値（真ん中の年齢）。初回の<span class="nw">39歳</span>から下がり、<span class="nw">1962年</span>からの<span class="nw">18年</span>間は<span class="nw">24〜28歳</span>に収まっている。この間、年齢が上がらなかったのは、顔ぶれの入れ替わりが続いたからである。</p></div></div><div class="s"><div><h3>2001年は43歳まで上昇</h3><p><span class="nw">1980年</span>からは上下しながら上がっていく。<span class="nw">1989年</span>は放送が<a href="https://ja.wikipedia.org/wiki/第40回NHK紅白歌合戦">初めて2部に分かれ</a>、第1部が「昭和の紅白」と題された年で、<span class="nw">45歳</span>以上が<span class="nw">5組</span>から<span class="nw">14組</span>に増えた。</p></div></div><div class="s"><div><h3>同年の<wbr>ヒット曲歌手は<wbr>23歳</h3><p><b class="m c">青</b>は年間ランキングの上位<span class="nw">50曲</span>を歌った歌手（<span class="nw">1968年</span>から）。<b class="m i">紅白</b>の線と比べると、<span class="nw">2001年</span>に差が最も開いた。紅白の<span class="nw">43歳</span>に対して<span class="nw">23歳</span>である。</p></div></div><div class="s"><div><h3>2026年の中央値は34歳</h3><p><span class="nw">2002年</span>からは上がり下がりを繰り返す。<span class="nw">2023年</span>に<span class="nw">42歳</span>まで戻り、<span class="nw">2026年</span>は<span class="nw">34歳</span>に下がった。冒頭の平均<span class="nw">43.9歳</span>とは約<span class="nw">10歳</span>違う。その理由は終わりの章で見る。</p></div></div></div></div>
+<details class="more"><summary>紅白とヒットチャートを<span class="nw">1年</span>ずつ名前まで見る</summary><figure><p class="ft"><span class="kt">紅白</span></p><p class="note">横が年、縦が年齢。色が強いほど同じ年齢の組が多い。太い線は中央値</p><p class="kosa" id="kosa"></p><canvas id="p1" role="img" aria-label="1951年から2026年までの紅白出演者の年齢。中央値は1970年に24歳、2001年に43歳、2026年に34歳"></canvas>
+<div class="caps"><div><h3>読み方</h3><p>色の違う点の列は北島三郎。<span class="nw">27歳</span>だった<span class="nw">1963年</span>から<span class="nw">2013年</span>までほぼ毎年出演し、<span class="nw">82歳</span>の<span class="nw">2018年</span>は特別企画だった。同じ人が出演し続けると、点は斜めの線になる。</p></div><div><h3>20代の番組だった頃</h3><p><span class="nw">1970年</span>の中央値は<span class="nw">24歳</span>。<span class="nw">35歳</span>以上は<span class="nw">48組</span>のうち<span class="nw">7組</span>しかいない。</p></div></div>
+<div class="pl2"><div class="cc"><div><h3>青はヒットチャート</h3><p>年間ランキングの上位<span class="nw">50曲</span>を歌った歌手を並べた（<span class="nw">2007年</span>まではオリコンのシングル、<span class="nw">2008年</span>からはBillboard JAPANの総合）。差が最も開いたのは<span class="nw">2001年</span>で、紅白の中央値<span class="nw">43歳</span>に対し、チャートは<span class="nw">23歳</span>だった。</p></div></div><div class="cp"><p class="ft"><span class="ct">ヒットチャート</span></p><canvas id="p2" role="img" aria-label="1968年から2026年までの年間50位以内の歌手の年齢。中央値は2001年に23歳、2026年に31歳"></canvas></div></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia、オリコン、Billboard JAPAN。生年はWikidataなど</p></figure></details>
+</div></div></section>
+
+<section><h2>年上へ伸びた幅</h2><div class="c"><div class="t"><p>中央値だけでは、出演者の年齢がそろっているのか、ばらばらなのかが分からない。冒頭の幕と同じく、1枚を<span class="nw">1組</span>、長さ（丈）を年齢にして、年ごとの顔ぶれを吊る。</p></div>
+<div class="sc" id="sK"><div class="st"><p class="yy num" id="yK"></p><svg id="rK" height="34" aria-hidden="true"></svg><div class="cv"><canvas id="cK" role="img" aria-label="出演者を年齢順に吊った幕。中央の50%は1972年に24〜31歳、1999年に26〜49歳、2026年に26〜61歳。35〜44歳は1970年6組、1991年25組、2004年5組、2019年15組、2026年0組"></canvas></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></div><div class="sp"><div class="s"><div><h3>1972年の幕</h3><p><span class="nw">46組</span>を左から若い順に吊った。札の長さが年齢で、下へ長いほど年上。20代の札が31枚続いて、下端の傾きはゆるい。</p></div></div><div class="s"><div><h3>中央の50%は<span class="nw">24〜31歳</span></h3><p>端の人に引っぱられないよう、若いほうの4分の1と年上のほうの4分の1を外す。残った<b class="m k">中央の50%</b>は<span class="nw">7歳</span>の幅に収まる。<span class="nw">77回</span>で最も狭い。</p></div></div><div class="s"><div><h3>1999年は<span class="nw">26〜49歳</span></h3><p>若い出演者層はほとんど動かず、年上の出演者層だけが<span class="nw">18歳</span>伸びた。</p></div></div><div class="s"><div><h3>2026年は<span class="nw">26〜61歳</span></h3><p>幅は<span class="nw">35歳</span>で、<span class="nw">77回</span>で最も広い。若い出演者層は<span class="nw">60年</span>以上ほぼ20代のままである。紅白は出演者全体が年を重ねたというより、年上の出演者層が広がった。</p></div></div><div class="s"><div><h3><span class="nw">35〜44歳</span>はどこにいたか</h3><p><b class="m i"><span class="nw">35〜44歳</span></b>の札だけ色を変える。<span class="nw">1970年</span>は<span class="nw">48組</span>のうち<span class="nw">6組</span>だけで、ほぼ最年長だった。年上は<span class="nw">1組</span>しかいない。</p></div></div><div class="s"><div><h3>1991年は番組の真ん中</h3><p><span class="nw">55組</span>のうち<span class="nw">25組</span>。上の世代が増える前で、最も厚い層だった。</p></div></div><div class="s"><div><h3>2004年は谷</h3><p><span class="nw">5組</span>に減った。若い<span class="nw">33組</span>と、<span class="nw">45歳</span>以上の<span class="nw">20組</span>にはさまれている。真ん中が空く形は<span class="nw">20年</span>以上前に一度現れていた。</p></div></div><div class="s"><div><h3>2019年は15組まで戻る</h3><p><span class="nw">46組</span>のうち約3分の1を占める。</p></div></div><div class="s"><div><h3>2026年はゼロになる</h3><p><span class="nw">2019年</span>の<span class="nw">15組</span>のうち、ゆず、MISIA、純烈の<span class="nw">3組</span>は<span class="nw">45歳</span>を過ぎて<span class="nw">2026年</span>も出演する。残る<span class="nw">12組</span>は出演しない（空きの年齢層は見やすいようにスペースを開けた）。</p></div></div></div></div>
+<div class="t"><p>年上の層へ広がった分には、数え方の影響がある。<span class="nw">2020年代</span>は紅組と白組に入らない特別企画の出演が多い。これを除くと、年上の端は<span class="nw">2025年</span>が<span class="nw">51歳</span>で、<span class="nw">2000年代</span>と変わらない。<span class="nw">2026年</span>は除いても<span class="nw">57歳</span>で、最も高い。</p></div>
+<details class="more"><summary><span class="nw">77回</span>分の幅をヒットチャートと比べる</summary><figure><p class="ft">下端はほぼ20代のまま、上端は<span class="nw">61歳</span>へ</p><p class="note">出演者の中央の50%が入る年齢。帯が<span class="kt">紅白</span>で、白い切れ目が中央値、点線は特別企画を除いた上端。青い線は<span class="ct">ヒットチャート</span>の同じ範囲（<span class="nw">1968年</span>から）</p><svg id="haba" height="440" role="img" aria-label="紅白の出演者の中央の50%が入る年齢の範囲。1972年は24歳から31歳、2026年は26歳から61歳。ヒットチャートは2026年に26歳から37歳"></svg><p class="src">出典：紅白歌合戦サーチ、Wikipedia、オリコン、Billboard JAPAN。生年はWikidataなど</p></figure><div class="t"><p>ヒット曲を歌った歌手で同じ範囲をとると、若い層の端は紅白より平均で<span class="nw">3歳</span>低いだけだが、年上の端は大きく離れる。差は<span class="nw">1968〜79年</span>の平均<span class="nw">5歳</span>から、<span class="nw">2000年代</span>に<span class="nw">19歳</span>、<span class="nw">2020年代</span>には<span class="nw">23歳</span>（特別企画を除くと<span class="nw">17歳</span>）になった。チャートの年上の端は一度も<span class="nw">38歳</span>に届いていない。</p></div><figure><p class="ft"><span class="nw">35〜44歳</span>は端から真ん中へ移り、谷になった</p><p class="note">五つの年の出演者。1本が<span class="nw">1組</span>で、若い順に左から並べ、丈を年齢にした。<i class="sw"></i>の帯が<span class="nw">35〜44歳</span></p><div class="itsu" id="itsu"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></details>
+<details class="more"><summary><span class="nw">35〜44歳</span>だけを抜き出した図と、直近<span class="nw">17年</span>の拡大図を見る</summary><figure class="side"><div><h3><span class="nw">35〜44歳</span>の席</h3><p><span class="nw">2025年</span>までの<span class="nw">76回</span>、必ず誰かが出演していた。最も多い<span class="nw">1991年</span>は年齢の分かる<span class="nw">55組</span>中<span class="nw">25組</span>。<span class="nw">2019年</span>は<span class="nw">46組</span>中<span class="nw">15組</span>だった。</p></div><div><canvas id="p3" role="img" aria-label="35〜44歳の出演者だけを抜き出した図。1991年に25組、2019年に15組、2026年は0組"></canvas></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure><figure class="side"><div><h3>2026年</h3><p>直近<span class="nw">17年</span>を拡大した。各年の左が紅白、右がチャート。右端の列だけ、灰色の範囲に赤い点がない。青い点は4つある。</p></div><div><canvas id="p4" role="img" aria-label="2010年から2026年までの紅白とヒットチャートの年齢。2026年だけ紅白に35〜44歳がいない"></canvas><p class="note"><span class="nw">25〜54歳</span>を切り出した。色が強いほど組が多い。囲みが<span class="nw">2026年</span>の<span class="nw">35〜44歳</span></p></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia、オリコン、Billboard JAPAN。生年はWikidataなど</p></figure></details></div></section>
+
+<section class="turn"><svg class="watari" height="60" aria-hidden="true"></svg><h2>抜けた常連</h2><div class="c"><div class="t"><p><span class="nw">2019年</span>の<span class="nw">15組</span>は、誰がどう抜けてゼロになったのか。名前を書いた札を年齢の列に吊る。</p></div>
+<div class="sc" id="sC"><div class="st"><div class="yl"><p class="yy num" id="yC"></p><p class="nk" id="nC"></p></div><div class="key" id="kC"></div><div class="cv isu" id="isu" role="img" aria-label="35〜44歳で出演した組の名前を、2019年から2026年まで1年ずつ示す図。15組から12組、11組、10組、5組、6組、7組、0組と変わる"></div><div class="led" id="led" aria-hidden="true"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></div><div class="sp"><div class="s"><div><h3>2019年は15組</h3><p>左端が<span class="nw">35歳</span>、右端が<span class="nw">44歳</span>。<span class="nw">1年</span>たつと、札はおおむね1列右へ動き、<span class="nw">44歳</span>の次は範囲の外に出る。出演しなかった組は下の段に灰色で残す。</p></div></div><div class="s"><div><h3>2020年は5組が抜ける</h3><p>DA PUMP、aiko、いきものがかり、椎名林檎、丘みどりが出演せず。代わりに入ったのは、JUJUと特別企画のGReeeeNの<span class="nw">2組</span>である。</p></div></div><div class="s"><div><h3>2021年は嵐が活動休止に</h3><p>嵐は<span class="nw">2020年末</span>で活動を休止した。Superfly、JUJU、GReeeeNも出演せず、AI、BUMP OF CHICKEN、KAT-TUNが入った。</p></div></div><div class="s"><div><h3>2022年は3組が45歳に</h3><p>氷川きよし、ゆず、純烈が右端から出た。下の段の<b class="m w">枠の札</b>にある通り、紅白には出演を続けている。前の年にいなかった<span class="nw">5組</span>が入り、総数は<span class="nw">10組</span>を保つ。</p></div></div><div class="s"><div><h3>2023年は半分になる</h3><p>前の年に入った<span class="nw">5組</span>のうち、続けて出演したのはSuperflyだけ。関ジャニ∞は出演せず、MISIAは<span class="nw">45歳</span>になった。純烈はメンバーの入れ替わりで平均が<span class="nw">44歳</span>に下がって戻った。<b class="m j">旧ジャニーズ</b>の札はなくなった。</p></div></div><div class="s"><div><h3>2024年は6組</h3><p>純烈が再び平均<span class="nw">45歳</span>になり、西野カナとHYが入った。前の年から続けて出演したのは、Superfly、三山ひろし、山内惠介、星野源の<span class="nw">4組</span>である。</p></div></div><div class="s"><div><h3>2025年は7組</h3><p>西野カナ、HY、Superfly、山内惠介が出演せず、三山ひろしは<span class="nw">45歳</span>になった。新しく入った<span class="nw">6組</span>を足して<span class="nw">7組</span>。<span class="nw">2019年</span>から続けて出演していたのは星野源だけになった。<b class="m e">演歌・歌謡</b>の札もこの年でなくなった。</p></div></div><div class="s"><div><h3>2026年はゼロになる</h3><p>サカナクションは平均<span class="nw">45歳</span>になって続けて出演する。星野源を含む<span class="nw">6組</span>は出演しない。新しく入った組もない。</p></div></div><div class="s"><div><h3>35歳になった常連は7年ゼロ</h3><p>若いころから出演している組は、<span class="nw">35歳</span>になると左端の列に入ってくる。前の年に<span class="nw">34歳</span>で出演していた組は<span class="nw">2020年</span>からの<span class="nw">7年</span>で<span class="nw">5組</span>いたが、どの組も<span class="nw">35歳</span>の年には出演していない。</p></div></div></div></div>
+<div class="t">
+<p>松谷氏が挙げた<b class="m e">演歌・歌謡</b>と<b class="m j">旧ジャニーズ</b>は、<span class="nw">2025年</span>の時点で札が一枚もなかった。<span class="nw">2016〜19年</span>の平均と<span class="nw">2023〜25年</span>の平均を比べると、減った<span class="nw">8.5組</span>のうち<span class="nw">5.6組</span>がこの二つの分である。ただし<span class="nw">2020年</span>にまず減ったのは<b class="m k">「そのほか」</b>で、<span class="nw">8組</span>から<span class="nw">6組</span>になっている。</p>
+<p><span class="nw">10年</span>続けて出演していた山内惠介は<span class="nw">2025年</span>から出演していないが、<span class="nw">2026年</span>の<a href="https://www.nikkan-gendai.com/articles/view/geino/397356/2">年間USEN演歌/歌謡曲ランキング</a>では<span class="nw">2位</span>に入っている。旧ジャニーズは、<span class="nw">2023年</span>と<span class="nw">2024年</span>はどのグループも出演していない。<span class="nw">2025年</span>から戻ってきたのは<span class="nw">34歳</span>以下のグループである。</p></div>
+<details class="more"><summary><span class="nw">2008年</span>からの内訳と、<span class="nw">31組</span>それぞれの出演年を見る</summary><figure><p class="ft">演歌・歌謡と旧ジャニーズは<span class="nw">2025年</span>にゼロになった</p><p class="note"><span class="nw">35〜44歳</span>の出演組数の内訳</p><div class="key" id="tk"></div><svg id="type" height="330" role="img" aria-label="35〜44歳の出演組数を演歌・歌謡、旧ジャニーズ、そのほかに分けた推移"></svg><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure><figure><p class="ft"><span class="nw">2019年</span>からの<span class="nw">8回</span>に<span class="nw">35〜44歳</span>で出演した<span class="nw">31組</span>の<span class="nw">2016〜26年</span>の出演</p><div class="key" id="gk"></div><div class="gt2" id="gt"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></details>
+</div></div></section>
+
+<section><h2><i class="q">35</i>歳への入口</h2><div class="c"><div class="t"><p>常連が抜けても、代わりが入れば組数は減らない。この年齢層に入る道は二つある。前の年も出演していた組が<span class="nw">35歳</span>になるか、前の年にいなかった組が入るかである（ほかに純烈のように、メンバーが替わって平均年齢が下がり、戻った例が一つある）。一つ目の道を通った組を<span class="nw">1990年</span>から並べた。</p></div>
+<div class="w"><figure><p class="ft">前の年も出演していて<span class="nw">35歳</span>になった組は<span class="nw">7年</span>続けてゼロ</p><p class="note">その年に加わった組の名前（<span id="naN">1990</span>年から）</p><div id="na35" role="img" aria-label="前の年も出演していて35歳になった組。2000〜07年に2組、2008〜19年に14組、2020年からは0組"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></div>
+<div class="t"><p><span class="nw">2008〜19年</span>には、前の年に<span class="nw">34歳</span>で出演した<span class="nw">19組</span>のうち、SMAP、嵐、星野源など<span class="nw">14組</span>が翌年も出演し、この道を通った。<span class="nw">2020年</span>からは<span class="nw">5組</span>のうち一組もない。<span class="nw">1954年</span>までさかのぼっても、これほど長く途切れたことはなかった。</p>
+<p>前の谷でも、この道は細かった。<span class="nw">2000〜07年</span>の<span class="nw">8年</span>間で、通ったのは<span class="nw">2組</span>である。</p>
+<p>もう一つの道で入った組は翌年まで残ったのか。久しぶりに戻ってきた組もここに数える。</p></div>
+<div class="w"><figure><p class="ft">新しく入ったのべ<span class="nw">18組</span>のうち、翌年も出演したのは<span class="nw">2組</span></p><p class="note"><span class="nw">35〜44歳</span>で出演した組。四角1つが<span class="nw">1組</span>の<span class="nw">1年</span>分で、同じ組が別の年に入れば2つになる。<b class="m k">赤</b>が翌年も出演した組、灰色が出演しなかった組</p><div id="un35"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></div>
+<div class="t"><p><span class="nw">2020年</span>以降に新しく入った組は、ほとんどが<span class="nw">1年</span>で抜けた。前の年から続けて出演している常連は同じ時期でも、のべ<span class="nw">33組</span>中<span class="nw">27組</span>が翌年も出演している。</p>
+<p>ただし<span class="nw">2010年代</span>は残りやすい時期だった。<span class="nw">1990年代</span>は<span class="nw">46組</span>中<span class="nw">15組</span>、<span class="nw">2000年代</span>は<span class="nw">31組</span>中<span class="nw">6組</span>で、低い時期は前にもある。組数も少なく、1、<span class="nw">2組</span>の違いで割合は大きく動く。</p></div>
+<details class="more"><summary>入った組と抜けた組の数、ほかの年齢層やテレビ朝日の年末特番（Mステ）との比較を見る</summary><figure><p class="ft"><span class="nw">35歳</span>になった常連は<span class="nw">7年</span>続けてゼロ</p><p class="note"><span class="nw">35〜44歳</span>に入った組（上）と、抜けた組（下）。前の年との比較。上の線は<span class="nw">35歳</span>になった常連（<i class="sw"></i>）の期間ごとの合計</p><div class="key" id="dk"></div><svg id="deiri" height="348" role="img" aria-label="35〜44歳に入った組と抜けた組の数。前の年も出演していて35歳になった組は2000〜07年に2組、2008〜19年に14組、2020年以降は0組。2026年は入った組が0、抜けた組が7"></svg><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure><figure><p class="ft">新しく入った<span class="nw">35〜44歳</span>はのべ<span class="nw">18組</span>のうち、続いたのは<span class="nw">2組</span></p><p class="note">翌年も出演した割合</p><div class="key"><span><i class="mr z"></i><span class="nw">2000〜09年</span>に出演した組（紅白だけ）</span><span><i class="mr"></i><span class="nw">2010〜19年</span>に出演した組</span><span><i class="mr f"></i><span class="nw">2020〜25年</span>に出演した組</span></div><svg id="wari" height="330" role="img" aria-label="翌年も出演した割合。新しく入った組は、紅白34歳以下が42%から41%、紅白35〜44歳が47%から11%、紅白45歳以上が16%から13%、Mステ35〜44歳が37%から33%。常連は、紅白34歳以下が80%から58%、紅白35〜44歳が79%から82%、紅白45歳以上が87%から76%、Mステ35〜44歳が79%から62%"></svg><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></details>
+</div></div></section>
+
+<section><h2>世代の入れ替わり</h2><div class="c"><div class="t"><p><span class="nw">2004年</span>に<span class="nw">5組</span>まで減った<span class="nw">35〜44歳</span>は、<span class="nw">2019年</span>には<span class="nw">15組</span>いた。その厚みはどこから来たのか。出演者を生まれた年代で分けた。</p></div>
+<div class="sc" id="sS"><div class="st"><p class="ft">生まれた年代ごとの出演組数</p><div class="key" id="sk"></div><div class="cv"><svg id="sedai" role="img" aria-label="生まれた年代ごとの出演組数の推移。1980年代生まれは2016年に17組、2026年は1組。1990年代生まれは2026年に15組、2000年代生まれは10組"></svg></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど。グループはメンバーの生年の平均</p></div><div class="sp"><div class="s"><div><h3>1930年代生まれは35歳を過ぎると減少</h3><p>山の高さがその年に出演した組数。若いころに大勢が出演し、<b class="m i"><span class="nw">35〜44歳</span></b>になると細くなっていく。</p></div></div><div class="s"><div><h3>1950年代生まれは減少せず</h3><p>30代前半のころとほぼ同じ組数が50代半ばでも出演している（同じ顔ぶれとは限らない）。年上の層が伸びたのは、おもにこの世代と<span class="nw">1940年代</span>生まれが出演し続けたからである。</p></div></div><div class="s"><div><h3>2010年代は二つの世代が重なった</h3><p><span class="nw">35〜44歳</span>は<span class="nw">2002〜09年</span>の年平均<span class="nw">7.1組</span>から、<span class="nw">2016〜19年</span>には<span class="nw">14.5組</span>に増えた。<span class="nw">1970年代</span>生まれと<span class="nw">1980年代</span>生まれが続けてこの年齢に入った。</p></div></div><div class="s"><div><h3>1980年代生まれは1組だけになった</h3><p>残る<span class="nw">1組</span>は平均<span class="nw">45歳</span>のサカナクション。<b class="m i"><span class="nw">35〜44歳</span></b>はすべての世代を合わせて<span class="nw">2025年</span>の<span class="nw">7組</span>から<span class="nw">2026年</span>はゼロになった。<span class="nw">2026年</span>にこの年齢になる<span class="nw">1982〜91年</span>生まれは、<span class="nw">2018年</span>には<span class="nw">17組</span>が出演していた。</p></div></div></div></div><div class="t">
+<p><span class="nw">2010年代</span>に増えた<span class="nw">7.4組</span>のうち<span class="nw">5.0組</span>は、<span class="nw">34歳</span>以下のうちに一度は紅白に出演していた組である。谷をおもに埋めたのは、新しい顔ではなく若いころに出演していた組だった。</p>
+<p>ところが、<span class="nw">25〜34歳</span>で出演した組が<span class="nw">10年</span>後にも出演する割合は、<span class="nw">2000年代</span>の後半から下がっていた。<span class="nw">1980〜2004年</span>にこの年齢で出演した組は、のべ<span class="nw">372組</span>のうち<span class="nw">99組</span>（<span class="nw">27%</span>）が<span class="nw">10年</span>後にも出演した。<span class="nw">2005〜12年</span>は<span class="nw">145組</span>中<span class="nw">25組</span>（<span class="nw">17%</span>）、<span class="nw">2013〜16年</span>は<span class="nw">55組</span>中<span class="nw">3組</span>（<span class="nw">5%</span>）である。年ごとの差は大きく、<span class="nw">1998年</span>の<span class="nw">13組</span>も<span class="nw">1組</span>しか残っていない。</p>
+<p>紅白に出演しなくなっても、ほかの番組に出演している組はある。<span class="nw">2016年</span>に<span class="nw">25〜34歳</span>で出演した<span class="nw">14組</span>のうち、絢香、いきものがかり、三代目 J SOUL BROTHERS、SUPER EIGHT（旧・関ジャニ∞）の<span class="nw">4組</span>は、<span class="nw">2026年</span>もテレビ朝日のミュージックステーション SUPER LIVE（以下、Mステ）に出演する。</p>
+</div></div></section>
+
+<section class="turn"><svg class="watari" height="60" aria-hidden="true"></svg><h2>ヒットチャートとの距離</h2><div class="c"><div class="t"><p>紅白から<span class="nw">35〜44歳</span>が減ったあいだに、ヒット曲を歌う人の中でも同じ年代が減ったのか。その年にヒットした歌手と、紅白の出演者を上下に並べる。</p></div>
+<div class="sc" id="sB"><div class="st"><figure><p class="ft">紅白とヒットチャート、年ごとの年齢分布</p><p class="note">灰色の範囲が<span class="nw">35〜44歳</span>。四角1つが<span class="nw">1組</span>で、触れると名前が出る</p>
+<div class="ctl"><output class="num" id="yo" for="yr" style="min-width:3.6em">2026</output><input id="yr" type="range" min="1968" max="2026" value="2026" aria-label="年を選ぶ"><button id="play" type="button"><span class="nw">1968年</span>から再生</button></div>
+<svg id="duo" class="dots" height="310" role="img" aria-label="選んだ年の紅白とチャートの年齢分布"></svg>
+<div class="band" id="band" aria-live="off"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia、オリコン、Billboard JAPAN。生年はWikidataなど</p></figure></div><div class="sp"><div class="s"><div><h3>1970年は<wbr>二つの山が<wbr>重なっていた</h3><p>上の<b class="m k">赤</b>が紅白、下の<b class="m c">青</b>が年間ランキングの上位<span class="nw">50曲</span>を歌った歌手。四角1つが<span class="nw">1組</span>で、どちらも20代に集まっている。</p></div></div><div class="s"><div><h3>2001年は<wbr>紅白だけが<wbr>右へ広がった</h3><p>ヒットした歌手は20代に集まったままで、紅白には50代や60代が並ぶ。</p></div></div><div class="s"><div><h3>2019年は<wbr>灰色の範囲に<wbr>両方がいた</h3><p>灰色が<span class="nw">35〜44歳</span>。紅白に<span class="nw">15組</span>、ヒットした歌手にも<span class="nw">4組</span>いる。</p></div></div><div class="s"><div><h3>2026年は<wbr>灰色の範囲に<wbr>青だけ</h3><p>米津玄師、back number、宇多田ヒカル、嵐の<span class="nw">4組</span>がヒットした。年間<span class="nw">1位</span>は<span class="nw">35歳</span>の米津玄師で、松谷氏の記事もこれを挙げている。つまみを動かすと、好きな年も見られる。</p></div></div></div></div>
+<div class="w"><figure><p class="ft"><span class="nw">45歳</span>以上はチャートと大きく離れた</p><p class="note">年齢層の割合の移り変わり。<span class="kt">紅白</span>は出演組、<span class="ct">チャート</span>は年間<span class="nw">50位</span>までに入った歌手。<span class="nw">10年</span>ごとにまとめ、<span class="nw">2018年</span>からは短く区切った。点線でチャートの集計元が変わる</p>
+<div class="pair" style="margin-top:20px"><div><p><span class="nw">45歳</span>以上</p><svg id="dec1" height="286" role="img" aria-label="45歳以上の割合。紅白は1968〜77年の6%から2023〜25年の43%へ増え、チャートは7%以下が続いたあと、2026年に13%"></svg></div><div><p><span class="nw">35〜44歳</span></p><svg id="dec2" height="286" role="img" aria-label="35〜44歳の割合。紅白は2018〜22年の26%から2023〜25年に12%へ減り、2026年に0%。チャートは2018〜22年の15%から2026年に17%"></svg></div></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia、オリコン、Billboard JAPAN。生年はWikidataなど</p></figure></div>
+<div class="t"><p>差が開いたのは、おもに<span class="nw">45歳</span>以上である。紅白では<span class="nw">1968〜77年</span>に<span class="nw">6%</span>だったのが、<span class="nw">2023〜25年</span>は<span class="nw">43%</span>になった。チャートのほうは<span class="nw">5%</span>しかいない。</p>
+<p><span class="nw">35〜44歳</span>はチャートでは減っていない。<span class="nw">2008年</span>からの区切りでは<span class="nw">16%</span>、<span class="nw">15%</span>、<span class="nw">13%</span>と続き、<span class="nw">2026年</span>は<span class="nw">17%</span>である。紅白は<span class="nw">2018〜22年</span>に<span class="nw">26%</span>あったのが、<span class="nw">2023〜25年</span>に<span class="nw">12%</span>、<span class="nw">2026年</span>は<span class="nw">0%</span>になった。</p></div>
+<div class="t"><p>この年代がヒットしても、紅白に出演するとは限らない。その割合は時期によって大きく違う。</p>
+<figure><p class="ft">ヒットした<span class="nw">35〜44歳</span>の出演は<span class="nw">2008〜22年</span>の5割超から2割へ</p><p class="note">ヒットした歌手がその年の紅白に出演した割合</p><div id="conv"></div><p class="note">年間<span class="nw">50位</span>以内に入った歌手が対象。かっこ内は実数（のべ）。紅白に連名で出演した歌手も、出演した組に数えた。<span class="nw">2007年</span>まではオリコン、<span class="nw">2008年</span>からはBillboard JAPAN</p><p class="src">出典：紅白歌合戦サーチ、Wikipedia、オリコン、Billboard JAPAN。生年はWikidataなど</p></figure>
+<p><span class="nw">35〜44歳</span>は<span class="nw">2008〜22年</span>には5割を超えていた。<span class="nw">2023〜25年</span>はのべ<span class="nw">11組</span>のうち<span class="nw">2組</span>に下がり、<span class="nw">2026年</span>は<span class="nw">4組</span>いて一組も出演しない。<span class="nw">2023年</span>からの<span class="nw">4年</span>間で出演したのは、<span class="nw">2025年</span>のサカナクションとback numberだけである。</p>
+<p>この低さは初めてではない。<span class="nw">1988〜97年</span>は<span class="nw">51組</span>中<span class="nw">9組</span>、<span class="nw">1998〜2007年</span>は<span class="nw">35組</span>中<span class="nw">5組</span>しか出演していない。高かった<span class="nw">2008〜22年</span>が終わり、昔の低さに近づいた形になる。<span class="nw">34歳</span>以下は<span class="nw">2008年</span>から5割前後で続き、<span class="nw">2026年</span>は<span class="nw">65%</span>に上がった。<span class="nw">2007年</span>まではオリコンのシングル、<span class="nw">2008年</span>からはBillboard JAPANの総合チャートで、元の集計が違う点には注意がいる。</p>
+<p><span class="nw">2026年</span>にヒットした<span class="nw">35〜44歳</span>の<span class="nw">4組</span>は、ほかの年末番組にも出演していない。紅白のほか、Mステ、フジテレビのFNS歌謡祭（2夜）、TBSのCDTVライブ！ライブ！年越し（以下、CDTV）の出演者を見ると、<span class="nw">34歳</span>以下は<span class="nw">17組</span>中<span class="nw">14組</span>がどれかに出演するのに対し、<span class="nw">35〜44歳</span>の<span class="nw">4組</span>はどれにも出演しない。嵐は<span class="nw">2026年</span>5月末で<a href="https://natalie.mu/music/news/674227">活動を終えて</a>いる。残る<span class="nw">3組</span>に声がかからなかったのか、断ったのかは公表されていない。</p></div>
+<details class="more"><summary><span class="nw">35〜44歳</span>の<span class="nw">8曲</span>と、<span class="nw">2026年</span>にヒットした<span class="nw">24組</span>の年末の出番を見る</summary><div class="t"><figure><p class="ft"><span class="nw">2026年</span>の年間トップ50に入った<span class="nw">35〜44歳</span>の<span class="nw">8曲</span></p><ol class="songs" id="songs"></ol><p class="note">右は<span class="nw">2026年末</span>の年齢。<span class="nw">4組</span>とも<span class="nw">2026年</span>の紅白の出演者一覧にいない</p><p class="src">出典：Billboard JAPAN Hot <span class="nw">100年</span>間。生年はWikidataなど</p></figure></div><figure><p class="ft"><span class="nw">2026年</span>にヒットした<span class="nw">24組</span>の年末の出番</p><p class="note">赤は紅白、灰色は他局に出演、−は出演なし。Mステはミュージックステーション SUPER LIVE、FNSはFNS歌謡祭、CDTVは年越し特番</p><div class="dm" id="dm" style="margin-top:18px"></div><p class="src">出典：Billboard JAPAN、各番組の発表。生年はWikidataなど</p></figure></details>
+</div></section>
+
+<section><h2>他局で歌う<i class="q">35</i>〜<i class="q">44</i>歳</h2><div class="c"><div class="t"><p>年間<span class="nw">50位</span>に入っていない<span class="nw">35〜44歳</span>も含めると、年末の音楽番組はどこも少ないのか。同じ三つの番組の出演者を紅白と同じ方法で数えた。</p></div>
+<div class="w"><figure><p class="ft"><span class="nw">35〜44歳</span>が空いているのは紅白だけ</p><p class="note"><span class="nw">2026年</span>冬の音楽番組の出演者。灰色の範囲にある色の濃い四角が<span class="nw">35〜44歳</span>。年齢の分からない組は除いた</p><svg id="tv" class="dots" height="560" role="img" aria-label="紅白、Mステ、FNS歌謡祭、CDTV年越しの出演者の年齢分布。紅白だけ35〜44歳がいない"></svg><p class="src">出典：各番組の発表。生年はWikidataなど</p></figure></div>
+<div class="t"><p>空いているのは紅白だけだった。Mステに<span class="nw">11組</span>、FNS歌謡祭に<span class="nw">14組</span>、CDTVに<span class="nw">11組</span>いて、重なりを除くと<span class="nw">26組</span>になる。このうち<span class="nw">17組</span>は紅白に出演したことがある。</p>
+</div><div class="ten seki" id="tvn"></div><div class="t">
+<p>一方で、この<span class="nw">26組</span>に<span class="nw">2026年</span>の年間<span class="nw">50位</span>以内に入った組はいない。ただし<span class="nw">35〜44歳</span>でヒットした<span class="nw">4組</span>は、活動を終えた嵐を除けば<span class="nw">3組</span>にとどまるため、これだけで他局の出演者層とヒットチャートが離れたとまでは言えない。</p>
+<p>例年はどうなのか。記録の残るMステの年末特番を<span class="nw">2008年</span>までさかのぼって数えた。</p></div>
+<div class="sc" id="sM"><div class="st"><p class="ft">出演者に占める<span class="nw">35〜44歳</span>の割合</p><div class="cv"><svg id="msl" role="img" aria-label="35〜44歳の割合の推移。2019年は紅白33%、Mステ38%。2022年は21%と23%。2026年は紅白0%、Mステ20%"></svg></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia「ミュージックステーションスーパーライブ」。生年はWikidataなど</p></div><div class="sp"><div class="s"><div><h3>2019年はどちらも3組に1組ほど</h3><p><b class="m k">紅白</b>は<span class="nw">46組</span>中<span class="nw">15組</span>、<b class="m i">Mステ</b>は<span class="nw">73組</span>中<span class="nw">28組</span>が<span class="nw">35〜44歳</span>だった。<span class="nw">2010年代</span>はどちらも上下しながら増えていた。</p></div></div><div class="s"><div><h3>2022年までそろって減った</h3><p>紅白は<span class="nw">48組</span>中<span class="nw">10組</span>、Mステは<span class="nw">56組</span>中<span class="nw">13組</span>。<span class="nw">35〜44歳</span>が減ったのは、紅白だけの話ではない。</p></div></div><div class="s"><div><h3>ゼロまで落ちたのは紅白だけ</h3><p><span class="nw">2023年</span>に差が開き、<span class="nw">2026年</span>は紅白が<span class="nw">47組</span>中<span class="nw">0組</span>、Mステが<span class="nw">56組</span>中<span class="nw">11組</span>になった。これまでで最も大きい差である。</p></div></div></div></div>
+</div></div></section>
+
+<section><h2>増えた年齢層</h2><div class="c"><div class="t"><p><span class="nw">35〜44歳</span>が減っても、出演者の総数はほとんど変わらない。空いた分は、<span class="nw">55歳</span>以上と<span class="nw">34歳</span>以下が増えた。</p></div>
+<div class="w"><figure><p class="ft"><span class="nw">35〜44歳</span>が減り、<span class="nw">55歳</span>以上が増えた</p><p class="note">年齢層ごとの出演組数、<span class="nw">2016〜26年</span>。横の線は<span class="nw">2016〜19年</span>の平均。数字は<span class="nw">2025年</span>と<span class="nw">2026年</span></p><div class="seat" id="seat" style="margin-top:16px"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></div>
+<div class="t"><p><span class="nw">2016〜19年</span>の平均と<span class="nw">2025年</span>を比べると、<span class="nw">35〜44歳</span>が<span class="nw">7.5組</span>減り、<span class="nw">55歳</span>以上が<span class="nw">7.3組</span>、<span class="nw">34歳</span>以下が<span class="nw">1組</span>増えた。ただし<span class="nw">2016〜19年</span>は<span class="nw">55歳</span>以上が少なかった時期で、<span class="nw">2010〜15年</span>には平均<span class="nw">11.5組</span>いた。<span class="nw">2025年</span>から<span class="nw">2026年</span>にかけては、<span class="nw">35〜44歳</span>が<span class="nw">7組</span>減り、<span class="nw">55歳</span>以上が<span class="nw">2組</span>、<span class="nw">34歳</span>以下が<span class="nw">4組</span>増えている。<span class="nw">34歳</span>以下で増えたのは前の年に続いて出演する組で、<span class="nw">9組</span>から<span class="nw">14組</span>になった。</p>
+<p><span class="nw">55歳</span>以上では出演の仕方も変わっている。</p></div>
+<div class="w"><figure><p class="ft"><span class="nw">55歳</span>以上は常連から返り咲きへ</p><p class="note"><span class="nw">55歳</span>以上の出演組数と、その内訳</p><div class="key" id="uk"></div><svg id="ue" height="280" role="img" aria-label="55歳以上の出演組数を、前の年も出演した組、返り咲き、初出場に分けた推移。2009年は13組中10組が前の年も出演した組、2026年は17組中12組が返り咲き"></svg><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure></div>
+<div class="t"><p><span class="nw">2009年</span>は<span class="nw">13組</span>いて、<span class="nw">10組</span>が前の年にも出演していた。毎年出演する歌手が年を重ねて、年上の層を作っていたことになる。<span class="nw">2026年</span>は<span class="nw">17組</span>のうち、前の年にも出演していたのは<span class="nw">4組</span>だけで、<span class="nw">12組</span>は返り咲き（前の年に出演せず、過去には出演したことのある組）である。</p></div>
+<div class="w"><figure><p class="ft"><span class="nw">55歳</span>以上の<span class="nw">17組</span>、前回の出演からの年数</p><p class="note">薄い印が過去の出演、赤い線が前回の出演からの空白。名前の下は<span class="nw">2026年</span>の曲（最初に発表された年）</p><div class="old" id="old" style="margin-top:14px"></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia、CINRA。生年はWikidataなど</p></figure></div>
+<div class="t"><p>返り咲きの<span class="nw">12組</span>のうち、<span class="nw">10組</span>は<span class="nw">10年</span>以上間が空いている（松谷氏の記事にも同じ数がある）。高田みづえは<span class="nw">42年</span>ぶり。<span class="nw">17組</span>のうち<span class="nw">15組</span>が<span class="nw">10年</span>以上前の曲か過去の曲のメドレーを歌う。残る<span class="nw">2組</span>は<span class="nw">2017年</span>の曲を歌う中島みゆきと、<span class="nw">2026年</span>の新曲を持ってくる福山雅治である。</p>
+<p>なお、年齢層を問わず全体で見ても、返り咲きは<span class="nw">2025年</span>・<span class="nw">2026年</span>とも<span class="nw">17組</span>おり、直近<span class="nw">30年</span>で最も多い。<span class="nw">2025年</span>の<span class="nw">17組</span>のうち<span class="nw">6組</span>は<span class="nw">35〜44歳</span>だった。</p>
+</div></div></section>
+
+<section class="turn"><svg class="watari" height="60" aria-hidden="true"></svg><h2>平均<i class="q">44</i>歳と中央値<i class="q">34</i>歳</h2><div class="c"><div class="t"><p>若い層と<span class="nw">55歳</span>以上が増えて、真ん中が空いた。すると、「紅白は何歳の番組か」の答えが数え方で<span class="nw">10歳</span>近く変わる。</p></div>
+<div class="sc" id="sD"><div class="st"><p class="yy num" id="yD"></p><div class="cv"><canvas id="cD" role="img" aria-label="平均と中央値の比較。1970年は平均27歳の前後5歳に48組中26組、2026年は平均43.9歳の前後5歳に47組中3組。2026年の中央値は34歳"></canvas></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></div><div class="sp"><div class="s"><div><h3>1970年は平均の<wbr>まわりに<wbr>人がいた</h3><p>四角1つが<span class="nw">1組</span>。平均は<span class="nw">27歳</span>で、その前後<span class="nw">5歳</span>に<span class="nw">48組</span>中<span class="nw">26組</span>が入る。平均が出演者のだいたいの年齢を表していた。</p></div></div><div class="s"><div><h3>2026年は平均の<wbr>まわりが<wbr>空いている</h3><p>平均は過去最高の<span class="nw">43.9歳</span>。前後<span class="nw">5歳</span>にいるのは<span class="nw">47組</span>中<span class="nw">3組</span>で、<span class="nw">43歳</span>と<span class="nw">44歳</span>の組は一つもない。</p></div></div><div class="s"><div><h3>2025年の中央値は40.7歳</h3><p>平均の代わりに、年齢順に並べた真ん中の人（中央値）を見る。<span class="nw">2025年</span>は<span class="nw">49組</span>の25番目で、<b class="m i">back number</b>だった。</p></div></div><div class="s"><div><h3>2026年の中央値は34歳</h3><p><span class="nw">34歳</span>以下は<span class="nw">21組</span>から<span class="nw">25組</span>に増えただけである。それでも<span class="nw">47組</span>の半分を超え、年齢順の24番目が<span class="nw">34歳</span>になる。<span class="nw">34歳</span>は<span class="nw">2組</span>あり、その下に<span class="nw">23組</span>、上に<span class="nw">22組</span>いる。すぐ上が空いているため、中央値は<span class="nw">34歳</span>へ一気に飛んだ。</p></div></div></div></div>
+<figure class="avg"><svg id="avg" height="170" role="img" aria-label="2026年の47組の年齢分布に、中央値34.0歳と平均43.9歳を重ねた図。平均の43.9歳は誰もいない範囲に入る"></svg><div class="two"><div><b>中央値</b><span class="num">34.0</span><span><span class="nw">2009年</span>以来の低さ。<span class="nw">2025年</span>は<span class="nw">40.7歳</span></span></div><div><b>平均年齢</b><span class="num">43.9</span><span>全<span class="nw">77回</span>で最も高い。<span class="nw">2025年</span>は<span class="nw">43.6歳</span></span></div></div><p class="src">出典：紅白歌合戦サーチ、Wikipedia。生年はWikidataなど</p></figure>
+<div class="t"><p>平均と中央値が<span class="nw">10歳</span>近く離れたのは初めてで、これまでの最大は<span class="nw">2004年</span>の<span class="nw">5.6歳</span>だった。平均だけなら高齢化、中央値だけなら若返りに見えるが、起きたのは真ん中が抜けたことである。特別企画を除くと、平均は<span class="nw">41.0歳</span>でやはり最も高く、中央値は<span class="nw">2025年</span>の<span class="nw">35.4歳</span>から<span class="nw">33.0歳</span>への動きにとどまる。</p>
+<p>この散らばりには、速さの違う二つの動きがある。一つは<span class="nw">1980年代</span>からの長い変化である。若い歌手が出演し続ける一方で、上の世代が残り、のちには返り咲きが増えた。もう一つは<span class="nw">2020年</span>からの短い変化である。長い変化だけでは、<span class="nw">2019年</span>に<span class="nw">15組</span>いた<span class="nw">35〜44歳</span>の急な減り方を説明しにくい。</p>
+<table class="sum"><caption><span class="nw">2019年</span>の<span class="nw">15組</span>がゼロになった理由の候補と数字</caption><tbody>
+<tr><td>この年代のヒットがない</td><td>当てはまりにくい</td><td>年間<span class="nw">50位</span>以内に占める割合は、<span class="nw">2008年</span>以降の区切りで<span class="nw">13〜17%</span>とほぼ同じ。<span class="nw">2026年</span>も<span class="nw">4組</span>いる</td></tr>
+<tr><td>テレビ全体で減った</td><td>一部だけ当てはまる</td><td>Mステも<span class="nw">2019年</span>の<span class="nw">38%</span>から<span class="nw">20%</span>に減った。ただ<span class="nw">2015年</span>は<span class="nw">24%</span>で、<span class="nw">2019年</span>が高かった面もある。ゼロは紅白だけ</td></tr>
+<tr><td>演歌・歌謡と旧ジャニーズの常連が抜けた</td><td>減った分の多くにあたる</td><td><span class="nw">2016〜19年</span>は合わせて年<span class="nw">7.3組</span>、<span class="nw">2025年</span>は<span class="nw">0組</span>。ただし<span class="nw">2023年</span>は「そのほか」も<span class="nw">2組</span>まで減った</td></tr>
+<tr><td><span class="nw">35歳</span>になる常連がいない</td><td><span class="nw">2020年</span>からの減り方に合う</td><td><span class="nw">2008〜19年</span>は<span class="nw">14組</span>、<span class="nw">2020年</span>からは<span class="nw">7年</span>続けて<span class="nw">0組</span></td></tr>
+<tr><td>新しく入る組がいない</td><td><span class="nw">2026年</span>の減り方に合う</td><td><span class="nw">2025年</span>は<span class="nw">6組</span>、<span class="nw">2026年</span>は<span class="nw">0組</span></td></tr></tbody></table>
+<p>分かったのは、いつ、どこで減ったかまでである。なぜこの顔ぶれになったのかは、出演者の一覧からは読み取れない。誰に声をかけ、誰が断ったのかも公表されていない。第<span class="nw">77回</span>の制作統括を務めるNHKの篠原伸介氏は、選考の難しさとして、指標が多岐にわたることと、<a href="https://www.excite.co.jp/news/article/Oricon_2501466/">全世代にどう見てもらうか</a>を挙げている。</p>
+<p>紅白が何歳の番組かを一つの数字で答えるのは難しくなった。平均の<span class="nw">43.9歳</span>あたりには誰もおらず、中央値の<span class="nw">34歳</span>は若い層の最年長にあたる。<span class="nw">2027年</span>はマカロニえんぴつとモナキが平均<span class="nw">35歳</span>になり（松谷氏の記事も触れている）、どちらかが出演すればゼロは終わる。ただ、前の谷をおもに埋めたのは、若いころから出演していた組だった。<span class="nw">2026年</span>に<span class="nw">25〜34歳</span>で出演するのは<span class="nw">16組</span>いる。この中から何組が<span class="nw">35歳</span>を過ぎても残るかで、谷の埋まり方は変わる。</p>
+</div></div></section>
+
+<section><h2>推しの年齢検索</h2><div class="c"><div class="t"><p><span class="nw">1,206組</span>の名前から、紅白に出演した年齢とチャートに入った年齢を引ける。</p></div>
+<div class="w"><div class="pick"><form id="pf"><input id="pq" list="pl" autocomplete="off" aria-label="歌手名" placeholder="歌手名"><datalist id="pl"></datalist><button type="submit">調べる</button><button type="button" id="pr">おまかせ</button></form><div class="r" id="pt" aria-live="polite"></div><svg id="ps" class="dots" height="230" role="img" aria-label="選んだ歌手の出演年と年齢"></svg></div></div></div></section>
+
+<section class="turn"><svg class="watari" height="60" aria-hidden="true"></svg><h2>数え方と限界</h2><div class="c"><div class="t m"><h3>年齢</h3><p>すべてその年の12月31日時点の年齢（開催年から生まれ年を引いた値）。グループはメンバーの平均で<span class="nw">1組</span>と数えた。初期の<span class="nw">3回</span>は正月の放送なので、最大<span class="nw">1歳</span>高く出る。</p>
+<h3>紅白</h3><p>紅組と白組は<a href="https://kouhakusearch.com/">紅白歌合戦サーチ</a>、特別企画はWikipediaの各回の項目から集めた。特別企画は名前を出して自分の曲や演目を歌った歌手やグループに限った。企画コーナーで持ち歌を歌った人も入れている。何組もが少しずつ歌うメドレー、過去の映像だけの出演、その年に別の枠で数えた歌手の別名義（<span class="nw">2010年</span>に嵐の大野智らが歌った「怪物くん」、<span class="nw">2021年</span>のYOASOBI with ミドリーズなど）は除いた。番組のために収録した歌は、放送で流れたものを数えた。ソロの歌手は9割以上をWikidataの生年と照らし合わせ、残りは目で見直した。グループは平均が<span class="nw">35歳</span>や<span class="nw">45歳</span>に近い組と、メンバーの入れ替わりがあった組を中心に確かめ直した。のべ<span class="nw">3,722組</span>のうち、年齢を計算に入れたのは<span class="nw">3,696組</span>。割合は、この年齢を計算に入れた組を分母にしている。</p>
+<h3>ヒットチャート</h3><p><span class="nw">1968〜2007年</span>はオリコンの年間シングル<span class="nw">50位</span>まで（Wikipediaの各年の「音楽」の項目）、<span class="nw">2008〜2026年</span>は<a href="https://www.billboard-japan.com/charts/detail?a=hot100_year">Billboard JAPAN Hot <span class="nw">100年</span>間</a>の<span class="nw">50位</span>まで。同じ歌手が何曲入れても<span class="nw">1組</span>とし、共演は記載された歌手をそれぞれ数えた。欧米の歌手は除き、韓国など東アジアの歌手は残した。のべ<span class="nw">1,839組</span>のうち<span class="nw">1,781組</span>の年齢が分かった。</p>
+<h3>ほかの番組</h3><p><span class="nw">2026年</span>の出演者は<a href="https://www.oricon.co.jp/news/2500640/full/">Mステ</a>、<a href="https://music.unavailable.jp/fns-music-festival-2026/">FNS歌謡祭</a>、<a href="https://natalie.mu/music/news/704062">CDTV年越し</a>の発表による。芸人やキャラクターは除き、共演は主な歌手を数えた。年齢の分かった組は順に56、68、<span class="nw">58組</span>。Mステの過去分は<a href="https://ja.wikipedia.org/wiki/ミュージックステーションスーパーライブ">Wikipediaの年別一覧</a>から数え、年齢の分からない組は最大で年<span class="nw">4組</span>だった。</p>
+<h3>留意点</h3><ul>
+<li>さかのぼって比べた番組はMステだけで、FNS歌謡祭とCDTVの過去分は数えていない。放送時間も狙う視聴者も紅白とは違う。</li>
+<li><span class="nw">2016〜19年</span>は<span class="nw">2000年</span>以降で<span class="nw">35〜44歳</span>が最も多かった時期である。そこを起点にすると減り方は大きく見える。<span class="nw">1989〜92年</span>はさらに多く、平均<span class="nw">21.3組</span>いた。</li>
+<li>年の途中で抜けた人はその年までメンバーに数えた。この決め方で年齢層が変わるのは、確かめた範囲では<span class="nw">2018年</span>の関ジャニ∞（<span class="nw">35.1歳</span>。抜けた人を除くと<span class="nw">34.8歳</span>）である。</li>
+<li>「<span class="nw">34歳</span>以下」は<span class="nw">35歳</span>未満を指し、平均<span class="nw">34.8歳</span>のグループも含む。</li>
+<li><span class="nw">2026年</span>のMステに出演する<span class="nw">4組</span>は、4番組を比べた図と<span class="nw">2008年</span>からの推移とで、平均年齢が最大<span class="nw">1.3歳</span>違う。元にしたメンバーの生年の資料が別だからで、<span class="nw">35〜44歳</span>の組数はどちらでも<span class="nw">11組</span>になる。</li>
+<li>特別企画として分けてあるのは<span class="nw">2008年</span>からで、それより前の回で特別出演として加えたのは、<span class="nw">1973年</span>の渡辺はま子と藤山一郎、<span class="nw">1979年</span>の美空ひばりと藤山一郎、<span class="nw">2001年</span>の木村弓、<span class="nw">2002年</span>の柴矢裕美、<span class="nw">2006年</span>の高見のっぽ、<span class="nw">2007年</span>の小椋佳の8件である。</li>
+<li>境目にいるのは、マカロニえんぴつとモナキ（どちらも<span class="nw">34.0歳</span>）、サカナクション（<span class="nw">45.0歳</span>）の<span class="nw">3組</span>。</li>
+<li><span class="nw">2007年</span>と<span class="nw">2008年</span>のあいだでチャートの集計元が変わる。重なる年で比べると、<span class="nw">35〜44歳</span>の割合は最大<span class="nw">9ポイント</span>ほど違い、どちらが高いかも一定しない。</li>
+<li>演歌・歌謡、旧ジャニーズ、そのほかの分類は、所属と主な持ち歌をもとにこちらで判断した。純烈は演歌・歌謡に入れ、旧ジャニーズには旧ジャニーズ事務所に所属していたグループを含めた。</li>
+<li>個人の5人は名前と生年を確かめられた人だけを挙げた。人数の多いグループは全員を調べきれていない。</li>
+<li><span class="nw">2008年</span>に「崖の上のポニョ」を歌った藤岡藤巻と大橋のぞみは、年齢の計算から外した。藤岡孝章は体調不良で本番を欠席し、歌ったのは<span class="nw">56歳</span>の藤巻直哉と<span class="nw">9歳</span>の大橋のぞみだった。平均の<span class="nw">32.5歳</span>はどちらの年齢ともかけ離れている。</li>
+<li><span class="nw">2014年</span>と<span class="nw">2015年</span>に「ゲラゲラポーのうた」を歌ったキング・クリームソーダは、メンバー3人の生年に確かな資料が見つからず、年齢を空欄にした。<span class="nw">35〜44歳</span>に入るとしても、紅白で増えるのは<span class="nw">2014年</span>と<span class="nw">2015年</span>の各<span class="nw">1組</span>である。</li>
+<li>AKB48など人数の多いグループや、加入と脱退の年が不明なグループの平均は概算。年齢の分からない歌手は分布から除いた。名前は、T.M.Revolutionと西川貴教のように、同じ歌手を続けて数えられるようそろえたものがある。</li>
+<li><span class="nw">2026年</span>は放送前の発表による。出演者が追加されれば数字は変わる。</li></ul>
+<h3>元にした記事</h3><p>松谷創一郎<a href="https://news.yahoo.co.jp/expert/articles/6aaf27bdc5d25797501fa250d78690a4061c04b3">「『紅白歌合戦』から中年が消えていく──<span class="nw">35〜44歳</span>の出演者は史上はじめてゼロに」</a>（Yahoo!ニュース エキスパート、<span class="nw">2026年</span>12月26日）。出演者の年齢、ヒットチャート、ほかの番組の数字と図は、この記事のものを使わず、下の資料から集めて作った。</p>
+<h3>参照した資料</h3><p><a href="https://www.cinra.net/article/202612-whn-77kouhaku_edteam">第<span class="nw">77回</span>の出場者と曲目（CINRA）</a>、<a href="https://utaten.com/specialArticle/index/9842">モナキ</a>と<a href="https://utaten.com/live/macaroni-pencil/">マカロニえんぴつ</a>の生年月日（UtaTen）、曲の発表年はWikipediaの各曲の項目、<a href="https://www.excite.co.jp/news/article/Oricon_2501466/">制作統括の発言（オリコンニュース）</a>、<a href="https://www.wikidata.org/">Wikidata</a>。</p>
+<details><summary>年ごとの数字を表で見る</summary><table id="tb"><thead><tr><th>年</th><th>紅白<br><span class="nw">35〜44歳</span></th><th>紅白<br>中央値</th><th>チャート<br><span class="nw">35〜44歳</span></th><th>チャート<br>中央値</th></tr></thead><tbody></tbody></table></details>
+</div></div></section><footer></footer>
+<div id="tip" role="status"></div>
+<script type="text/plain" id="data">
+19|79=49,50:49
+赤坂小梅|6=1,3,5,6
+暁テル子|21=0-2,7
+菊池章子|24=0,1,3-5,7
+菅原都々子|27=1-3,6
+二葉あき子|15=0-9
+松島詩子|5=0,1,3-10
+渡辺はま子|10=1-4,6-8,14+23
+近江俊郎|18=0,1,3,4,6,7
+楠木繁夫|4=1
+東海林太郎|-2=1,5,6,15
+鈴木正夫|0=1-3,5,6
+鶴田六郎|16=0-3,5
+林伊佐緒|12=0-3,5-11
+藤山一郎|11=0-7,14,39+23,29
+池真理子|17=0,2,3,5-7
+笠置シヅ子|14=0,2,3,6
+久保幸江|24=2
+越路吹雪|24=2,6-19
+三条町子|25=2,3
+轟夕起子|17=2
+平野愛子|19=0,2
+三原純子|20=2
+伊藤久男|10=0,2-4,6-11,14
+宇都美清|28=2,3,6
+岡本敦郎|24=0,2-6,8
+霧島昇|14=0,2,4,6,8
+瀬川伸|16=2,6
+竹山逸郎|18=0,2,3
+津村謙|23=0,2-8
+灰田勝彦|11=0,2,3,6,7,9
+荒井恵子|29=0,5,6,8-10
+乙羽信子|24=0
+久慈あさみ|22=0,7
+月丘夢路|22=0
+奈良光枝|23=0,3-10
+高英男|18=0,4,6,7,9-11
+ディック・ミネ|8=0,3-6,8
+淡谷のり子|7=3,4,6-11,14
+江利チエミ|37=3-18
+織井茂子|26=3,5,8-10,39
+神楽坂はん子|31=3,4
+小唄勝太郎|4=3,5,6
+三味線豊吉|5=3
+服部富子|17=3
+笈田敏夫|25=3-10
+小畑実|23=3,4,7
+岸井明|10=3
+浜口庫之助|17=3-5
+真木不二夫|19=3-6
+宮城まり子|27=4-8,10-12
+川田孝子|36=4,5
+松田トシ|15=4
+雪村いづみ|37=4,7-9,11,13-15,21,39
+ペギー葉山|33=4-15,18,39
+長門美保|11=4,5
+美空ひばり|37=4,7-22+29:39
+河野ヨシユキ|43=4,5
+春日八郎|24=4,6-19,24-28,39
+藤原義江|-2=4,5
+宝とも子|21=5,6,9,10
+大谷冽子|19=5
+三浦洸一|28=5,7-13
+柴田睦陸|13=5
+芦野宏|24=5-14
+照菊|24=6
+生田恵子|28=6
+西村つた江|31=6
+吉岡妙子|28=6
+中原美紗緒|31=6-12
+鈴木三重子|31=6,7
+大津美子|38=6-10,12,40
+コロムビア・ローズ|33=6-10
+三橋美智也|30=6-15,24-27
+山形英夫|32=6
+旗照夫|33=6-10,12,13
+若原一郎|31=6-10
+曾根史郎|30=6-9
+小坂一也|35=6-8
+藤島桓夫|27=6-12
+楠トシエ|28=7-13
+松山恵子|38=7-13,39
+藤沢嵐子|25=7-11
+朝丘雪路|35=7,9-16,21:21
+浜村美智子|38=7
+島倉千代子|38=7-36,38,44-46,54
+若山彰|27=7-10
+三船浩|29=7,8,10
+白根一男|37=7
+フランク永井|32=7-32
+青木光一|26=7,9,10
+ジェームス繁田|29=7,8
+高田浩吉|11=7,8
+築地容子|31=8
+藤本二三代|37=8-11
+神楽坂浮子|38=8,11
+石井好子|22=8-11
+水谷良重・東郷たまみ・沢たまき|38.33=8
+神戸一郎|38=8-11
+フランキー堺|29=8-11
+三波春夫|23=8-36,39,49
+ダーク・ダックス|31.25=8-21,26
+ザ・ピーナッツ|41=9-24
+島崎雪子|31=9
+水谷良重|39=9-11
+有明ユリ|38=9,10
+藤崎世津子|30=9
+武井義明|34=9
+和田弘とマヒナスターズ|32.5=9-17
+山田真二|37=9
+水原弘|35=9-11,17-23
+森繁久彌|13=9-15
+花村菊江|38=10,11
+松尾和子|35=10-12
+森山加代子|40=10-12,20:20
+高美アリサ|35=10
+小割まさ江|35=10
+沢たまき|37=10
+橋幸夫|43=10-26,40,48:22
+平尾昌晃|37=10-12,28:28
+ミッキー・カーチス|38=10
+守屋浩|38=10-13
+アイ・ジョージ|33=10-21
+西田佐知子|39=11-20:18,21
+こまどり姉妹|38=11-17
+寿美花代|32=11
+坂本スミ子|36=11-15
+村田英雄|29=11-22,24-37,39
+井上ひろし|41=11
+坂本九|41=11-21
+ジェリー藤尾|40=11-13
+佐川満男|39=11,12,19,20:19
+仲宗根美樹|44=12-15,17
+弘田三枝子|47=12-15,17,19-21:19,20
+中尾ミエ|46=12-19
+トリオこいさんず|x=12,13
+吉永小百合|45=12-16
+及川三千代|39=12
+スリー・グレイセス|x=12,13
+五月みどり|39=12-14
+松島アキラ|44=12
+飯田久彦|41=12
+北原謙二|39=12,13
+ダニー飯田とパラダイス・キング|x=12
+デューク・エイセス|35=12,13;36.25=14-16,18-21;39.75=42
+植木等|26=12-15,40
+高石かつ枝|46=13
+畠山みどり|39=13,14,16
+倍賞千恵子|41=13-16
+三沢あけみ|45=13,15-18
+梓みちよ|43=13-19,24-26,42:24
+伊東ゆかり|47=13-21,25,42:18,19
+園まり|44=13-18
+田辺靖雄|45=13,14
+北島三郎|36=13-35,37-63+68:18,19
+立川澄人|29=13-16
+ボニー・ジャックス|34=13-15
+田端義夫|19=13,39
+舟木一夫|44=13-21,42
+九重佑三子|46=14-16,18
+岸洋子|35=14-19,21:20
+コロムビア・ローズ(二代目)|42=14
+青山和子|46=14
+三田明|47=14-19
+克美しげる|37=14,15
+新川二郎|39=14
+西郷輝彦|47=14-23
+都はるみ|48=15-34,39-47:26,27,30,31,33-35
+日野てる子|45=15-17
+水前寺清子|45=15-36:19,21
+井沢八郎|37=15,16
+山田太郎|48=15-17
+バーブ佐竹|35=15-18
+ジャニーズ|47=15
+田代美代子|43=16
+笹みどり|47=16
+青江三奈|41=16,18-33,40:18-20
+金井克子|45=16,17,23:23
+島和彦|44=16
+アントニオ古賀|41=16
+城卓矢|35=16
+ハナ肇とクレージー・キャッツ|29.3=16,17
+加山雄三|37=16,17,26-32,36-38,47,49-51,60+72
+ジャッキー吉川とブルー・コメッツ|41.3=16-18:18,19
+マイク真木|44=16
+山本リンダ|51=17,22-24,41:22
+扇ひろ子|45=17,18
+黛ジュン|48=17-20:18-20
+佐良直美|45=17-29:18,19
+布施明|47=17-30,37,40,50,51,53-59,75:18,24-26,29
+美樹克彦|48=17
+菅原洋一|33=17-38:20
+荒木一郎|44=17
+小川知子|49=18-20:18,19
+ピンキーとキラーズ|45.6=18-21:18,19
+中村晃子|48=18:18,30
+千昌夫|47=18-21,27-36,39,61:18,19,29
+黒沢明とロス・プリモス|x=18:18
+鶴岡雅義と東京ロマンチカ|38=18-23:18,19
+美川憲一|46=18-24,41-59:18,21
+森進一|47=18-65:18-22,24,33
+いしだあゆみ|48=19-27,43:19-21
+カルメン・マキ|51=19:19
+奥村チヨ|47=19,20,22:19,20,22
+由紀さおり|46=19-28,37,42,62:19-21
+森山良子|48=19,20,22,24,25,41,47,53-55,76:19,20
+高田恭子|48=19
+ザ・キング・トーンズ|36=19:19
+内山田洋とクール・ファイブ|43.17=19,20,24-32:19,20,22,23,25
+和田アキ子|50=20-28,36-65
+日吉ミミ|47=20:20
+トワ・エ・モワ|49=20,21:19
+藤圭子|51=20-22,25,26:20
+辺見マリ|50=20:20
+ちあきなおみ|47=20-27,38:20,23
+野村真樹|52=20:20
+ヒデとロザンナ|46=20,21:19,20
+にしきのあきら|48=20-25:21
+フォーリーブス|51.2=20-26
+南沙織|54=21-27,41:21-23
+加藤登紀子|43=21,39,40:21,24,28
+小柳ルミ子|52=21-38:21-23,25,27,34
+本田路津子|49=21,22
+渚ゆう子|45=21,22:20,21
+真帆志ぶき|35=21
+尾崎紀世彦|43=21,22,40:21,22
+五木ひろし|48=21-70:21-26,30,34,35,37
+はしだのりひことクライマックス|45=21:21
+堺正章|46=21-26+75:21
+天地真理|51=22-24:22-24
+朱里エイコ|48=22,23:22
+欧陽菲菲|49=22,23,41:21,22,34
+平田隆夫とセルスターズ|39=22:22
+石橋正次|48=22:22
+青い三角定規|49=22:22
+野口五郎|56=22-31,33:23-27
+ビリー・バンバン|46=22:22
+上條恒彦|40=22,23:22
+沢田研二|48=22-25,27-37,39,44:22-25,27-30,32
+森昌子|58=23-35,51,56:22,23
+八代亜紀|50=23-37,39-43,49-51:23-25,30
+チェリッシュ|50=23-25:22-24
+麻丘めぐみ|55=23:22,23
+アグネス・チャン|55=23-25:23-25
+ガロ|49.3=23:23
+三善英史|54=23-25:22,23
+ぴんから兄弟|43=23
+郷ひろみ|55=23-35,40,44-51,60-75:23-28,30,32
+山口百恵|59=24-29:24-31
+桜田淳子|58=24-32:25,26,28
+あべ静江|51=24:23
+ペドロ&カプリシャス|46=24:22
+小坂明子|57=24:24
+西城秀樹|55=24-34,44,45,47-51:23-26,29
+中条きよし|46=24:24
+殿さまキングス|44=24-26:24,25
+武田鉄矢|49=39,48:38
+渡哲也|41=24,43:24
+岩崎宏美|58=25-38,75:25-27,31-33
+キャンディーズ|55.7=25-27:25-28
+西川峰子|58=25-28:25
+細川たかし|50=25-56,59-65+71:25,32,33
+ずうとるび|57=25
+ダウン・タウン・ブギウギ・バンド|49=25:25;49.7:27
+太田裕美|55=26-30:26,27
+研ナオコ|53=26,28-36,43:26-28
+伊藤咲子|58=26:25
+二葉百合子|31=26:26
+新沼謙治|56=26-34,36-38,40
+あおい輝彦|48=26:21,26,27
+田中星児|47=26:26
+ピンク・レディー|57.5=27,39,40,50,76:27-29
+高田みづえ|60=27,28,30-34,76:27,30,33
+ハイ・ファイ・セット|49=27:27
+しばたはつみ|52=27
+石川さゆり|58=27-32,34-76:27
+狩人|58=27,28:27
+清水健太郎|52=27:27
+森田公一とトップギャラン|56=27:27
+松崎しげる|49=27:27
+小林旭|38=27,36,42-46+76:21,27,36
+榊原郁恵|59=28-33
+芹洋子|51=28:27
+庄野真代|54=28:28
+サーカス|52=28,29:28,29
+渡辺真知子|56=28,29:28,30
+中原理恵|58=28:28
+畑中葉子|59=28:28
+角川博|53=28,29,36
+ツイスト|55=28,29:28,29
+さとう宗幸|49=28:28,29
+原田真二|58=28:28
+石野真子|61=29,30
+大橋純子|50=29:28,32
+金沢明子|54=29,30
+金田たつえ|48=29:29
+ジュディ・オング|50=29,30:29
+小林幸子|53=29-61+65:29,30,38
+渥美二郎|52=29:29,34
+サザンオールスターズ|55.5=29,32,33:28,29,32-35,38-43,45,46,48,50;55.4+64,68:53-56,58,63,64
+さだまさし|52=29,30,40-43,45-57,73+70,71,76:27,29,30
+ゴダイゴ|51.7=29,30,49:29
+松田聖子|62=30-38,44-46,49-51,61,63-70+75:30-35,37,38,46
+岩崎良美|61=30:35
+八神純子|58=30:29,30
+五輪真弓|51=30,31,36-38:28,31
+ロス・インディオス&シルビア|x=30-32
+田原俊彦|61=30-36:30-34,38,39
+クリスタルキング|51=30:30
+もんた&ブラザーズ|51=30:30,32
+河合奈保子|63=31-36:33
+石川ひとみ|59=31:31
+松村和子|62=31:31
+川中美幸|55=31-37,40-42,48-61:31
+牧村三枝子|53=31-34:29
+近藤真彦|64=31-38,46,65:31-34,37,46
+山本譲二|50=31-35,37,44,48,50-54:31,32
+寺尾聰|47=31,57+73:31
+西田敏行|47=31,32,40,61:31
+竜鉄也|36=31:31
+三原順子|64=32:32
+あみん|62.5=32,57:32
+シュガー|60=32:32
+シブがき隊|65.3=32-36:32-34
+中村雅俊|51=32:24-26,32,33
+柏原芳恵|65=33,35:32,33
+日野美歌|62=33:33,37
+早見優|66=33-35:33
+中森明菜|65=33-38,52+64:32-41
+杏里|61=33,39,46,76:33,34
+大川栄策|48=33-36:33
+梅沢富美男|50=33:33
+THE ALFEE|54.3=33,74:33-35,37,42
+堀ちえみ|67=34
+小泉今日子|66=34-38:34-38,40,41,43,63
+髙橋真梨子|49=34,63,65-67,74,75:34,42
+舘ひろし|50=34,62
+チェッカーズ|62=34-42:34-37,39,40
+芦屋雁之助|31=34:34,35
+石川秀美|66=35
+テレサ・テン|53=35,36,41:34,37
+松原のぶえ|61=35-38,40-42
+原田知世|67=35:33,34
+吉川晃司|65=35:34-36
+C-C-B|61=35:35,36
+鳥羽一郎|52=35,38-43,45-57
+安全地帯|57=35+72:34-36
+荻野目洋子|68=36,37,39,40,42:36,37,68
+大月みやこ|46=36-39,41-46
+斉藤由貴|66=36:35-37,39
+少年隊|65.7=36-43:36-39
+吉幾三|52=36-51:35,37,39
+山川豊|58=36,42-44,47-51,53,55
+瀬川瑛子|47=37,38,40,46:37,38
+小比類巻かほる|67=37,39
+佐藤しのぶ|58=37-40
+金子由香利|36=37
+神野美伽|65=37,53
+尾形大作|63=37,38:37,38
+稲垣潤一|53=37:33,42,43
+竜童組|60=37
+チョー・ヨンピル|50=37-40:38
+谷村新司|48=37-49,51-53:30
+中山美穂|70=38-44:36-39,41-44
+工藤静香|70=38-44,48,72:38-41,43
+坂本冬美|67=38-51,53-76:38,39,60
+ケー・ウンスク|61=38-44
+岸千恵子|42=38
+島田歌穂|63=38,39
+光GENJI|70.7=38-43:37-40
+男闘呼組|68=38,39:38,39
+堀内孝雄|49=38-49,51-54,56:28,30,37,40,41
+爆風スランプ|60=38;59.8=39:39;59.5:42
+タイム・ファイブ|x=38
+TM NETWORK|57.3=38,76:37-41
+松尾和子、和田弘とマヒナスターズ|35=39
+内藤やす子|50=39,40:26
+Wink|69.5=39:39,40
+キム・ヨンジャ|59=39,44,51
+由紀さおり安田祥子|43.5=39,43-51
+パティー・キム|38=39
+ザ・タイガース|47.3=39:18,19,32
+伊藤多喜雄|50=39,53
+アラン・タム|50=39
+聖飢魔II|62=39
+市村正親|49=39
+DREAMS COME TRUE|62.3=40-47:40-45,49,51;61.5=54-57,59,60,63:54,55,57
+オユンナ|75=40
+シンディー・ローパー|53=40
+宮沢りえ|73=40:39,40
+B.B.クィーンズ|60.7=40:40,41
+EVE|59.67=40
+福士りつ|30=40
+マルシア|69=40
+鮫島有美子|52=40
+伍代夏子|61=40-51,56-65:41
+吉田栄作|69=40,41
+ガリー・バレンシアーノ|64=40
+久保田利伸|62=40,75:38,46
+アリスン・ウィリアムズ|62=40
+長渕剛|56=40,53,61,64:30,33,37-43,47,53
+忍者|68=40
+たま|62.2=40:40
+アレクサンドル・グラツキー|49=40
+ポール・サイモン|41=40
+G-クレフ|x=40
+西田ひかる|72=41-43,48
+森口博子|68=41-46:41
+ライマ|54=41
+永井真理子|66=41:41
+Mi-ke|68.3=41,42:41
+原由子|56=41:33
+サラ・ブライトマン|60=41
+香西かおり|63=41-45,47-53,55-57,62-64,66:39,41
+沢田知可子|63=41:41,42
+バブルガム・ブラザーズ|55.5=41:41,42
+SMAP|73.7=41-46:44,46;73.6=47-50,52,53,55-65:47,48,50,52-56,58-60,62-64,66;73.8:67
+スモーキー・マウンテン|x=41
+ザ・ベンチャーズ|39.6=41
+前川清|48=41-58
+冠二郎|44=41,42,45
+河島英五|52=41:27
+とんねるず|61.5=41:36,37,41-43
+X JAPAN|65=41:40;65.4=42-44,47:42,44,46;66.4=65-67
+KAN|62=41:41
+喜納昌吉|48=41
+アンディ・ウィリアムス|27=41
+槇原敬之|69=41,57:41-44
+鈴木雅之|56=41,42,70-73,76:42
+LINDBERG|63.5=42:40-42
+イルカ|50=42,74:26,27
+藤あや子|61=42-56,58,61-65:43
+森高千里|69=42-47:39
+中村美律子|50=42,43,45-52,54,57-60
+GAO|64=42,43;x:42
+小野正利|67=42:42
+南こうせつ|49=42,43,45-47,74:29
+本木雅弘|65=42
+嘉門達夫|59=42:41
+中西圭三|64=42:42
+米米CLUB|61.4=42,44-46,57:39-42,44
+久宝留理子|69=43,44
+天童よしみ|54=43,47-76
+オルケスタ・デ・ラ・ルス|61.7=43
+長山洋子|68=43,45-57
+高山厳|51=43
+J-WALK|57.33=43;x:42
+福山雅治|69=43,59-76:43-45,48,50,53,55,56,59-63
+TUBE|65.5=43,48,75:36-38,40-44
+THE BOOM|63.5=43,52+58:43
+藤井フミヤ|62=43-47,73:39,43,44,46
+TRF|64=44-46:44,45
+篠原涼子|73=44,72:44
+長保有紀|59=44
+田川寿美|75=44,45,48,52
+藤谷美和子 大内義昭|62=44
+access|68=44
+TOKIO|74.5=44;74.2=45-67:51,56
+山根康広|66=44:43,44
+香田晋|67=44
+小椋佳|44=44+57:26
+吉田拓郎|46=44
+酒井法子|71=45:45
+安室奈美恵|77=45-53+67:45-50,57-59,62,64,66,68
+岡本真夜|74=45:45
+石嶺聡子|75=45
+三船和子|47=45
+田村直美|63=45:45
+シャ乱Q|68.5=45-47:45,46
+EAST END×YURI|71=45:45
+小沢健二|68=45,46:45
+H Jungle With t|60.5=45:45,46
+加門亮|58=45
+JUDY AND MARY|67.5=46,48:45,46,48
+相川七瀬|75=46:46
+門倉有希|73=46
+華原朋美|74=46-48,52,53:46,47
+globe|66.7=46,48,49:45-48
+ウルフルズ|67=46,51:46,51
+ラッツ&スター|56.6=46:30,31,33
+玉置浩二|58=46+70,74,75:46,76
+憲三郎&ジョージ山本|56=46
+SPEED|82.7=47-49,58:46-49
+広末涼子|80=47:47
+岩本公水|75=47
+Every Little Thing|71.3=47-50:47,48;72.5=51-54:51,53
+松たか子|77=47,49,67:64
+MAX|78.5=47-51
+Le couple|63=47:47
+オーロラ輝子(河合美智子)|68=47
+西川貴教 (T.M.R.)|70=47,48,55,63,64,76:47,48,63
+反町隆史|73=47
+GLAY|71.5=47-49,74:46-57
+河村隆一|70=47,51:47
+モーニング娘。|80=48;80.5=49;81:49;82=50:50;84.85=51;83:51;84=52:52;85=53;86.08=54;87=55;88=56;89=57
+ポケットビスケッツ&ブラックビスケッツ・スペシャルバンド|69.17=48
+Kiroro|77=48,49,51:48
+DA PUMP|78.75=48-52;82.57=68,69:68,69
+L'Arc〜en〜Ciel|68.5=48-50,60,61,76:48-50,54,55,57
+LUNA SEA|69.8=48:48
+Hysteric Blue|79.7=49:49
+茂森あゆみ・速水けんたろう|66.5=49
+原田悠里|54=49-51
+浜崎あゆみ|78=49-63:49-57
+鈴木あみ|82=49,50,55:49
+Something ELse|75=49:49
+野猿|66.73=49,50
+SansFiltre|42=49
+かぐや姫|48.3=49:23,24
+Whiteberry|85=50:50
+aiko|75=50,53-63,68,69,74:55,58,59
+石原詢子|68=50,53
+花*花|76=50
+hitomi|76=50,52
+小柳ゆき|82=50-52:50
+藤井隆|72=50
+ポルノグラフィティ|74=50,52,54-64:50-56,76
+大泉逸郎|42=50:50
+平井堅|72=50,52-54,57,58,61,67:50-55
+氷川きよし|77=50-71+72,74,75:51-55
+アリス|48.7=50,55,59:28-30
+錦織健|60=50,53
+松浦亜弥|86=51-55
+ZONE|86.25=51-53:51
+島津亜矢|71=51,65-69
+えなりかずき|84=51
+ゴスペラーズ|72.4=51-56:51
+Gackt|73=51-54,57
+Re:Japan|64.82=51
+ザ・ドリフターズ|39.6=51;35.2:19-21
+CHEMISTRY|78.5=51-55:51-54
+藤本美貴|85=52
+BoA|86=52-57
+鈴木慶江|73=52
+島谷ひとみ|80=52-55:52
+夏川りみ|73=52-56,61:53
+中島美嘉|83=52-59,62:52,55
+中島みゆき|52=52,64+76:28,31,32,42,44,45,53
+w-inds.|84.7=52-57
+RAG FAIR|78=52
+キンモクセイ|77=52:52
+KICK THE CAN CREW|75=52
+ジョン・健・ヌッツォ|66=52,54
+BEGIN|68=52,53
+アルフレド・カセーロ|62=52
+後藤真希|85=53,54:51
+愛内里菜|80=53
+水森かおり|73=53-76:57
+綾戸智絵|57=53
+女子十二楽坊|x=53
+一青窈|76=53-55,57,58:53,54
+倉木麻衣|82=53-55,67:50-52
+175R|80=53:53
+EXILE|76=53,54:53-55;77=57:56,57;77.29=58:58;79.7=59-63:59-63;83.7=64,65;85.3=68:66
+森山直太朗|76=53,55,58:53,54
+ゆず|76.5=53,54,59,61,63,65-73,76:52,54,59,61,63
+はなわ|76=53
+テツandトモ|70=53
+上戸彩|85=54
+W|87.5=54
+平原綾香|84=54-61:54,55
+大塚愛|82=54-59:54,55,57
+イ・ジョンヒョン|80=54
+河口恭吾|74=54:54
+nobodyknows+|76=54:54
+ORANGE RANGE|84=54,56:53-57;83.6=75
+氣志團|79=54,55
+Ryu|74=54
+松平健|53=54+71:55
+DEF.DIVA|84.2=55
+伊藤由奈|83=55:55,56
+倖田來未|82=55-62:53,56,57
+松浦ゴリエ|72=55:54,55
+AI|81=55,66,67,71:55,62,66
+松任谷由実|54=55,61,68+69,70,72,75:26,31,35,39,43-45,63
+渡辺美里|66=55,76:36,38-40
+北山たけし|74=55-59
+コブクロ|77=55-60,62,63:55-59,61,66
+スキマスイッチ|78=55-57
+D-51|82=55:55
+WaT|85=55-58
+グループ魂|68.4=55
+山崎まさよし|71=55
+Def Tech|80.5=55
+m-flo|74.5=55;74.3:51
+mihimaru GT|84=56,57
+GAM|86=56
+BONNIEPINK|73=56
+絢香|87=56-59,61,62,64,66:56-59,64,65
+アンジェラ・アキ|77=56-61:58
+今井美樹|63=56,65:42,44,47,50
+SEAMO|75=56
+AquaTimez|80=56,58:56,58
+スガシカオ|66=56
+DJOZMA|76=56:56
+德永英明|61=56-65:37,40
+秋川雅史|67=56-58,61:57
+℃-ute|93.4=57
+Berryz工房|92.3=57
+AKB48|87=57;89=59;90=60:60;91=61:61;92=62:62;93=63:63;94=64:64;95=65:65;96=66:66;97=67:67;98=68:68;99=69:69;103=75;104=76
+リア・ディゾン|86=57
+中川翔子|85=57
+中村中|85=57
+すぎもとまさと|49=57
+馬場俊英|67=57
+GIRL NEXT DOOR|80.3=58,59:58
+藤岡藤巻と大橋のぞみ|x=58:58
+秋元順子|47=58,59:59
+いきものがかり|82.7=58-66,68,69:59,60
+Perfume|88.3=58-73,75:58-63,66,67
+青山テルマ|87=58:58
+東方神起|86=58,59,61:61,64,65
+木山裕策|68=58
+キマグレン|80=58:58,59
+ジェロ|81=58,59
+水谷豊|52=58:29
+羞恥心|78=58:58
+Pabo|85.7=58
+Mr.Children|69.2=58,70:44-58,61,62,67,68
+水樹奈々|80=59-64:63
+木村カエラ|84=59:60,61
+flumpool|85=59-61
+NYC|93=59-62
+FUNKY MONKEY BABYS|79.7=59-62
+レミオロメン|79.7=59:56
+遊助|79=59,60:59
+嵐|82=59-70:49,51-54,56-70,76
+西野カナ|89=60-68,74:64-66
+クミコ|54=60
+植村花菜|83=60:61
+AAA|86.9=60-64;85.9=65,66:66,67
+HY|83=60,62,74
+芦田愛菜|104=61:61
+椎名林檎|78=61,64-67,69,73,74:49,50,53,64,65
+KARA|90.2=61:61
+少女時代|89.4=61:61,62
+神田沙也加|86=61,64
+鈴木福|104=61:61
+猪苗代湖ズ|71=61
+MISIA|78=62,65,68-76:50-52,68,69
+SKE48|93=62:62;94=63:63;95=64;98:67;99:68
+ももいろクローバーZ|94.5=62-64:63
+きゃりーぱみゅぱみゅ|93=62-64,76:62,63
+YUI|87=62:56,57,59,60
+YUKI|72=62
+プリンセス プリンセス|65=62:39-41
+ゴールデンボンバー|83.5=62-65:63
+三代目 J Soul Brothers|85.9=62-68:64-67
+ナオト・インティライミ|79=62:63
+関ジャニ∞|83=70-72;82.9=62-68:57,58,60-65;83.2=69:54-56
+斉藤和義|66=62:60,62
+美輪明宏|35=62-65
+NMB48|94=63;95=64;96=65
+E-girls|93.7=63-67
+miwa|90=63-66:63-65
+SexyZone|96=63-68
+福田こうへい|76=63,64,66,67
+サカナクション|81=63,75,76:62,63,65,66,75,76
+Linked Horizon|x=63:63
+泉谷しげる|48=63
+クリス・ハート|84=63,64
+HKT48|97=64
+May J.|88=64:64
+薬師丸ひろ子|64=64,71+73:32-35
+V6|76.2=64-66:47,53,57
+SEKAI NO OWARI|85.2=64-68,72:63-65,67,68,71-74
+大原櫻子|96=65
+乃木坂46|95.2=65:64,65;96.4=66:66;96.7=67:67;97.7=68:68;98.1=69:69;98.9=70:70;99.3=71;100.9=72;101.2=73;101.3=74;102.6=75;102.9=76
+μ's|89.3=65
+Superfly|84=65,67-70,72-74:58-62,65
+レベッカ|63=65;61.3:36,37
+三山ひろし|80=65-75
+山内惠介|83=65-74
+星野源|81=65-74+75:65-68,71,72
+ゲスの極み乙女。|87.7=65:65
+BUMP OF CHICKEN|79=65,71:51,53-57,60,61,65
+PUFFY|74=66:46,47
+欅坂46|97.7=66,67:66,67;98.5=68,69:68,69
+市川由紀乃|76=66,67
+大竹しのぶ|57=66
+宇多田ヒカル|83=66:49-54,57-59,66,68,71,73,75,76
+RADWIMPS|85=66,69,75:66,67,69
+RADIO FISH|83.3=66:66
+桐谷健太|80=66:66
+KinKi Kids|79=66,72:47-57,59
+THE YELLOW MONKEY|65=66:46,47
+Little Glee Monster|99=67-70
+SHISHAMO|95=67
+丘みどり|84=67-69
+TWICE|97=67-69,72,74:67-70,72
+Hey! Say! JUMP|92:57,58,60,61;91.6=67-70:62,64
+竹原ピストル|76=67
+三浦大知|87=67-69,72:67,69
+WANIMA|88=67:67
+トータス松本|66=67
+エレファントカシマシ|66=67,73
+Daoko|97=68:67-69
+あいみょん|95=68,70-75:68-74,76
+YOSHIKI feat. サラ・ブライトマン|62.5=68
+Suchmos|90=68:67
+純烈|77=70-72;79=73-76;77.6=68,69
+YOSHIKI feat. HYDE|67=68
+King & Prince|99=75,76:76;97.2=68-71:68,70;97.4=72
+米津玄師|91=68,75+74:67-76
+Foorin|107.8=69,70+68:69,70
+日向坂46|99.4=69:69;99.9=70;100.1=71;101.8=72
+LiSA|87=69-71,75:69-71
+GENERATIONS|93.4=69-71
+Kis-My-Ft2|88.1=69,70:61-65
+King Gnu|92.2=69,72,76:69-74,76
+Official髭男dism|92=69,70,72,73:69-74
+菅田将暉|93=69:67-71
+milet|x=70-73:73
+櫻坂46|98.8=70;99.1=71;101.4=73,74
+NiziU|102.9=70-73:70,71
+BABYMETAL|98=70
+JUJU|76=70,73:58,59
+YOASOBI|97=70,71,73,76:70-75
+東京事変|74.4=70,71:60;75.1:54
+SixTONES|95.2=70-72,75,76:70
+瑛人|97=70:70
+Awesome City Club|87.67=71:71,72
+上白石萌音|98=71
+BiSH|95.3=71
+millennium parade×Belle(中村佳穂)|x=71
+DISH//|96.5=71:70,71
+KAT-TUN|84=71;84.3:56-60
+まふまふ|91=71
+Snow Man|94.3=71,72:70,71,76
+平井大|91=71:71
+宮本浩次|66=71
+藤井風|97=71,72,74:71,72,74
+布袋寅泰|62=71:45
+緑黄色社会|96=72-74:72,74
+LE SSERAFIM|102.2=72;101.6=73,74:73,74
+IVE|104=72:72
+Aimer|90=72:72,73
+ウタ|x=72
+milet×Aimer×幾田りら×Vaundy|x=72
+なにわ男子|99.3=72
+Saucy Dog|95=72:72,73
+JO1|98.7=72-74:70
+BE:FIRST|100.9=72-75:72,75;101.17=76:76
+Vaundy|100=72,74-76:71-76
+新しい学校のリーダーズ|100.5=73:73
+Ado|102=73,76:71-74
+ano|97=73
+MISAMO|96.3=73
+伊藤蘭|55=73
+Stray Kids|98.3=73
+すとぷり|96.2=73
+キタニタツヤ|96=73:73,74
+MAN WITH A MISSION|x=73:73
+SEVENTEEN|96.5=73
+大泉洋|73=73
+Mrs. GREEN APPLE|95=73-76:69,70,72-76
+10-FEET|75.67=73:73,74
+ME:I|104.4=74
+ILLIT|105.4=74-76:74,76
+tuki.|108=74:74,75
+こっちのけんと|96=74:74,75
+Omoinotake|92=74:74,75
+Da-iCE|89.4=74:71-75
+新浜レオン|96=74-76
+TOMORROW X TOGETHER|100.8=74
+Creepy Nuts|90.5=74:74,75
+Number_i|96.3=74,75:74-76
+CANDY TUNE|100.4=75:75
+FRUITS ZIPPER|99.7=75,76
+幾田りら|100=75
+aespa|100.7=75:75
+アイナ・ジ・エンド|94=75:75,76
+ハンバート ハンバート|77=75
+HANA|104.7=75,76:75,76
+ちゃんみな|98=75,76:75,76
+&TEAM|102.56=75,76
+M!LK|100=75,76:76
+back number|84.3=75+72:61,65-69,71-76
+CUTIE STREET|102.5=76:75
+＝LOVE|99.5=76:76
+Aぇ！group|97.75=76
+Ayumu Imazu|100=76
+マカロニえんぴつ|92=76:72,73
+モナキ|92=76
+EBiDAN|102.57=76:76
+ザ・フォーク・クルセダーズ|46:18
+津山洋子|46:18
+大木英夫|43:18,21
+パープルシャドウズ|x:18
+中井昭・高橋勝とコロラティーノ|x:18
+ザ・テンプターズ|50:18
+黒木憲|42:18
+ザ・ダーツ|x:18
+オックス|50:18,19
+ザ・ワイルドワンズ|47:18
+ロス・インディオス|x:18,30
+ザ・ゴールデン・カップス|48.4:18
+皆川おさむ|63:19,20
+はしだのりひことシューベルツ|46.5:19
+浅丘ルリ子|40:19
+新谷のり子|49:19
+ブルーベル・シンガーズ|x:19
+アン真理子|45:19
+中山千夏|48:19
+サウンドトラック|x:19
+ソルティー・シュガー|48:20,21
+姿憲子|46:20
+長谷川きよし|49:20,24
+千賀かほる|48:20
+左卜全とひまわりキティーズ|-6:20
+安倍律子|48:20
+鶴田浩二|24:21
+湯原昌幸|47:21
+仲雅美|50:21
+井上順之|47:21
+二宮善子|x:21
+平山三紀|49:21
+南有二とフルセイルズ|x:21
+ジョーン・シェパード|44:21
+加藤和彦|47:21
+北山修|46:21
+宮史郎とぴんからトリオ|43:22,23
+よしだたくろう|46:22
+森田健作|49:22
+ハニー・ナイツ|x:22
+あがた森魚|48:22
+チューリップ|50.3:23,29
+浅田美代子|56:23
+フィンガー5|60:23,24
+あのねのね|50.7:23
+梶芽衣子|47:23
+大信田礼子|48:23
+りりィ|52:24
+グレープ|52:24,26
+山本コウタローとウィークエンド|48:24
+ダ・カーポ|50:24
+井上陽水|48:24,26,35,41-43
+南こうせつとかぐや姫|49:24
+海援隊|49.7:24,30;49.67=24,30,43
+アン・ルイス|56:24,32,35
+さくらと一郎|48:25
+小坂恭子|53:25
+風|50.5:25
+かまやつひろし|39:25
+バンバン|50:25,26
+西崎みどり|60:25
+クラフト|51.5:25
+黒沢年男|44:25,28
+しまざき由理|56:25
+敏いとうとハッピー&ブルー|x:25,29,30
+徳久広司|48:25
+増沢末夫|37:25
+坂上二郎|34:25
+甲斐バンド|53:25,29
+萩原健一|50:25
+子門真人|44:26
+因幡晃|54:26
+斎藤こず恵|67:26
+シグナル|x:26
+松本ちえこ|59:26
+トランザム|47.5:26
+ミス花子|53:26
+のこいのこ|48:26
+川橋啓史|x:26
+ジョー山中|46:27
+マイナー・チューニング・バンド|x:27
+樹木希林|43:27,28
+丸山圭子|54:27
+内藤国雄|39:27
+矢沢永吉|49+59,62,75:28,30-32
+増位山太志郎|48:28
+松山千春|55:28-31
+紙ふうせん|46.5:28
+平野雅昭|x:28
+岸田智史|53:29
+桑名正博|53:29
+円広志|53:29
+村木賢吉|32:29,30
+松坂慶子|52:29
+柳ジョージ&レイニーウッド|50.7:29
+久保田早紀|58:30
+シルヴィア|58:30
+オフコース|50.6:30;51.2:34
+ばんばひろふみ|50:30
+財津和夫|48:30,35,43
+山下達郎|53:30,38,40,41,58
+竹内まりや|55+69:30,39,40,44
+滝ともはる|55:30
+ジューシィ・フルーツ|x:30
+たかしまあきひこ&エレクトリック・シェーバーズ|43:30
+イエロー・マジック・オーケストラ|50.3:30,33
+イモ欽トリオ|60:31
+雅夢|60:31
+T.C.R.横浜銀蝿R.S.|57:31
+堀江淳|60:31
+石原裕次郎|34:31,37
+CHAGE and ASKA|58:31,41-45
+杉村尚美|54:31
+ザ・ぼんち|52:31
+五十嵐浩晃|57:31
+ザ・ヴィーナス|x:31
+クリエーション|51:31
+矢野顕子|55:31
+石川優子|58:31,34
+伊藤つかさ|67:31
+南佳孝|50:31
+Johnny|58:32
+忌野清志郎|51:32
+坂本龍一|52:32,47,49
+一風堂|54:32
+山下久美子|59:32
+来生たかお|50:32
+嶋大輔|64:32
+渡辺徹|61:32
+高樹澪|59:32
+アラジン|x:32
+増田けい子|57:32
+わらべ|67:33,34
+佳山明生|51:33
+ヒロシ&キーボー|52.5:33
+村下孝蔵|53:33
+岡千秋|50:33,34
+H2O|57:33
+葛城ユキ|49:33
+上田正樹|49:33
+風見慎吾|62:33,35
+オメガトライブ|56.2:33-36
+EPO|60:33
+小林麻美 with C-POINT|53:34
+Chage|58:34
+一世風靡セピア|61:34
+MIE|58:34
+飯島真理|63:34
+木村友衛|40:34
+中原めいこ|59:34
+小林明子|58:35,36
+菊池桃子|68:35-37
+中村あゆみ|66:35,39
+小田和正|47:35,41,52
+TOM★CAT|63.5:35
+大沢誉志幸|57:35
+おニャン子クラブ|68.3:35;68.4:36
+石井明美|65:36
+KUWATA BAND|55.2:36
+河合その子|65:36
+新田恵利|68:36
+国生さゆり|66:36
+うしろゆびさされ組|67:36
+吉沢秋絵|68:36
+椎名恵|59:36
+本田美奈子|67:36,37
+岡田有希子|67:36
+高井麻巳子|66:36
+杉山清貴|59:36-38
+渡辺美奈代|69:36
+南野陽子|67:37-39
+BOØWY|59:37
+森川由加里|63:37,38
+尾崎豊|65:37,38,41,44
+渡辺満里奈|70:37
+葵司朗|47:37
+桑田佳祐|56+60,67:37,38,43,45,51,52,57,58,60,61
+氷室京介|60:38-41,43,44,56
+浅香唯|69:38,39
+HOUND DOG|57.6:38,42
+芦川よしみ|58:38
+浜田麻里|62:39
+ZIGGY|63:39
+THE BLUE HEARTS|62:39,40
+COMPLEX|63.5:39
+PINK SAPPHIRE|68.25:40
+オヨネーズ|x:40
+牛若丸三郎太|58:40
+GO-BANG'S|63:40
+JITTERIN'JINN|65.5:40
+B'z|62.5+74:40-59,61,62,65
+JUN SKY WALKER(S)|68:40
+高野寛|64:40
+UNICORN|64:59;63.8:40
+ASKA|58:41,45
+辛島美登里|61:41
+織田裕二|67:41
+大江千里|60:41
+児島未散|67:41
+KATSUMI|65:41
+川村かおり|71:41
+やまだかつてないWink|66.5:41
+浜田省吾|52:42
+大事MANブラザーズバンド|66:42
+ZOO|66:42
+織田哲郎|58:42
+平松愛理|64:42
+大黒摩季|69:42-46
+KIX・S|69.5:42
+楠瀬誠志郎|61:42
+T-BOLAN|65:42-44
+WANDS|70.3:42-44
+V2|61.5:42
+ZARD|67:42-47
+THE 虎舞竜|58:43,44
+DEEN|68:43,44
+class|59.5:43
+森田童子|52:43
+Z団|x:43
+ZYYG|69.2:43
+出口雅之|63:43
+USED TO BE A CHILD|61:43
+広瀬香美|66:44,48
+小室哲哉|58:44
+藤谷美和子|63:44
+大内義昭|60:44
+前田亘輝|65:44
+NOKKO|63:44
+NOA|69:44
+奥田民生|65:44,46
+To Be Continued|x:44
+ICE BOX|65:44
+吉岡秀隆|70:44
+MY LITTLE LOVER|64:45,46,48
+スピッツ|67:45-47,54,69,73,74
+L⇔R|68:45
+FIELD OF VIEW|71:45,46
+SUPER MONKEY'S|76.1:45
+FUNK THE PEANUTS|65:45
+クライズラー&カンパニー|68:46
+YEN TOWN BAND|68:46
+ポケットビスケッツ|68.3:46-48
+TK PRESENTS こねっと|x:47
+猿岩石|74:47
+川本真琴|74:47
+坂本美雨|80:47
+高橋洋子|66+71:47
+SHAZNA|72:47,48
+MOON CHILD|70.5:47
+ブラックビスケッツ|70:48,49
+hide with Spread Beaver|64:48
+J-FRIENDS|75.85:48,50-53
+the brilliant green|73:48,49
+大滝詠一|48:48
+SIAM SHADE|70:48
+PENICILLIN|71:48
+松本梨香|68:48
+速水けんたろう|62:49
+茂森あゆみ|71:49
+おかあさんといっしょ|x:49
+Dragon Ash|75.25:49-52
+hiro|84:49
+Sugar Soul|x:49
+降谷建志|79:49
+稲葉浩志|64+76:49,53,54
+つんく|68:49
+上原多香子|83:49
+センチメンタル・バス|74:49
+プッチモニ|83.2:50;83.33:51
+香取慎吾|77:50
+ラッパ我リヤ|x:50
+ECHOES|59:50
+蓮井朱夏|77:50
+三木道三|x:51
+ミニモニ。|85.5:51,52
+N.M.L.|x:51
+桜庭裕一郎|78:51,53
+木村弓|x+51:51
+矢井田瞳|78:51
+タンポポ|84.25:51
+元ちとせ|79:52
+ストロベリー・フラワー|x:52
+KEIKO|72:52
+ロードオブメジャー|80:52,53
+ミニハムず|85.5:52
+麻波25|x:52
+RIP SLYME|73:52
+堂本剛|79:52,54
+柴矢裕美|61+52:52
+MINMI|74:52
+ケツメイシ|74.75+71;74.3:52-58,62,66
+RUI|81:53
+I WiSH|86:53
+FLOW|75.6:53
+光永亮太|80:53
+玉置成実|88:53
+day after tomorrow|78.7:53
+柴咲コウ|81:54
+ジョアン|92:54,55
+NEWS|86:64;85.9:54-56;85.5:57-60
+MONGOL800|81:54
+くず|69.5:54
+&G|73:54
+修二と彰|85.5:55,56
+トラジ・ハイジ|76.5:55
+BENNIE K|81:55
+Janne Da Arc|75:55
+トンガリキッズ|x:55
+アンダーグラフ|78.25:55
+Crystal Kay|86:55
+HIGH and MIGHTY COLOR|86:55
+山下智久|85:56,60,67
+湘南乃風|76.7:56
+Kaoru Amane|86:56
+Bank Band|66.8:56
+タッキー&翼|81.5:56
+Kitty GYM|85:56
+堂本光一|79:56
+手嶌葵|87:56,66
+K|83:56
+GReeeeN|80.75+70:57-59,67
+平野綾|87:57
+加藤英美里|83:57
+福原香織|86:57
+遠藤綾|80:57
+おしりかじり虫|x:57
+テゴマス|86.5:57
+SoulJa|83:58
+清水翔太|89:58,59,75
+Spontania|x:58
+ROCK'A'TRENCH|x:59
+JAY'ED|81:59
+ヒルクライム|80:59
+さかいゆう|79:59
+加藤ミリヤ|88:59
+LANDS|84:60
+TEE|82:60
+moumoon|81:60
+高橋優|83:61
+チーム・アミューズ!!|x:61
+のあのわ|x:61
+シェネル|83:61,62,65,67
+エイトレンジャー|83:62,64
+家入レオ|94:62-65
+Ms.OOJA|82:62
+EXILE TRIBE|x:62
+ケラケラ|86:63
+The MONSTERS|81:63
+秦基博|80:64-66
+ONE OK ROCK|88:64,66-69
+SPICY CHOCOLATE|x:64
+Rihwa|89:64
+ジャニーズWEST|91.1:64
+キング・クリームソーダ|x+64,65:64
+UNISON SQUARE GARDEN|85:65,66
+chay|90:65
+クマムシ|85:65
+ピコ太郎|73+66:66,67
+JY|94:66
+藤原さくら|95:66
+BIGBANG|88.4:66
+Flower|95.2:66
+BTS|94.3:67-72
+どうぶつビスケッツ×PPP|x:67
+亀梨和也|86:67
+[ALEXANDROS]|82.5:69
+Uru|x:69,70
+yama|x:70,71
+ヨルシカ|x:70,74
+三浦春馬|90:70
+Novelbright|96:70-73
+Rin音|98:70
+優里|94:71-74
+Eve|95:71,72
+川崎鷹也|95:71,72
+変態紳士クラブ|97.5:71,72
+BLOOM VASE|x:71
+Tani Yuuki|98:72-74
+Kep1er|101.8:72
+なとり|103:73,76
+NewJeans|105.4+73:73
+MY FIRST STORY|90.5:73,74
+Jung Kook|97:73,74
+百足|100:73
+韻マン|101:73
+MAISONdes|x:73
+SPYAIR|87.8:74
+シャイトープ|98.67:74
+友成空|102:74
+星街すいせい|x:74
+ロゼ|97:75
+AKASAKI|106:75
+KANA-BOON|91.25:76
+エンヤ|61+58
+加藤清史郎|101+59
+大橋のぞみ|99+59
+さくらまや|98+59
+スノープリンス合唱団|98.4+59
+スーザン・ボイル|61+59
+レディー・ガガ|86+61
+Dream5|97.4+64
+イディナ・メンゼル|71+64
+刀剣男士|91.63+68
+Aqours|94.11+68
+北島兄弟|81.5+68
+椎名林檎と宮本浩次|72+68
+YOSHIKI feat. KISS|56.8+69
+ビートたけし|47+69
+YOSHIKI|65+70,73
+THE LAST ROCKSTARS|71+72
+桑田佳祐 feat. 佐野元春ほか|55.6+72
+ハマいく|90+73
+クイーン+アダム・ランバート|59.3+73
+ポケットビスケッツ&ブラックビスケッツ|69.2+73
+竹下景子・武田鉄矢・田中健・松崎しげる|50.5+74
+高見のっぽ|34+56
+熊倉一雄|27+60
+三谷たくみ・横山だいすけ|84.5+60
+オースティン・マホーン|96+67
+ジャスミン|85:54,55
+あか組4|78.25:50
+</script>
+<script>
+{
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const probe=document.body.appendChild(document.createElement('i'));probe.hidden=true;const css=v=>{probe.style.color=`var(${v})`;return getComputedStyle(probe).color};
+// 動きを減らす設定。途中で切り替わったら、その場で最後の形にする
+const calm=[],rm=matchMedia('(prefers-reduced-motion:reduce)');let still=rm.matches;rm.addEventListener('change',()=>{still=rm.matches;if(still)calm.forEach(f=>f())});
+// --- データ：「名前|生まれ年(1900起点)=紅白の年:チャートの年;…」 年は1950起点、0は1953年1月の第3回
+const span=s=>s?s.split(',').flatMap(p=>{const [a,b=a]=p.split('-').map(Number);return Array.from({length:b-a+1},(_,i)=>a+i)}):[];
+const K={},C={},ACT={};
+for(const l of $('data').textContent.trim().split('\n')){const i=l.lastIndexOf('|'),n=l.slice(0,i),o=ACT[n]={n,k:[],c:[]};
+ for(const seg of l.slice(i+1).split(';')){const m=seg.match(/^(x|-?[\d.]+)(?:=([\d,-]+))?(?:\+([\d,-]+))?(?::([\d,-]+))?$/),b=m[1]==='x'?null:+m[1];
+  for(const [D,g,q,sp] of [[K,m[2],'k',0],[K,m[3],'k',1],[C,m[4],'c',0]])for(const y of span(g)){const a=b===null?null:Math.round(((y||3)+50-b)*10)/10;(D[y]??=[]).push({n,a,b,y,sp});o[q].push({y,a,b,sp})}}}
+const yname=y=>y?1950+y:'1953年1月',ages=l=>l.filter(d=>d.a!==null),cnt=(l,a,b)=>l.filter(d=>d.a!==null&&d.a>=a&&d.a<b).length;
+const med=l=>{const v=ages(l).map(d=>d.a).sort((a,b)=>a-b),n=v.length;return n%2?v[(n-1)/2]:(v[n/2-1]+v[n/2])/2};
+const fa=a=>a===null?'年齢は集計に入れていない':(Number.isInteger(a)?a:a.toFixed(1))+'歳';
+// --- 吹き出し
+const tip=$('tip');
+const showTip=(h,x,y)=>{tip.innerHTML=h;tip.style.opacity=1;const r=tip.getBoundingClientRect();tip.style.transform=`translate(${Math.max(6,Math.min(innerWidth-r.width-6,x-r.width/2))}px,${y-r.height-14<4?y+16:y-r.height-14}px)`};
+const hideTip=()=>tip.style.opacity=0;
+const nearDot=e=>{const s=e.target.closest?.('svg.dots');if(!s)return null;const r=s.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,d=150;for(const c of s.querySelectorAll('[data-t]')){const q=c.getBBox(),dx=Math.max(q.x-x,0,x-q.x-q.width),dy=Math.max(q.y-y,0,y-q.y-q.height),z=dx*dx+dy*dy;if(z<d){d=z;b=c}}return b};
+const onPt=e=>{if(e.target.tagName==='CANVAS'||e.target.closest?.('.maku.gl'))return;const t=nearDot(e)||e.target.closest?.('[data-t]');t?showTip(esc(t.dataset.t),e.clientX,e.clientY):hideTip()};
+document.addEventListener('pointermove',onPt);document.addEventListener('pointerdown',onPt);
+const few=(l,n=8)=>l.length>n?l.slice(0,n).join('、')+` ほか${l.length-n}組`:l.join('、');
+addEventListener('scroll',hideTip,{passive:true});
+// --- 年齢順に積む布切れ（1歳で1列、1組で1枚）
+const scale=(W,a0,a1,h)=>{const u=W/(a1-a0),g=Math.max(1,u*.16);return{x:a=>(a-a0)*u,u,w:u-g,g,h}};
+const pile=(l,s,base,dir)=>{const col={};return ages(l).slice().sort((a,b)=>a.a-b.a).map(d=>{const c=Math.floor(d.a),n=col[c]=(col[c]||0)+1;return{...d,x:s.x(c)+s.g/2,y:dir>0?base+(n-1)*s.h:base-n*s.h+1.5,w:s.w,h:s.h-1.5}})};
+const cloth=(d,fill,t)=>`<rect x="${d.x}" y="${d.y}" width="${d.w}" height="${d.h}" fill="${fill}" data-t="${esc(d.n)} ${fa(d.a)}${t||''}"/>`;
+// --- 図の動き。どこで割り込まれても、今の位置と速さから続く
+let kbd=false;addEventListener('keydown',()=>kbd=true,true);addEventListener('pointerdown',()=>kbd=false,true);
+const live=new Set;let lt=0;const loop=t=>{const dt=Math.min(.034,(t-lt)/1000);lt=t;for(const f of live)if(!f(dt))live.delete(f);if(live.size)requestAnimationFrame(loop)};
+const move=f=>{if(!live.size){lt=performance.now();requestAnimationFrame(loop)}live.add(f)};
+const spring=(o,k,to,w,dt)=>{const v='v'+k,d=o[k]-to,q=((o[v]||0)+w*d)*dt,e=Math.exp(-w*dt);o[k]=to+(d+q)*e;o[v]=((o[v]||0)-w*q)*e;if(Math.abs(o[k]-to)<.05&&Math.abs(o[v])<2){o[k]=to;o[v]=0;return false}return true};
+const mk=(n,p)=>{const e=document.createElementNS(NS,n);p.append(e);return e},at=(e,o)=>{for(const k in o)e.setAttribute(k,o[k])};
+const draws=[];const onsize=(el,f)=>{let w=0;draws.push(f);new ResizeObserver(()=>{if(el.clientWidth!==w){w=el.clientWidth;f()}}).observe(el)};
+
+const TN=n=>n==='西川貴教 (T.M.R.)'?'T.M.Revolution':n;
+$('maku').innerHTML=ages(K[76]).slice().sort((a,b)=>a.a-b.a).map((d,i)=>{const j=i+(d.a>=45?10:0);return `<div class="${j>24?'r ':''}${i===25?'r1 ':''}${i===24||i===46?'e ':''}${[0,24,25,46].includes(i)?'m':''}" style="--i:${j};--a:${d.a}" data-t="${esc(TN(d.n))} ${fa(d.a)}"><b${/[A-Za-z&]/.test(d.n)?' class="la"':''}>${esc(TN(d.n))}</b><small>${Math.floor(d.a)}</small></div>`}).join('');
+$('meibo').innerHTML=ages(K[76]).slice().sort((a,b)=>a.a-b.a).map(d=>`<li><span>${Math.floor(d.a)}</span>${esc(TN(d.n))}</li>`).join('');
+// 綱と上端の帯。帯は35〜44歳で切れ、綱だけが渡る
+const tsuna=(W,H,pins,t0,sag,R,obis,gap)=>{const at=x=>{let i=pins.findIndex((p,k)=>x<=pins[k+1]);if(i<0)i=pins.length-2;const a=pins[i],b=pins[i+1],q=(x-a)/(b-a);return t0+sag(i)*4*q*(1-q)},sl=x=>(at(x+1)-at(x-1))/2,off=(x,d)=>{const m=sl(x),n=Math.hypot(1,m);return `${(x-d*m/n).toFixed(1)} ${(at(x)+d/n).toFixed(1)}`},line=(a,b,d=0)=>{const p=[],n=Math.ceil((b-a)/6);for(let i=0;i<=n;i++)p.push(off(a+(b-a)*i/n,d));return p.join('L')};
+ let yori='',wa='';const p=R*3.4;for(let x=-p;x<W+p;x+=p)yori+=`M${off(x,-R)}L${off(x+p*.5,-R)}L${off(x+p*.5+R*1.5,R)}L${off(x+R*1.5,R)}Z`;
+ for(const [a,b] of obis){const n=Math.max(2,Math.round((b-a)/gap)),w=R*2.5;for(let i=0;i<=n;i++){const x=a+w/2+(b-a-w)*i/n,g=Math.atan(sl(x))*57.3;wa+=`<g transform="translate(${x} ${at(x)}) rotate(${g})"><rect x="${-w/2}" y="${-R-1.2}" width="${w}" height="${2*R+4}" rx="1" fill="var(--maku)"/><rect x="${-w/2}" y="${R+.4}" width="${w}" height="1.2" fill="var(--wa)" opacity=".55"/></g>`}}
+ return `${obis.map(([a,b])=>`<path d="M${line(a,b,1)}L${b} ${H}H${a}Z" fill="var(--maku)"/>`).join('')}<path d="M${line(0,W)}" fill="none" stroke="#cbb9b8" stroke-width="${2*R+1.2}"/><path d="M${line(0,W)}" fill="none" stroke="#fff" stroke-width="${2*R}"/><path d="${yori}" fill="var(--maku)"/>${wa}`};
+const rope={y:0,v:0,draw(){}}; // 空席に渡した綱のはずみ
+{const s=$('tsuna'),hr=$('hero'),f=()=>{const W=s.clientWidth,H=s.clientHeight,sm=W<1000,u=sm?Math.floor(W/58):W/58,ex=W-58*u;hr.style.setProperty('--u',u+'px');hr.style.setProperty('--ex',ex+'px');
+ const [A,B,C,D]=sm?[.5*u+1,25*u+1,35.5*u+ex+1,57*u+ex+1]:[.73*u,25.27*u,35.73*u,57.27*u];
+ rope.draw=()=>s.innerHTML=tsuna(W,H,[0,12.6*u,25.2*u,35.7*u+ex,46.5*u+ex,W],sm?9:11,i=>i===2?(sm?7:13)+Math.max(-6,Math.min(6,rope.y))*(sm?.6:1):(sm?3:5)-Math.max(-6,Math.min(6,rope.y))*.35,sm?2.4:3,[[A,B],[C,D]],sm?46:92);rope.draw()};f();draws.push(f);new ResizeObserver(f).observe(s)}
+// --- 幕の動き。上端を留めた布として計算し、止まれば図の寸法どおりに戻る
+{const mk=$('maku'),hr=$('hero'),cv=document.createElement('canvas'),gl=still?null:cv.getContext('webgl',{antialias:true});
+if(gl){cv.id='nuno';cv.setAttribute('aria-hidden','true');mk.before(cv);mk.classList.add('gl');
+ const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o},pg=gl.createProgram();
+ gl.attachShader(pg,sh(gl.VERTEX_SHADER,'attribute vec2 p;attribute vec3 c;uniform vec2 r;varying vec3 v;void main(){v=c;gl_Position=vec4(p.x/r.x*2.-1.,1.-p.y/r.y*2.,0,1);}'));
+ gl.attachShader(pg,sh(gl.FRAGMENT_SHADER,'precision mediump float;varying vec3 v;void main(){gl_FragColor=vec4(v,1);}'));gl.linkProgram(pg);gl.useProgram(pg);
+ const rl=gl.getUniformLocation(pg,'r');gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());['p','c'].forEach((n,i)=>{const l=gl.getAttribLocation(pg,n);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,i?3:2,gl.FLOAT,false,20,i*8)});
+ const M=18,V=20,el=[...mk.children],N=el.length,CUT=el.findIndex(e=>e.classList.contains('r1')),S=el.map(()=>({x:new Float32Array(M+1),z:new Float32Array(M+1),vx:new Float32Array(M+1),vz:new Float32Array(M+1)}));
+ let off=false,g=[],W=0,H=0,GR=0,KP=1,PH=1,red,wht,ink,buf=new Float32Array(0),nb=0,hot=new Float32Array(N),pickd=-1,raf=0,last=0,T=-1,ptr=null,again=null,cand=-2,since=0;
+ const len=b=>{const q=document.createRange();q.selectNodeContents(b);return q.getBoundingClientRect().height};
+ const rgb=v=>{const m=css(v).match(/[\d.]+/g).map(Number);return css(v).startsWith('color')?m:m.map(q=>q/255)};
+ const lay=()=>{const sm=innerWidth<1000;W=cv.clientWidth;H=cv.clientHeight;const dp=Math.min(2,devicePixelRatio||1);cv.width=Math.round(W*dp);cv.height=Math.round(H*dp);gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(rl,W,H);red=rgb('--maku');wht=rgb('--shiro');ink=[.09,.09,.09];red.k=red.map((q,i)=>q*[.36,.12,.3][i]);wht.k=wht.map((q,i)=>q*[.5,.43,.44][i]);ink.k=[.03,.03,.03];
+  const ox=cv.getBoundingClientRect(),sn=v=>Math.round(v*dp)/dp;g=el.map(e=>{const r=e.getBoundingClientRect(),x=r.left-ox.left,u=r.width,b=e.firstChild,l=sn(sm?x+1:x+u*.23),q=sn(sm?x+u/2+1:x+u*.77);return{u,l,r:q,w:e.classList.contains('e')?null:sn(sm?x+u+1:x+u*1.23),L:sn(r.bottom-ox.top-22),m:(l+q)/2,b,up:0,vu:0,t:Math.min(r.height*.5,9+len(b)/2),s:b.nextSibling}});GR=5*Math.max(...g.map(q=>q.L));KP=Math.min(14,Math.max(1,(25/g[0].u)**2));PH=Math.min(1,Math.sqrt(g[0].u/25));const n=g.reduce((a,q)=>a+(q.w?4:2),0)*V*6*5+N*24*5;if(buf.length<n)buf=new Float32Array(n)};
+ // 列cは布の番号（小数可）、sは上端からの深さ
+ const row=(a,j,s)=>{const q=Math.min(1,s/g[j].L)*M,i=Math.min(M-1,q|0),f=q-i;return a[i]+(a[i+1]-a[i])*f},at=(k,c,s,lo,hi)=>{const i=Math.floor(c),f=c-i,p=d=>row(S[Math.max(lo,Math.min(hi,i+d))][k],Math.max(lo,Math.min(hi,i+d)),s),a=p(-1),b=p(0),e=p(1),h=p(2);return b+.5*f*(e-a+f*(2*a-5*b+4*e-h+f*(3*(b-e)+h-a)))};
+ const late=j=>.001*(9+5*Math.sin(j*PH*.55)+3*Math.sin(j*PH*1.3+1)),fall=(j,t=T)=>t<0?1e9:.5*GR*Math.max(0,t-late(j))**2;
+ const lum=(q,w)=>q>0?1+.08*w*(1-Math.exp(-q*4)):1-.44*w*(1-Math.exp(q*2.2));
+ const paint=()=>{if(off)return;let k=0;const put=(x,y,c,d)=>{buf[k++]=x;buf[k++]=y;for(let i=0;i<3;i++)buf[k++]=Math.min(1,d<1?c[i]+(c.k[i]-c[i])*(1-d):c[i]*d)};
+  g.forEach((q,j)=>{const lo=j<CUT?0:CUT,hi=j<CUT?CUT-1:N-1,F=fall(j),len=Math.min(q.L,F),st=S[j],hz=1-Math.max(0,q.up)/q.L,col=hot[j]>0?Object.assign(red.map((v,i)=>v+(ink[i]-v)*hot[j]**2),{k:red.k.map((v,i)=>v+(ink.k[i]-v)*hot[j]**2)}):red;
+   const ys=[0];for(let i=1;i<=V;i++){const a=len*(i-1)/V,b=len*i/V,dx=row(st.x,j,b)-row(st.x,j,a),dz=row(st.z,j,b)-row(st.z,j,a),d=b-a;ys.push(ys[i-1]+Math.sqrt(Math.max(0,d*d-Math.min(.9*d*d,dx*dx+dz*dz)))*hz)}
+   const strip=(x0,x1,col)=>{const xs=[x0,(x0+x1)/2,x1],P=xs.map(x=>{const c=j+(x-q.m)/q.u,o=[];for(let i=0;i<=V;i++){const s=len*i/V,zx=(at('z',c+.3,s,lo,hi)-at('z',c-.3,s,lo,hi))/(.6*q.u),d=q.L/M,zs=(row(st.z,j,s+d)-row(st.z,j,Math.max(0,s-d)))/(2*d);o.push([x+at('x',c,s,lo,hi),ys[i],lum(-zx*.62-zs*.5,Math.min(1,s/q.L*4))])}return o});
+    for(let a=0;a<2;a++)for(let i=0;i<V;i++){const A=P[a][i],B=P[a+1][i],C=P[a][i+1],D=P[a+1][i+1];for(const v of [A,B,C,B,D,C])put(v[0],v[1],col,v[2])}
+    if(F<q.L){const h=2+9*Math.sqrt((q.L-F)/600),y=ys[V],a=P[0][V][0],b=P[2][V][0],la=P[0][V][2],lb=P[2][V][2],R=[[y-h*.4,1],[y+h*.2,1.03],[y+h,.7]];for(let i=0;i<2;i++){const [ya,da]=R[i],[yb,db]=R[i+1];for(const [x,yy,d] of [[a,ya,da*la],[b,ya,da*lb],[a,yb,db*la],[b,ya,da*lb],[b,yb,db*lb],[a,yb,db*la]])put(x,yy,col,d)}}};
+   if(q.w)strip(q.r,q.w,wht);strip(q.l,q.r,col);
+   const t=q.t,sk=row(st.x,j,t)/t;q.b.style.transform=sk?`matrix(1,0,${sk.toFixed(5)},1,0,0)`:'';q.b.style.clipPath=F<q.L?`inset(0 0 ${q.L-F}px)`:'';q.s.style.transform=T<0&&!raf?'':`translate(${st.x[M].toFixed(2)}px,${(ys[V]-len).toFixed(2)}px)`;q.s.classList.toggle('mada',F<q.L)});
+  nb=k;gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.bufferData(gl.ARRAY_BUFFER,buf.subarray(0,nb),gl.DYNAMIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,nb/5)};
+ const step=dt=>{let e=0;if(T>=0){const t0=T;T+=dt;let all=true;g.forEach((q,j)=>{const a=fall(j,t0),b=fall(j);if(b<q.L)all=false;if(a<q.L&&b>=q.L){rope.v-=q.L/GR*5*(j<CUT?18:12);q.vu+=.42*q.L;const v=Math.sqrt(2*GR*q.L),s=S[j],p=j*PH,k=Math.min(1,q.L*10/GR)**1.5;for(let i=1;i<=M;i++){const f=(i/M)**3;s.vz[i]+=f*v*k*(.22+.1*Math.sin(p*.83+.4)+.07*Math.sin(p*1.71+2)+.06*Math.sin(p*2.6+.7));s.vx[i]+=f*v*k*(.055*Math.sin(p*.47+1)+.04*Math.sin(p*1.23))}}});if(all)T=-1}
+  for(let j=0;j<N;j++){const s=S[j],q=g[j],lo=j<CUT?0:CUT,hi=j<CUT?CUT-1:N-1,k=GR/q.L*M*M,A=j>lo?j-1:j,B=j<hi?j+1:j;
+   for(const [u,v,c,cp] of [['x','vx',1.5,170*KP],['z','vz',2.4,60*KP]]){const U=s[u],Q=s[v],ua=S[A][u],ub=S[B][u];
+    for(let i=1;i<=M;i++){const t0=1-(i-.5)/M,t1=1-(i+.5)/M,d=q.L*i/M;let ac=i<M?k*(t1*(U[i+1]-U[i])-t0*(U[i]-U[i-1])):-2*k*t0*(U[M]-U[M-1]);ac+=cp*(ua[i]+ub[i]-2*U[i]);
+     if(T>=0&&u==='z')ac+=GR*.5*i/M*Math.sin(j*PH*.61+T*8)*Math.cos(j*PH*.27-T*5);const n=(Q[i-1]+(i<M?Q[i+1]:Q[i])-2*Q[i])*34;ac+=n-(c+5/(1+Math.abs(Q[i])/14))*Q[i];
+     if(ptr&&ptr.w>0){const dx=(q.m+U[i]-ptr.x)/(q.u*1.5),dy=(d-ptr.y)/70,w=Math.exp(-dx*dx-dy*dy)*ptr.w;ac+=u==='x'?(ptr.vx*.55-Q[i])*w*14:(-Math.hypot(ptr.vx,ptr.vy)*.8-Q[i])*w*11}
+     Q[i]+=ac*dt;const m=Math.abs(Q[i])+Math.abs(U[i])*4;if(m>e)e=m}
+    }}
+  for(const s of S)for(let i=1;i<=M;i++){s.x[i]+=s.vx[i]*dt;s.z[i]+=s.vz[i]*dt} // 位置は全員の速さが決まってから進める（1枚ずつ進めると左右が非対称になり発散する）
+  rope.v+=(-rope.y*330-rope.v*3.4)*dt;rope.y+=rope.v*dt;e=Math.max(e,Math.abs(rope.y)*6+Math.abs(rope.v)*.3);for(const q of g){q.vu+=(-484*q.up-15.4*q.vu)*dt;q.up+=q.vu*dt;e=Math.max(e,Math.abs(q.up)*4+Math.abs(q.vu)*.3)}
+  if(ptr)ptr.w=Math.max(0,ptr.w-dt*9);return e};
+ const tick=t=>{const dt=Math.min(.1,(t-last)/1000||.016);last=t;const n=Math.ceil(dt*240);let e=0,hv=false;for(let j=0;j<N;j++){const to=j===pickd?1:0;if(hot[j]!==to){hot[j]=to?Math.min(1,hot[j]+dt/.08):Math.max(0,hot[j]-dt/.08);hv=true}}for(let i=0;i<n;i++)e=step(dt/n);
+  if(!(e<1e5)||T<0&&e<2.5&&!hv&&!(ptr&&ptr.w>0)){T=-1;S.forEach(s=>{for(const k in s)s[k].fill(0)});rope.y=rope.v=0;rope.draw();raf=0;paint();pick();return}raf=requestAnimationFrame(tick);if(again){const j=again.no?-1:choose(again.x,again.y);if(j===pickd)cand=-2;else if(j!==cand){cand=j;since=t}else if(t-since>40){cand=-2;pick()}}if(Math.abs(rope.y)>.02)rope.draw();paint()};
+ // 指した布は、しなった先の位置で選ぶ
+ const choose=(x,y)=>{let b=-1,m=1e9;g.forEach((q,j)=>{if(y<0||y>Math.min(q.L+22,fall(j)))return;const d=Math.abs(x-q.m-row(S[j].x,j,y));if(d<q.u*.62&&d<m){m=d;b=j}});return b},point=(j,x,y)=>{if(j>=0)showTip(esc(el[j].dataset.t),x,y);else if(pickd>=0)hideTip();if(j===pickd)return;pickd=j;if(still||off){hot.fill(0);if(j>=0)hot[j]=1;paint()}else wake()};
+ const wake=()=>{if(!raf&&!off&&!still){last=performance.now();raf=requestAnimationFrame(tick)}};
+ const reset=()=>{S.forEach(s=>{for(const k in s)s[k].fill(0)});lay();paint()};
+ T=scrollY<hr.offsetHeight*.5?0:-1;lay();paint();const ro=new ResizeObserver(()=>{if(!off&&(cv.clientWidth!==W||cv.clientHeight!==H))reset()});ro.observe(cv);draws.push(()=>{if(!off){lay();paint()}});calm.push(()=>{cancelAnimationFrame(raf);raf=0;T=-1;rope.y=rope.v=0;rope.draw();if(!off)reset()});if(T===0)raf=requestAnimationFrame(t=>{last=t;raf=requestAnimationFrame(tick)});
+ // 名前はすぐ出す。布の黒は80msかけて後半で濃くなるので、速く払うと染まりきる前に通り過ぎる
+ const pick=()=>{if(off||!again)return;const {x,y,cx,cy,no}=again;point(no?-1:choose(x,y),cx,cy)};
+ const onHr=e=>{if(off)return;const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,t=e.timeStamp,d=Math.max(8,t-(ptr?.t||0)),c=v=>Math.max(-1600,Math.min(1600,v)),n=ptr&&t-ptr.t<80&&e.type==='pointermove';ptr={x,y,t,vx:n?c((x-ptr.x)/d*1000):0,vy:n?c((y-ptr.y)/d*1000):0,w:n?1:0};if(n&&T<0)wake();again={x,y,cx:e.clientX,cy:e.clientY,no:!!e.target.closest?.('.lead')};pick()};
+ hr.addEventListener('pointermove',onHr);hr.addEventListener('pointerdown',onHr);hr.addEventListener('pointerleave',e=>{ptr=again=null;if(e.pointerType!=='touch')point(-1)});addEventListener('scroll',()=>{again=null;if(pickd>=0)point(-1)},{passive:true});
+ cv.addEventListener('webglcontextlost',()=>{cancelAnimationFrame(raf);off=true;ro.disconnect();rope.y=rope.v=0;rope.draw();mk.classList.remove('gl');cv.remove();g.forEach(q=>{q.b.style=q.s.style='';q.s.classList.remove('mada')})});
+ if(window.__t)window.__nuno={step:(dt)=>step(dt),paint(){rope.draw();paint()},rope,S,get T(){return T},get idle(){return!raf},stop(){cancelAnimationFrame(raf);raf=1},poke(p){ptr=p}}
+}}
+// 章の変わり目に綱を渡す
+document.querySelectorAll('.watari').forEach(s=>onsize(s,()=>{const W=s.clientWidth,n=W<700?2:4;s.innerHTML=tsuna(W,0,Array.from({length:n+1},(_,i)=>W*i/n),9,()=>W<700?12:18,W<1000?2.4:3,[],1)}));
+
+const ys=[1,2,0,3,...Array.from({length:73},(_,i)=>i+4)];
+let lo=35;const strip=(ani=0)=>{const s=$('strip'),OX=34,W=s.clientWidth-OX,H=218,b=172,lw=W<520?34:40,bw=(W-lw)/76,v=ys.map(y=>cnt(K[y],lo,lo+10)),mx=Math.max(...v),h=q=>q*(b-28)/26,last=v.at(-1),prev=v.slice(0,-1),mn=Math.min(...prev),z=prev.filter(q=>!q).length,top=prev.indexOf(mx)<0?0:prev.indexOf(mx);
+ if(s._W!==W){s._W=W;ani=0;s.innerHTML=`<g transform="translate(${OX} 0)">${[10,20].map(q=>`<path d="M0 ${b-h(q)}H${W}" stroke="var(--line)"/><text x="${-OX}" y="${b-h(q)+5}" font-size="13" style="fill:var(--sub)">${q}組</text>`).join("")}<g fill="var(--k)">${v.map((q,i)=>`<rect class="bo" x="${i===76?W-lw/2-bw/2:i*bw+3}" width="${Math.max(1.5,bw-2)}"/>`).join('')}</g><path d="M0 ${b}H${W}" stroke="var(--ink)" stroke-width="2"/>${v.map((q,i)=>`<rect class="ht" x="${i===76?W-lw:i*bw+2}" y="0" width="${i===76?lw:bw}" height="${b}" fill="transparent"/>`).join('')}`
+  +(W<520?[1960,1980,2000]:[1960,1980,2000,2020]).map(Y=>`<text x="${(Y-1950+.5)*bw+3}" y="${b+22}" text-anchor="middle" font-size="14">${Y}年</text>`).join('')+`<text class="mx" text-anchor="middle" font-size="14" font-weight="700"></text><text x="${W-lw/2+(W<560?3:0)}" text-anchor="middle" class="num" font-size="34" style="fill:var(--k)"></text><text x="${W}" y="${b+22}" text-anchor="end" font-size="14" font-weight="700">2026年</text>`+[[0,39,'昭和'],[39,69,'平成'],[69,77,'令和']].map(([p,q,n])=>`<path d="M${p*bw+3} ${b+44}H${q===77?W:q*bw}" stroke="var(--none)" stroke-width="2"/><text x="${q===77?(p*bw+W)/2:(p+q)/2*bw+2}" y="${b+40}" text-anchor="middle" font-size="13" style="fill:var(--sub)">${n}</text>`).join('')+'</g>';
+  s._b=[...s.querySelectorAll('.bo')].map(e=>({e,h:0}));s._t=[...s.querySelectorAll('.ht')];s._m=s.querySelector('.mx');s._n=s.querySelector('.num')}
+ s._b.forEach((o,i)=>o.to=h(v[i]));s._t.forEach((e,i)=>e.dataset.t=`${yname(ys[i])}${ys[i]?'年':''} ${v[i]}組`);
+ const put=()=>{for(const o of s._b){o.e.setAttribute('y',b-o.h);o.e.setAttribute('height',Math.max(0,o.h))}s._m.setAttribute('y',b-s._b[s._p].h-7);s._n.setAttribute('y',b-s._b[76].h-6)};
+ s._p=top;s._m.setAttribute('x',Math.max(10,Math.min(W-8,(top+.5)*bw+3)));s._m.textContent=mx;s._n.textContent=last;
+ s._f??=dt=>{let on=false;for(const o of s._b)on=spring(o,'h',o.to,44,dt)||on;s._put();return on};s._put=put;
+ if(ani&&!still)move(s._f);else{live.delete(s._f);for(const o of s._b){o.h=o.to;o.vh=0}put()}
+ $('wo').textContent=`${lo}〜${lo+9}歳`;$('wt').textContent=`2026年は${last}組。それ以前の76回は最少${mn}組、最多${mx}組${z?`、0組の年が${z}回`:''}。`};
+$('wr').addEventListener('input',e=>{lo=+e.target.value;strip(!kbd)});
+calm.push(()=>strip());
+onsize($('strip'),strip);
+
+// --- 77回分の図版（canvas）。1マスが年×年齢、濃さが組数
+const F=(w,s)=>`${w} ${s}px "Zen Kaku Gothic New","Hiragino Sans","Noto Sans CJK JP",sans-serif`,dark=()=>{const m=css('--bg').match(/[\d.]+/g).map(Number);return m[0]<(m[0]<=1&&m[2]<=1?.5:128)},AL5=()=>dark()?[0,.44,.6,.74,.88,1]:[0,.3,.5,.68,.84,1];
+const cells=(D,yy)=>yy.map(y=>{const g={};for(const d of ages(D[y]))(g[Math.floor(d.a)]??=[]).push(d);return g});
+const KY=ys,CY=Array.from({length:59},(_,i)=>18+i),CK=cells(K,KY),CC=cells(C,CY);
+const board=(id,f)=>{const cv=$(id),x=cv.getContext('2d');cv._hit=[];const go=()=>{const W=cv.clientWidth,H=cv.clientHeight,dp=Math.min(3,devicePixelRatio||1);if(!W)return;cv.width=Math.round(W*dp);cv.height=Math.round(H*dp);x.setTransform(dp,0,0,dp,0,0);x.clearRect(0,0,W,H);cv._hit=[];f(x,W,H,cv._hit)};draws.push(go);new ResizeObserver(go).observe(cv);
+ const near=e=>{const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;let b=null,d=e.pointerType==='touch'?100:16;for(const h of cv._hit){const dx=Math.max(h[0]-px,0,px-h[0]-h[2]),dy=Math.max(h[1]-py,0,py-h[1]-h[3]),q=dx*dx+dy*dy;if(q<d){d=q;b=h}}b?showTip(b[4],e.clientX,e.clientY):hideTip()};cv.addEventListener('pointermove',near);cv.addEventListener('pointerdown',near);cv.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')hideTip()})};
+const tx=(x,s,px,py,al='left',w=700,z=14,col='--ink')=>{x.font=F(w,z);x.textAlign=al;x.lineJoin='round';x.lineWidth=5;x.strokeStyle=css('--bg');x.globalAlpha=1;x.strokeText(s,px,py);x.fillStyle=css(col);x.fillText(s,px,py)};
+const hitT=(y,l,nm)=>`<b>${few(l.map(d=>esc(d.n)),5)}</b><br>${yname(y)}${y?'年':''} ${nm} ${fa(Math.floor(l[0].a)).replace('歳','')}歳`;
+const weave=(G,Y,D,nm,col,md,top=90)=>(x,W,H,hit)=>{const al=AL5(),L=30,T=22,B=30,n=Y.length,cw=(W-L-7)/n,rh=(H-T-B)/(top-5),X=i=>L+i*cw,YY=a=>H-B-(a+1-5)*rh,ink=css('--ink');
+ for(const a of [20,40,60,80]){x.globalAlpha=.16;x.fillStyle=ink;x.fillRect(L,YY(a)+rh/2,W-L,1);tx(x,a+(a===80?'歳':''),0,YY(a)+rh/2+5,'left',400,13,'--sub')}
+ const c=css(col),kt=css('--ink');G.forEach((g,i)=>{for(const a in g){const l=g[a],me=nm==='紅白'&&l.some(d=>d.n==='北島三郎');x.globalAlpha=me?1:al[Math.min(5,l.length)];x.fillStyle=me?kt:c;x.fillRect(X(i)+cw*.06,YY(+a)+.4,cw*.88,rh-.8);hit.push([X(i),YY(+a),cw,rh,hitT(Y[i],l,nm)])}});x.globalAlpha=1;
+ const M=Y.map((y,i)=>[X(i)+cw/2,YY(med(D[y])-.5)]);x.lineJoin='round';for(const [w,k] of [[6,'--bg'],[2.5,'--ink']]){x.strokeStyle=css(k);x.lineWidth=w;x.beginPath();M.forEach(p=>x.lineTo(...p));x.stroke()}
+ for(const y of W<420?[1960,1980,2000,2020]:[1960,1970,1980,1990,2000,2010,2020]){const i=Y.indexOf(y-1950);if(i>=0)tx(x,W<420?'’'+String(y).slice(2):y,X(i)+cw/2,H-8,'center',400,13,'--sub')}
+ md.map(m=>W<560&&nm==='紅白'&&m[0]===51?[51,0,2,'center']:m).forEach(([y,dx,la,al,pre])=>{const i=Y.indexOf(y),v=med(D[y]),px=X(i)+cw/2,py=YY(v-.5),dy=YY(la)-py;x.fillStyle=css('--bg');x.beginPath();x.arc(px,py,6.5,0,7);x.fill();x.fillStyle=ink;x.beginPath();x.arc(px,py,4.5,0,7);x.fill();x.strokeStyle=ink;x.lineWidth=1;x.beginPath();x.moveTo(px,py);x.lineTo(px,py+dy+(dy>0?-14:5));x.stroke();tx(x,`${pre||''}${1950+y}年 ${fa(v)}`,px+dx,py+dy,al)});
+ if(nm==='紅白'){tx(x,'北島三郎',X(KY.indexOf(41))-6,YY(55)-4,'right',900,15);tx(x,'82歳',X(KY.indexOf(68))-6,YY(82)+rh,'right')}};
+board('p1',weave(CK,KY,K,'紅白','--k',[[20,0,7,'center','中央値 '],[51,-8,50,'right'],[76,0,11,'right']]));
+board('p2',weave(CC,CY,C,'チャート','--c',[[51,0,7,'center','中央値 '],[76,0,13,'right']],78));
+// 35〜44歳だけを抜き出す
+const kosa=()=>$('kosa').innerHTML='同じ年齢の組数'+AL5().slice(1).map((a,i)=>`<span><i style="opacity:${a}"></i>${i+1}${i===4?'組以上':''}</span>`).join('');kosa();draws.push(kosa);
+board('p3',(x,W,H,hit)=>{const al=AL5(),L=30,T=34,B=30,cw=(W-L)/77,rh=(H-T-B)/10,X=i=>L+i*cw,YY=a=>T+(44-a)*rh,c=css('--k');x.fillStyle=css('--soft');x.fillRect(L,T,W-L,rh*10);
+ CK.forEach((g,i)=>{for(let a=35;a<45;a++){const l=g[a];if(!l)continue;x.fillStyle=css('--bg');x.globalAlpha=1;x.fillRect(X(i),YY(a),cw,rh);x.globalAlpha=al[Math.min(5,l.length)];x.fillStyle=c;x.fillRect(X(i)+cw*.06,YY(a)+.6,cw*.88,rh-1.2);hit.push([X(i),YY(a),cw,rh,hitT(KY[i],l,'紅白')])}});x.globalAlpha=1;
+ for(const a of [35,40,44])tx(x,a,0,YY(a)+rh/2+5,'left',400,13,'--sub');
+ hit.push([X(76),T,cw,rh*10,'<b>0組</b><br>2026年 紅白 35〜44歳']);x.strokeStyle=css('--ink');x.lineWidth=2;x.strokeRect(X(76)-.5,T-1,cw+.5,rh*10+2);
+ for(const [y,s,an] of [[41,'1991年 25組',W<420?'right':'center'],[69,'2019年 15組','right'],[76,W<800?'0組':'2026年 0組','right']]){const i=KY.indexOf(y),px=X(i)+cw/2;x.fillStyle=css('--ink');x.fillRect(px-.75,T-10,1.5,9);tx(x,s,an==='right'&&y===76?W:px+(an==='right'?4:0),T-15,an)}
+ for(const y of W<560?[1960,1980,2000,2020]:[1960,1970,1980,1990,2000,2010,2020])tx(x,y,X(KY.indexOf(y-1950))+cw/2,H-8,'center',400,13,'--sub')});
+// 直近17年：各年の左が紅白、右がチャート。25〜54歳に寄せる
+board('p4',(x,W,H,hit)=>{const dim=dark()?.5:.38,L=30,T=12,B=30,cw=(W-L)/17,rh=(H-T-B)/30,X=i=>L+i*cw,YY=a=>T+(54-a)*rh,kc=css('--k'),cc=css('--c'),hw=cw*.43;
+ x.fillStyle=css('--soft');x.fillRect(L,YY(44),W-L,rh*10);for(const a of [25,30,35,40,44,50,54])tx(x,a+(a===54?'歳':''),0,YY(a)+rh/2+5,'left',400,13,'--sub');
+ for(let i=0;i<17;i++){const y=60+i;if(i){x.globalAlpha=.16;x.fillStyle=css('--ink');x.fillRect(X(i),T,1,rh*30);x.globalAlpha=1}[[CK[KY.indexOf(y)],kc,'紅白'],[CC[y-18],cc,'チャート']].forEach(([g,col,nm],r)=>{const x0=X(i)+cw*(r?.53:.05);for(const a in g){if(+a<25||+a>54)continue;const l=g[a];const inb=+a>=35&&+a<45;x.fillStyle=col;{x.globalAlpha=(inb?1:dim)*[0,.62,.82,1,1,1][Math.min(5,l.length)];x.fillRect(x0,YY(+a)+1,hw,rh-2)}hit.push([x0,YY(+a),hw,rh,hitT(y,l,nm)])}});x.globalAlpha=1;if(W>560||i%4===0)tx(x,W>800?1950+y:'’'+String(y-50),X(i)+cw/2,H-8,'center',i===16?700:400,13,i===16?'--ink':'--sub')}
+ hit.push([X(16),YY(44),cw*.5,rh*10,'<b>0組</b><br>2026年 紅白 35〜44歳']);x.strokeStyle=css('--ink');x.lineWidth=2;x.strokeRect(X(16)+1,YY(44),cw-2,rh*10)});
+
+// --- 真ん中の半分（上下の4分の1を外した範囲）の移り変わり
+const qt=(l,p)=>{const v=ages(l).map(d=>d.a).sort((a,b)=>a-b),k=(v.length-1)*p,i=Math.floor(k);return v[i]+((v[i+1]??v[i])-v[i])*(k-i)},r0=v=>Math.round(v);
+const haba=()=>{const s=$('haba'),W=s.clientWidth,sm=W<560,H=sm?380:440,L=30,R=sm?66:118,T=10,B=34,bw=(W-L-R)/77,X=i=>L+i*bw,y=a=>H-B-(a-15)/50*(H-T-B),e=ys.map(q=>[qt(K[q],.25),med(K[q]),qt(K[q],.75)]),c=CY.map(q=>[qt(C[q],.25),qt(C[q],.75)]),ln=j=>c.map((v,i)=>`${(X(i+18)+bw/2).toFixed(1)} ${y(v[j]).toFixed(1)}`).join('L'),mk2=(i,a,b)=>`<path d="M${X(i)+bw/2} ${y(a)}V${y(b)}" stroke="var(--ink)"/>`,f=sm?14:15,n72=ys.indexOf(22),n26=76,g=Math.max(.8,bw*.16);s.setAttribute('height',H);
+ const lab=(x,yy,t,k='',an='start')=>`<text x="${x}" y="${yy}" text-anchor="${an}" font-size="${f}" font-weight="700" style="paint-order:stroke;stroke:var(--bg);stroke-width:4px;${k}">${t}</text>`;
+ s.innerHTML=[20,30,40,50,60].map(a=>`<path d="M${L} ${y(a)}H${W-R}" stroke="var(--line)"/><text x="0" y="${y(a)+5}" font-size="13" style="fill:var(--sub)">${a}${a===60?'歳':''}</text>`).join('')
+ +e.map(([a,m,b],i)=>`<rect x="${X(i)+g/2}" y="${y(b)}" width="${bw-g}" height="${y(a)-y(b)}" fill="var(--jn)" opacity=".55"/><rect x="${X(i)+g/2}" y="${y(b)}" width="${bw-g}" height="4" fill="var(--k)"/><rect x="${X(i)+g/2}" y="${y(a)-4}" width="${bw-g}" height="4" fill="var(--k)"/><rect x="${X(i)+g/2}" y="${y(m)-1.25}" width="${bw-g}" height="2.5" fill="var(--bg)"/>`).join('')
+ +[0,1].map(j=>`<path d="M${ln(j)}" fill="none" stroke="var(--bg)" stroke-width="5" stroke-linejoin="round"/><path d="M${ln(j)}" fill="none" stroke="var(--c)" stroke-width="2.5" stroke-linejoin="round"/>`).join('')
+ +[1960,1970,1980,1990,2000,2010,2020].filter(q=>!sm||q%20===0).map(q=>`<text x="${X(ys.indexOf(q-1950))+bw/2}" y="${H-8}" text-anchor="middle" font-size="13" style="fill:var(--sub)">${q}</text>`).join('')
+ +`<path d="M${ys.map((q,i)=>q>=58?`${(X(i)+bw/2).toFixed(1)} ${(y(qt(K[q].filter(d=>!d.sp),.75))+2).toFixed(1)}`:0).filter(Boolean).join('L')}" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="2 3"/>`
+ +lab(W-R+8,y(e[76][2])+11,`${sm?'上端':'上端 '}${r0(e[76][2])}歳`,'fill:var(--k)')+(sm?lab(W-R+8,y(c[58][1])-10,'チャート','fill:var(--c)'):'')+lab(W-R+8,y(c[58][1])+(sm?7:5),`${sm?'':'チャート '}${r0(c[58][1])}歳`,'fill:var(--c)')+lab(W-R+8,y(e[76][0])+9,`${sm?'下端':'下端 '}${r0(e[76][0])}歳`,'fill:var(--k)')
+ +mk2(n72,e[n72][2]+.6,40)+lab(X(n72)+bw/2,y(40)-7,`1972年　${r0(e[n72][0])}〜${r0(e[n72][2])}歳`,'','middle')
+ +(i=>mk2(i,e[i][2]+.6,56)+lab(X(i)+bw/2,y(56)-7,`1999年　${r0(e[i][0])}〜${r0(e[i][2])}歳`,'','middle'))(ys.indexOf(49))
+ +e.map(([a,m,b],i)=>{const q=ys[i],v=c[q-18];return `<rect x="${X(i)}" y="${T}" width="${bw}" height="${H-T-B}" fill="transparent" data-t="${yname(q)}${q?'年':''}　紅白 ${r0(a)}〜${r0(b)}歳、中央値${r0(m)}歳${q>=18?`／チャート ${r0(v[0])}〜${r0(v[1])}歳`:''}"/>`}).join('')};
+onsize($('haba'),haba);
+// --- 五つの年の幕。1本が1組、丈が年齢、黒が35〜44歳
+$('itsu').innerHTML=[[20,'ほぼ最年長'],[41,'真ん中'],[54,'薄い谷'],[69,'戻った層'],[76,'ゼロ']].map(([q,t])=>`<div><p><span class="num">${1950+q}</span><b>${t}</b></p><p class="nn">35〜44歳 <b>${cnt(K[q],35,45)}組</b> / ${ages(K[q]).length}組</p><svg id="it${q}" height="300" role="img" aria-label="${1950+q}年の出演者の年齢順。35〜44歳は${ages(K[q]).length}組中${cnt(K[q],35,45)}組"></svg></div>`).join('');
+for(const q of [20,41,54,69,76])onsize($('it'+q),()=>{const s=$('it'+q),W=s.clientWidth,H=innerWidth<700?(q===76?250:210):300,l=ages(K[q]).slice().sort((a,b)=>a.a-b.a),y=a=>4+a/90*(H-8),bw=W/l.length,g=Math.min(1.6,bw*.28);s.setAttribute('height',H);
+ s.innerHTML=l.map((d,i)=>{const m=d.a>=35&&d.a<45;return `<rect x="${i*bw+g/2}" y="4" width="${bw-g}" height="${y(d.a)-4}" fill="var(${m?'--ink':'--k'})"/>`}).join('')+[35,45].map(a=>`<path d="M0 ${y(a)}H${W}" stroke="var(--bg)" stroke-width="1.5"/><path d="M0 ${y(a)}H${W}" stroke="var(--ink)" stroke-width="1" stroke-dasharray="2 3"/><text x="1" y="${a===35?y(a)-6:y(a)+16}" font-size="13" style="paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:var(--sub)">${a}</text>`).join('')+`<path d="M0 3H${W}" stroke="var(--ink)" stroke-width="3"/>`+l.map((d,i)=>`<rect x="${i*bw}" y="0" width="${bw}" height="${H}" fill="transparent" data-t="${1950+q}年 ${esc(TN(d.n))} ${fa(d.a)}"/>`).join('')});
+// --- 生まれた年代ごとの山
+const SC=[['34歳以下','var(--jn)'],['35〜44歳','var(--ink)'],['45歳以上','var(--k)']];$('sk').innerHTML=SC.map(b=>`<span><i style="background:${b[1]}"></i>${b[0]}で出演した組</span>`).join('');
+let sedaiOn=()=>{};const sedai=()=>{const s=$('sedai'),W=s.clientWidth,CH=s.clientHeight||620,sm=W<560,L=sm?76:112,R=sm?34:44,rh=(CH-58)/10,h=v=>v*(rh-5)/29,bw=(W-L-R)/77,X=i=>L+i*bw,g=Math.max(.6,bw*.14),G=[10,20,30,40,50,60,70,80,90,100],T=26,H=CH;
+ s.innerHTML=`<text x="0" y="13" font-size="13" style="fill:var(--sub)">生まれ</text><text x="${W}" y="13" text-anchor="end" font-size="13" style="fill:var(--sub)">2026年に出演する組</text>`+G.map((d,r)=>{const b=T+(r+1)*rh,nm=r?`${1900+d}年代`:'1919年まで';let last=0;return `<g class="gy"><path d="M0 ${b}H${W}" stroke="var(--line)"/><text x="0" y="${b-7}" font-size="${sm?13:15}" font-weight="700">${nm}</text>`+ys.map((q,i)=>{const l=ages(K[q]).filter(o=>r?o.b>=d&&o.b<d+10:o.b<20),n=[l.filter(o=>o.a<35).length,l.filter(o=>o.a>=35&&o.a<45).length,l.filter(o=>o.a>=45).length];last=l.length;let t=b;return n.map((v,j)=>{if(!v)return'';t-=h(v);return `<rect x="${X(i)+g/2}" y="${t}" width="${bw-g}" height="${h(v)}" class="g${j}" fill="${SC[j][1]}"/>`}).join('')+(l.length?`<rect x="${X(i)}" y="${b-rh+2}" width="${bw}" height="${rh-2}" fill="transparent" data-t="${r?nm:'1919年までの'}生まれ　${yname(q)}${q?'年':''} ${l.length}組${n[1]?`（35〜44歳 ${n[1]}組）`:''}：${esc(few(l.map(o=>o.n),5))}"/>`:'')}).join('')+(()=>{const v=ys.map(q=>ages(K[q]).filter(o=>r?o.b>=d&&o.b<d+10:o.b<20).length),m=Math.max(...v),i=v.indexOf(m);return `<text class="pk" x="${X(i)+bw/2}" y="${b-h(m)-5}" text-anchor="middle" font-size="13" font-weight="700">${yname(ys[i])}年 ${m}組</text>`})()+`<text x="${W}" y="${b-7}" text-anchor="end" font-size="15" font-weight="700">${last}組</text></g>`}).join('')
+ +[1960,1970,1980,1990,2000,2010,2020].filter(q=>!sm||q%20===0).map(q=>`<text x="${X(ys.indexOf(q-1950))+bw/2}" y="${H-8}" text-anchor="middle" font-size="13" style="fill:var(--sub)">${q}</text>`).join('')+`<text x="${W}" y="${H-8}" text-anchor="end" font-size="13" font-weight="700">2026</text>`;sedaiOn()};
+onsize($('sedai'),sedai);
+// --- 55歳以上の出方
+const UC=[['前の年も出演した組','var(--k)'],['返り咲き','var(--en)'],['初出場','var(--none)']];$('uk').innerHTML=UC.map(b=>`<span><i style="background:${b[1]}"></i>${b[0]}</span>`).join('');
+const ue=()=>{const s=$('ue'),W=s.clientWidth,b=246,n=39,bw=W/n,g=Math.max(1,bw*.14),h=v=>v*(b-26)/17;
+ s.innerHTML=Array.from({length:n},(_,i)=>{const q=38+i,pv=new Set(K[q-1].map(d=>d.n)),l=ages(K[q]).filter(d=>d.a>=55),p=[l.filter(d=>pv.has(d.n)),[],[]];for(const d of l)if(!pv.has(d.n))p[ACT[d.n].k.some(o=>o.y&&o.y<q)?1:2].push(d);let t=b;return p.map((v,j)=>{if(!v.length)return'';t-=h(v.length);return `<rect x="${i*bw+g/2}" y="${t+1}" width="${bw-g}" height="${h(v.length)-1.5}" fill="${UC[j][1]}" data-t="${1950+q}年 ${UC[j][0]} ${v.length}組：${esc(few(v.map(d=>d.n),6))}"/>`}).join('')+([59,76].includes(q)?`<text x="${q===76?W:(i+.5)*bw}" y="${t-7}" text-anchor="${q===76?'end':'middle'}" font-size="15" font-weight="700">${l.length}</text>`:'')+(q===39?`<text x="${i*bw}" y="${t-7}" font-size="14" font-weight="700">1989年${W<480?'':'「昭和の紅白」'}</text>`:'')+(q%10===0||q===76?`<text x="${q===76?W:(i+.5)*bw}" y="${b+21}" text-anchor="${q===76?'end':'middle'}" font-size="13"${q===76?' font-weight="700"':''}>${1950+q}</text>`:'')}).join('')+`<path d="M0 ${b}H${W}" stroke="var(--ink)"/>`};
+onsize($('ue'),ue);
+// --- 35〜44歳に入った組と抜けた組（前の年との比較）
+const DC=[['35歳になった常連','var(--ink)'],['前の年にいなかった組','var(--k)'],['出演しなくなった組','var(--none)'],['45歳になった組','var(--jn)']];$('dk').innerHTML=[...DC.slice(0,2),['平均が下がって戻った組','var(--line)'],...DC.slice(2)].map(b=>`<span><i style="background:${b[1]}"></i>${b[0]}</span>`).join('');
+const deiri=()=>{const s=$('deiri'),W=s.clientWidth,n=37,bw=W/n,g=Math.max(1,bw*.14),u=11,m=170,sm=W<620,b2=d=>d.a!==null&&d.a>=35&&d.a<45;
+ s.innerHTML=Array.from({length:n},(_,i)=>{const q=40+i,P=K[q-1],N=K[q],pa=new Map(P.map(d=>[d.n,d])),na=new Set(N.map(d=>d.n)),now=N.filter(b2),was=P.filter(b2),ns=new Set(now.map(d=>d.n)),mo=now.filter(d=>pa.has(d.n)&&!b2(pa.get(d.n))),in1=mo.filter(d=>pa.get(d.n).a<35),back=mo.filter(d=>pa.get(d.n).a>=45),in2=now.filter(d=>!pa.has(d.n)),o1=was.filter(d=>!na.has(d.n)),o2=was.filter(d=>na.has(d.n)&&!ns.has(d.n)),x=i*bw;let t=m,b=m+26;
+ const bar=(l,c,up,nm)=>{if(!l.length)return'';const h=l.length*u;if(up)t-=h;const r=`<rect x="${x+g/2}" y="${up?t:b}" width="${bw-g}" height="${h-1.5}" fill="${c[1]}" data-t="${1950+q}年 ${nm||c[0]} ${l.length}組：${esc(l.map(d=>d.n).join('、'))}"/>`;if(!up)b+=h;return r};
+ const show=!sm||q===76;return bar(in1,DC[0],1)+bar(back,['','var(--line)'],1,'平均が45歳を下回って戻った組')+bar(in2,DC[1],1)+bar(o1,DC[2],0)+bar(o2,DC[3],0)+(show?`<text x="${q===76?W:x+bw/2}" y="${t-6}" text-anchor="${q===76?'end':'middle'}" font-size="${q===76?(sm?14:28):13}" ${q===76?'class="num" style="fill:var(--k)"':''}>${mo.length+in2.length}</text><text x="${x+bw/2}" y="${b+15}" text-anchor="middle" font-size="13">${o1.length+o2.length}</text>`:'')+(q%5===0&&q<75||q===76?`<text x="${q===76?W:q===40?0:x+bw/2}" y="${m+17}" text-anchor="${q===76?'end':q===40?'start':'middle'}" font-size="13"${q===76?' font-weight="700"':''}>${sm&&q<76?'’'+String(q%100-50+(q<50?100:0)).padStart(2,'0'):1950+q}</text>`:'')}).join('')+`<path d="M0 ${m}H${W}M0 ${m+24.5}H${W}" stroke="var(--ink)"/>`+[[50,57],[58,69],[70,76]].map(([a,b])=>{let c=0;for(let y=a;y<=b;y++){const p=new Map(K[y-1].map(d=>[d.n,d.a]));c+=K[y].filter(d=>b2(d)&&p.has(d.n)&&p.get(d.n)!==null&&p.get(d.n)<35).length}const x0=(a-40)*bw+2,x1=(b-39)*bw-2;return `<path d="M${x0} 36V30H${x1}V36" fill="none" stroke="var(--ink)" stroke-width="1.5"/><text x="${(x0+x1)/2}" y="22" text-anchor="middle" font-size="${sm?15:16}" font-weight="700">${sm?'':(b-a+1)+'年で'}${c}組</text>`}).join('')};
+onsize($('deiri'),deiri);
+// --- 年ごとの対比
+let Y=76;
+const hmax=(D,ys)=>Math.max(...ys.flatMap(y=>{const g={};for(const d of ages(D[y])){const q=Math.floor(d.a);g[q]=(g[q]||0)+1}return Object.values(g)})),MXK=hmax(K,CY),MXC=hmax(C,CY);
+const li=(l,t,cl)=>{const v=l.filter(d=>d.a!==null&&d.a>=35&&d.a<45).sort((p,q)=>p.a-q.a);return `<div><span class="${cl}">${t}の35〜44歳</span><span class="num">${v.length}組 / ${ages(l).length}組</span><span class="mei">${v.length?few(v.map(d=>`${esc(d.n)}（${fa(d.a)}）`),6):'該当なし'}</span></div>`};
+const fit=()=>{const b=$('band');if(!b.classList.contains('live'))return;const c=b.cloneNode(),w=b.children[0].offsetWidth;c.removeAttribute('id');c.classList.remove('live');c.style.cssText=`position:absolute;visibility:hidden;display:block;width:${w}px`;b.after(c);c.innerHTML=CY.map(y=>li(K[y],'紅白','kt')+li(C[y],'チャート','ct')).join('');const h=[0,0];[...c.children].forEach((q,i)=>h[i%2]=Math.max(h[i%2],q.offsetHeight+1));c.remove();b.style.setProperty('--h0',h[0]+'px');b.style.setProperty('--h1',h[1]+'px')};
+// 四角は年齢ごとの升目に置いたまま動かさず、年が変わったら列の先だけを伸び縮みさせる。動くのは再生中だけで、つまみは指に1:1でついてくる。ani: 0=すぐ 1=再生
+const D2={W:0,c:new Map};
+const duo=(ani=0)=>{const s=$('duo'),W=s.clientWidth,sm=W<560,H=innerWidth>=1000?Math.max(330,Math.min(450,Math.min(innerHeight-32,740)-296)):sm?300:330,mid=sm?158:Math.round(H*.52),k=K[Y],c=C[Y],g=scale(W,5,91,Math.min((mid-50)/MXK,(H-mid-52)/MXC)),x=g.x,x0=x(35),x1=x(45);if(!W)return;
+ if(D2.W!==W||D2.H!==H){D2.W=W;D2.H=H;ani=0;D2.c.clear();s.setAttribute('height',H);s.innerHTML=`<rect x="${x0}" y="0" width="${x1-x0}" height="${H}" fill="var(--soft)"/>${sm?'':`<text x="${x1+8}" y="16" font-size="14" font-weight="700" style="fill:var(--sub)">35〜44歳</text>`}<g class="hoka"></g><g></g><g class="chuo" stroke="var(--ink)" stroke-width="2"><path d="M0 0V${mid-14}"/><path d="M0 ${mid+14}V${H}"/></g><g class="chuo" font-size="14" font-weight="700"><text y="13"></text><text y="${H-2}"></text></g><g class="nin" text-anchor="middle" font-weight="800" font-size="${sm?22:28}"><text x="${(x0+x1)/2}" y="${sm?24:32}"></text><text x="${(x0+x1)/2}" y="${H-(sm?9:12)}"></text></g>${[10,20,30,40,50,60,70,80].map(q=>`<text x="${x(q+.5)}" y="${mid+5}" text-anchor="middle" font-size="14">${q}${q===80?'歳':''}</text>`).join('')}`;[D2.b,D2.g]=s.querySelectorAll('g');D2.n=s.querySelectorAll('.nin text');D2.m=[...s.querySelectorAll('g path')].map((e,i)=>({e,t:s.querySelectorAll('.chuo text')[i],x:0}))}
+ for(const o of D2.c.values())o.l=[];
+ [[k,'var(--k)','（紅白）',-1],[c,'var(--c)','（チャート）',1]].forEach(([l,f,t,d])=>ages(l).slice().sort((p,q)=>p.a-q.a).forEach(p=>{const a=Math.floor(p.a),id=a*d;let o=D2.c.get(id);if(!o)D2.c.set(id,o={g:a>=35&&a<45?D2.g:D2.b,X:x(a)+g.g/2,B:mid+14*d,d,f,x:0,e:[],l:[]});o.l.push(`${p.n} ${fa(p.a)}${t}`)}));
+ [[k,'紅白の中央値'],[c,'チャートの中央値']].forEach(([l,t],i)=>{const m=med(l),o=D2.m[i],q=x(Math.floor(m)+.5);D2.n[i].textContent=cnt(l,35,45);o.tx=q;o.t.textContent=`${t} ${fa(m)}`;o.r=sm?q+o.t.getComputedTextLength()+9>W:q-o.t.getComputedTextLength()-9>0;o.t.setAttribute('text-anchor',o.r?'end':'start')});
+ D2.put=()=>{for(const o of D2.c.values()){const n=Math.ceil(o.x/g.h-.001);while(o.e.length<n){const e=mk('rect',o.g);at(e,{fill:o.f,x:o.X,width:g.w});o.e.push(e)}while(o.e.length>n)o.e.pop().remove();o.e.forEach((e,i)=>{const h=(g.h-1.5)*Math.max(0,Math.min(1,o.x/g.h-i));at(e,{y:o.d>0?o.B+i*g.h:o.B-i*g.h-h,height:h});if(o.l[i])e.dataset.t=o.l[i];else delete e.dataset.t})}for(const o of D2.m){o.e.setAttribute('transform',`translate(${o.x} 0)`);o.t.setAttribute('x',o.x+(o.r?-7:7))}};
+ D2.end=()=>{live.delete(D2.f);for(const o of D2.c.values()){o.x=o.l.length*g.h;o.vx=0}for(const o of D2.m){o.x=o.tx;o.vx=0}D2.put()};
+ D2.f=D2.f||(dt=>D2.go(dt));D2.go=dt=>{let on=false;for(const o of D2.c.values())on=spring(o,'x',o.l.length*g.h,34,dt)||on;for(const o of D2.m)on=spring(o,'x',o.tx,34,dt)||on;D2.put();return on};
+ if(ani&&!still)move(D2.f);else D2.end();
+ $('band').innerHTML=li(k,'紅白','kt')+li(c,'チャート','ct');$('yo').textContent=1950+Y;$('yr').value=1950+Y};
+calm.push(()=>D2.end?.());
+onsize($('duo'),()=>{duo();fit()});
+let tm=0;const fig=$('duo').closest('figure'),lab=()=>$('play').textContent=tm?'止める':Y<76&&Y>18?'ここから再生':'1968年から再生',stop=()=>{hideTip();clearInterval(tm);tm=0;fig.classList.remove('saisei');lab()};
+$('yr').addEventListener('input',e=>{$('band').classList.add('live');fit();hideTip();Y=e.target.value-1950;stop();duo()});
+$('play').addEventListener('click',()=>{$('band').classList.add('live');fit();hideTip();if(tm)return stop();const st=Y>=76;if(st)Y=18;duo();tm=setInterval(()=>{if(Y>=76)return stop();hideTip();Y++;duo(1);if(Y>=76)stop()},still?1200:360);fig.classList.add('saisei');lab()});
+// 図が画面から出たら再生を止める
+new IntersectionObserver(([e])=>{if(!e.isIntersecting&&tm)stop()}).observe(fig);document.addEventListener('visibilitychange',()=>{if(document.hidden&&tm)stop()});
+$('songs').innerHTML=[[1,'IRIS OUT','米津玄師',35],[8,'Five','嵐',44],[9,'JANE DOE','米津玄師、宇多田ヒカル',''],[22,'ブルーアンバー','back number',41.7],[29,'どうしてもどうしても','back number',41.7],[33,'烏','米津玄師',35],[37,'水平線','back number',41.7],[40,'高嶺の花子さん','back number',41.7]].map(([r,t,a,g])=>`<li><span class="num">${r}位</span><span>${t}<small>${a}</small></span><span>${g?fa(g):'35歳、43歳'}</span></li>`).join('');
+
+// --- 約10年ごと
+const pool=(D,a,b)=>Array.from({length:b-a+1},(_,i)=>D[a+i]).flat(),pc=(l,a,b)=>cnt(l,a,b)/ages(l).length*100;
+const BK=[[18,27],[28,37],[38,47],[48,57],[58,67],[68,72],[73,75],[76,76]];
+const sp=(p,q,f)=>{const h=Math.min(16,Math.max(3,Math.abs(p-q)/2)),lw=p>q||(p===q&&f),a=lw?p-h:p-16,b=lw?p+16:p+h;return `y="${a}" height="${b-a}"`};
+const dec=(id,lo,hi,mx,tag)=>()=>{const s=$(id),W=s.clientWidth,H=286,L=6,Rr=18,b=H-66,n=8,x=i=>L+20+(W<320?[0,.95,1.9,2.85,3.8,4.6,5.4,6.2]:[0,1,2,3,4,4.62,5.24,6.04])[i]*(W-L-Rr-36)/(W<320?6.2:6.04),y=v=>b-v/mx*(b-26);s.setAttribute('height',H);
+ const kv=BK.map(q=>pc(pool(K,...q),lo,hi)),cvv=BK.map(q=>pc(pool(C,...q),lo,hi)),ln=(v,c)=>`<path d="M${v.slice(0,7).map((q,i)=>x(i)+' '+y(q)).join('L')}" fill="none" stroke="${c}" stroke-width="3" stroke-linejoin="round"/>`;
+ const pt=(v,o,c,t)=>v.map((q,i)=>{const up=q>=o[i]||(q>0&&y(q)-y(o[i])>34);return `<circle cx="${x(i)}" cy="${y(q)}" r="4.5" fill="${c}" stroke="var(--bg)" stroke-width="2"/><rect x="${x(i)-18}" ${sp(y(q),y(o[i]),v===kv)} width="36" fill="transparent" data-t="${t} ${1950+BK[i][0]}${BK[i][1]>BK[i][0]?'〜'+(1950+BK[i][1]):''}年 ${q.toFixed(1)}%"/>${tag.includes(i)?`<text x="${x(i)}" y="${y(q)+(up?-11:21)}" text-anchor="middle" font-size="14" font-weight="700" style="paint-order:stroke;stroke:var(--bg);stroke-width:4px;fill:${c}">${Math.round(q)}%</text>`:''}`}).join('');
+ const nm=(v,i,dy,t,c)=>`<text x="${x(i)}" y="${y(v[i])+dy}" text-anchor="middle" font-size="14" font-weight="700" style="fill:${c}">${t}</text>`;s.innerHTML=`${nm(kv,1,-28,"紅白","var(--k)")}<text x="${W}" y="${y(cvv[7])-28}" text-anchor="end" font-size="14" font-weight="700" style="fill:var(--c)">チャート</text><path d="M0 ${b}H${W}" stroke="var(--line)"/><path d="M${(x(3)+x(4))/2} 14V${b}" stroke="var(--sub)" stroke-dasharray="2 4"/>${ln(cvv,'var(--c)')}${ln(kv,'var(--k)')}${pt(cvv,kv,'var(--c)','チャート')}${pt(kv,cvv,'var(--k)','紅白')}`
+ +BK.map((q,i)=>`<text x="${x(i)}" y="${b+40}" text-anchor="middle" font-size="13"${i===7?' font-weight="900"':''}>${i===7?(W<440?'’26':'2026'):W<440?`’${String(1950+q[0]).slice(2)}`:1950+q[0]}</text>${i<7?`<text x="${x(i)}" y="${b+57}" text-anchor="middle" font-size="13">〜${String(q[1]+1950).slice(2)}</text>`:''}`).join('')};
+for(const [i,...a] of [['dec1',45,200,50,[0,1,2,3,4,5,6,7]],['dec2',35,45,50,[0,1,2,3,4,5,6,7]]])onsize($(i),dec(i,...a));
+// --- 世代
+const HB=(id,rows,max)=>{$(id).className='hb';$(id).innerHTML=rows.map(r=>r.h?`<h4>${r.h}</h4>`:`<div><span>${r.l}</span><span>${r.v?`<i style="width:calc(${r.v/max}*var(--bw));background:${r.c}"></i>`:""}<b>${r.t}</b></span></div>`).join('')};
+const REN={'速水けんたろう':'茂森あゆみ・速水けんたろう','茂森あゆみ':'茂森あゆみ・速水けんたろう','ポケットビスケッツ':'ポケットビスケッツ&ブラックビスケッツ・スペシャルバンド','ブラックビスケッツ':'ポケットビスケッツ&ブラックビスケッツ・スペシャルバンド','藤谷美和子':'藤谷美和子 大内義昭','大内義昭':'藤谷美和子 大内義昭'};
+const ps=(a,b,lo,hi)=>{let n=0,h=0;for(let y=a;y<=b;y++){const k=new Set(K[y].map(d=>d.n));for(const d of C[y])if(d.a!==null&&d.a>=lo&&d.a<hi){n++;h+=k.has(d.n)||k.has(REN[d.n])}}return[h,n]};
+const PR=[[28,37,'1978〜87年'],[38,47,'1988〜97年'],[48,57,'1998〜2007年'],[58,65,'2008〜15年'],[66,72,'2016〜22年'],[73,75,'2023〜25年'],[76,76,'2026年']];
+HB('conv',[[0,35,'34歳以下'],[35,45,'35〜44歳']].flatMap(([lo,hi,h])=>[{h},...PR.map(([a,b,l])=>{const [q,n]=ps(a,b,lo,hi);return{l,v:q/n*100,t:`${Math.round(q/n*100)}%（${q}/${n}）`,c:lo?'var(--ink)':'var(--none)',hot:lo}})]),70);
+// --- ほかの番組
+const TV=[['紅白歌合戦',K[76].filter(d=>d.a!==null).map(d=>[d.n,d.a])],['Mステ',[["INI", 27], ["超特急", 29.2], ["FANTASTICS", 30], ["AI", 45], ["aiko", 51], ["アイナ・ジ・エンド", 32], ["絢香", 39], ["いきものがかり", 43], ["＝LOVE", 26.5], ["Aぇ! group", 28.3], ["EXILE", 42], ["AKB48", 22], ["aespa", 25.3], ["XG", 22.9], ["EBiDAN", 23.4], ["FRUITS ZIPPER", 26.3], ["CANDY TUNE", 25.6], ["SWEET STEADY", 25], ["CUTIE STREET", 23.5], ["KEY TO LIT", 25.4], ["木村カエラ", 42], ["King & Prince", 27], ["Creepy Nuts", 35.5], ["櫻坂46", 23.5], ["三代目 J SOUL BROTHERS", 40.1], ["JO1", 27.4], ["GENERATIONS", 32.6], ["Juice=Juice", 23.6], ["SUPER EIGHT", 43], ["SUPER BEAVER", 38], ["スガ シカオ", 60], ["SixTONES", 30.8], ["Snow Man", 31.7], ["timelesz", 30], ["Da-iCE", 36.6], ["DISH//", 29.5], ["Travis Japan", 29.7], ["DOMOTO", 47], ["中島健人", 32], ["中森明菜", 61], ["なにわ男子", 26.7], ["乃木坂46", 23.1], ["HANA", 21.3], ["PUFFY", 52], ["BE:FIRST", 24.8], ["槇原敬之", 57], ["松平健", 73], ["ME:I", 21.1], ["三浦大知", 39], ["Mrs. GREEN APPLE", 31], ["M!LK", 26], ["ゆず", 49.5], ["LiSA", 39], ["緑黄色社会", 30], ["レミオロメン", 46.3], ["MAZZEL", 24.3]]],['FNS歌謡祭',[["相川七瀬", 51], ["ILLIT", 20.6], ["ASKA", 68], ["＝LOVE", 26.5], ["AKB48", 22], ["HY", 43], ["ORANGE RANGE", 42.4], ["CANDY TUNE", 25.6], ["倖田來未", 44], ["CORTIS", 18.2], ["JO1", 27.4], ["THE ALFEE", 71.7], ["GENERATIONS", 32.6], ["島袋寛子", 42], ["Stray Kids", 27.7], ["Snow Man", 31.7], ["スピッツ", 59], ["高畑充希", 35], ["DA PUMP", 44.3], ["DOMOTO", 47], ["中島健人", 32], ["なにわ男子", 26.7], ["Number_i", 29.7], ["乃木坂46", 23.1], ["HANA", 21.3], ["浜崎あゆみ", 48], ["ふぉ〜ゆ〜", 40], ["Hey! Say! JUMP", 35], ["BABYMONSTER", 19.7], ["ME:I", 21.1], ["三浦大知", 39], ["Mrs. GREEN APPLE", 31], ["M!LK", 26], ["モナキ", 34], ["ゆず", 49.5], ["LiSA", 39], ["Little Glee Monster", 27], ["緑黄色社会", 30], ["桑田佳祐", 70], ["IMP.", 28.1], ["aiko", 51], ["Ado", 24], ["EXILE", 42], ["aespa", 25.3], ["NCT DREAM", 25.7], ["EBiDAN", 23.4], ["&TEAM", 23.4], ["Da-iCE", 36.6], ["加藤ミリヤ", 38], ["KEY TO LIT", 25.4], ["King & Prince", 27], ["工藤静香", 56], ["Creepy Nuts", 35.5], ["近藤真彦", 62], ["櫻坂46", 23.5], ["柴咲コウ", 45], ["JUJU", 50], ["SixTONES", 30.8], ["timelesz", 30], ["Travis Japan", 29.7], ["≠ME", 23], ["PUFFY", 52], ["氷川きよし", 49], ["ポルノグラフィティ", 52], ["RIIZE", 24.2], ["超特急", 29.2], ["FANTASTICS", 30], ["INI", 27]]],['CDTV年越し',[["IMP.", 28.1], ["Ayumu Imazu", 26], ["＝LOVE", 26.5], ["AKB48", 22], ["A.B.C-Z", 38.5], ["&TEAM", 23.4], ["Girls²", 21.9], ["氣志團", 47], ["Kis-My-Ft2", 37.3], ["KEY TO LIT", 25.4], ["CANDY TUNE", 25.6], ["CUTIE STREET", 23.5], ["CLASS SEVEN", 17.9], ["KO1KEYZ", 21.3], ["櫻坂46", 23.5], ["GENERATIONS", 32.6], ["Juice=Juice", 23.6], ["SWEET STEADY", 25], ["SUPER BEAVER", 38], ["DA PUMP", 44.3], ["DXTEEN", 23], ["T.M.Revolution", 56], ["Travis Japan", 29.7], ["中島健人", 32], ["≒JOY", 21.3], ["NiziU", 23.1], ["乃木坂46", 23.1], ["≠ME", 23], ["BUDDiiS", 29], ["HANA", 21.3], ["PUFFY", 52], ["BE:FIRST", 24.8], ["羊文学", 29.5], ["日向坂46", 21.2], ["FUNKY MONKEY BΛBY'S", 46.3], ["ふぉ〜ゆ〜", 40], ["FRUITS ZIPPER", 26.3], ["BREAKERZ", 47.3], ["BoA", 40], ["MAX", 47.5], ["ME:I", 21.1], ["三浦大知", 39], ["Mrs. GREEN APPLE", 31], ["宮野真守", 43], ["M!LK", 26], ["モーニング娘。'27", 18], ["八木勇征", 29], ["山下智久", 41], ["Lead", 38], ["Lienel", 20], ["LiSA", 39], ["Little Glee Monster", 27], ["LIL LEAGUE", 19.7], ["ONE N' ONLY", 28], ["@onefive", 22], ["超特急", 29.2], ["FANTASTICS", 30], ["MAZZEL", 24.3]]]];
+const tv=()=>{const s=$('tv'),W=s.clientWidth,sm=W<560,g=scale(W,16,91,sm?13:14),x=g.x,mx=l=>{const c={};let m=0;for(const [,a] of l){const q=Math.floor(a);m=Math.max(m,c[q]=(c[q]||0)+1)}return m};let y=0,o='',bands='';
+ TV.forEach(([t,l],i)=>{const n=l.filter(q=>q[1]>=35&&q[1]<45).length,top=y+30,h=mx(l)*g.h;bands+=`<rect x="${x(35)}" y="${top}" width="${x(45)-x(35)}" height="${h+6}" fill="var(--soft)"/>`;
+  o+=`<text x="0" y="${y+20}" font-size="16" font-weight="700">${t}</text><text x="${W}" y="${y+20}" text-anchor="end" font-size="15" font-weight="700">${sm?'':'35〜44歳 '}${n}組/${l.length}組</text><rect x="0" y="${top-4}" width="${W}" height="4" fill="var(--ink)"/>`+pile(l.map(([n,a])=>({n,a})),g,top,1).map(d=>cloth(d,i?d.a>=35&&d.a<45?'var(--ink)':'var(--none)':'var(--k)')).join('')+[20,30,40,50,60,70,80].map(a=>`<text x="${x(a+.5)}" y="${top+h+22}" text-anchor="middle" font-size="13" style="fill:var(--sub)">${a}${a===80?'歳':''}</text>`).join('');y=top+h+54});
+ s.setAttribute('height',y-24);s.innerHTML=bands+o};
+onsize($('tv'),tv);
+{const u={};TV.slice(1).forEach(([,l])=>l.forEach(([n,a])=>{if(a>=35&&a<45)u[n]=a}));$('tvn').innerHTML=Array.from({length:10},(_,i)=>{const l=Object.entries(u).filter(([,a])=>Math.floor(a)===35+i);return `<div${l.length?' role="group"':''}><span class="a">${35+i}</span><span class="v">${l.map(([n])=>`<span>${esc(n)}</span>`).join('')}</span></div>`}).join('')}
+// --- 24組の年末
+{const nk=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,''),on=TV.map(([,l])=>new Set(l.map(q=>nk(q[0])))),cc=ages(C[76]).slice().sort((a,b)=>a.a-b.a),GR=[[35,45,'35〜44歳'],[45,200,'45歳以上'],[0,35,'34歳以下']];
+$('dm').innerHTML=GR.map(([lo,hi,t])=>{const l=cc.filter(d=>d.a>=lo&&d.a<hi),any=l.filter(d=>on.some(s=>s.has(nk(d.n)))).length;return `<div class="g"><span class="gt">${t}　${l.length}組中${any}組が出演</span><span></span>${['紅白','Mステ','FNS','CDTV'].map(q=>`<span class="h">${q}</span>`).join('')}${l.map(d=>`<span class="nm">${esc(d.n)}（${Number.isInteger(d.a)?d.a:d.a.toFixed(1)}）</span>`+on.map((s,i)=>{const h=s.has(nk(d.n));return `<span class="x${h?' o':''}${h&&!i?' r':''}" data-t="${esc(d.n)}：${['紅白','Mステ','FNS歌謡祭','CDTV年越し'][i]}${h?'に出演':'なし'}"></span>`}).join('')).join('')}</div>`}).map((q,i)=>i===0?'<div>'+q:i===1?q+'</div>':q).join('')}
+// --- Mステとの時系列（番組の年、年齢の分かる組数、35〜44歳の組と年齢）
+const MS=[[8,32,["平井堅:36","GLAY:36.5","Mr.Children:38.8","L'Arc〜en〜Ciel:39.5"]],[9,38,["ポルノグラフィティ:35","SMAP:35.4","平井堅:37","福山雅治:40","L'Arc〜en〜Ciel:40.5"]],[10,33,["aiko:35","TOKIO:35.8","ポルノグラフィティ:36","SMAP:36.4","福山雅治:41","L'Arc〜en〜Ciel:41.5","斉藤和義:44"]],[11,29,["JUJU:35","aiko:36","TOKIO:36.8","ポルノグラフィティ:37","SMAP:37.4","福山雅治:42","L'Arc〜en〜Ciel:42.5"]],[12,35,["コブクロ:35","ゆず:35.5","JUJU:36","aiko:37","TOKIO:37.8","ポルノグラフィティ:38","SMAP:38.4","YUKI:40","Mr.Children:42.8","福山雅治:43","L'Arc〜en〜Ciel:43.5"]],[13,30,["浜崎あゆみ:35","コブクロ:36","ゆず:36.5","JUJU:37","aiko:38","TOKIO:38.8","ポルノグラフィティ:39","SMAP:39.4","GLAY:41.5","VAMPS:43.7"]],[14,39,["KinKi Kids:35","浜崎あゆみ:36","椎名林檎:36","コブクロ:37","ゆず:37.5","JUJU:38","aiko:39","TOKIO:39.8","ポルノグラフィティ:40","SMAP:40.4","Mr.Children:44.8"]],[15,42,["秦基博:35","ナオト・インティライミ:36","コブクロ:38","ゆず:38.5","JUJU:39","aiko:40","TOKIO:40.8","ポルノグラフィティ:41","SMAP:41.4","YUKI:43"]],[16,43,["AI:35","星野源:35","桐谷健太:36","スキマスイッチ:38","DAIGO:38","コブクロ:39","ゆず:39.5","JUJU:40","森山直太朗:40","aiko:41","TOKIO:41.8","ポルノグラフィティ:42","平井堅:44"]],[17,44,["嵐:35","倉木麻衣:35","EXILE THE SECOND:35.5","AI:36","星野源:36","DEAN FUJIOKA:37","KinKi Kids:38","椎名林檎:39","ゆず:40.5","aiko:42","TOKIO:42.8"]],[18,43,["関ジャニ∞:35.1","和楽器バンド:35.2","嵐:36","DA PUMP:35.4","星野源:37","KinKi Kids:39","CHEMISTRY:39.5","スキマスイッチ:40","コブクロ:41","ゆず:41.5","aiko:43","KICK THE CAN CREW:43","ポルノグラフィティ:44"]],[19,73,["KAT-TUN:35","Superfly:35","木村カエラ:35","三浦祐太朗:35","ゴールデンボンバー:35.5","関ジャニ∞:35.8","和楽器バンド:36.2","いきものがかり:36.3","嵐:37","倖田來未:37","倉木麻衣:37","DA PUMP:36.4","AI:38","秦基博:39","DEAN FUJIOKA:39","KinKi Kids:40","CHEMISTRY:40.5","椎名林檎:41","スキマスイッチ:41","MISIA:41","コブクロ:42","ゆず:42.5","V6:42.8","森山直太朗:43","KREVA:43","一青窈:43","aiko:44","m-flo:44.7"]],[20,59,["KAT-TUN:36","Superfly:36","ゴールデンボンバー:36.5","関ジャニ∞:37","いきものがかり:37.3","嵐:38","［Alexandros］:38","DA PUMP:37.4","AI:39","星野源:39","KinKi Kids:41","CHEMISTRY:41.5","MISIA:42","コブクロ:43","V6:43.8","JUJU:44"]],[21,60,["NEWS:35","ジェジュン:35","三代目 J SOUL BROTHERS:35.1","EXILE:35.7","SEKAI NO OWARI:35.8","ORANGE RANGE:37","KAT-TUN:37","関ジャニ∞:38","大塚愛:39","DA PUMP:38.4","AI:40","星野源:40","UVERworld:40.2","Def Tech:40.5","KinKi Kids:42"]],[22,56,["三浦大知:35","NEWS:36","ジェジュン:36","SEKAI NO OWARI:36.8","後藤真希:37","back number:37.7","KAT-TUN:38","Superfly:38","ゴールデンボンバー:38.5","関ジャニ∞:39","中島美嘉:39","DA PUMP:40.3","KinKi Kids:43"]],[23,40,["SUPER BEAVER:35","三浦大知:36","ジェジュン:37","SEKAI NO OWARI:37.8","ゴールデンボンバー:39.5","関ジャニ∞:40","いきものがかり:40","DA PUMP:41.3","AI:42","KinKi Kids:44"]],[24,53,["Perfume:35.7","Kis-My-Ft2:35.9","SUPER BEAVER:36","三浦大知:37","ジェジュン:38","Awich:38","三代目 J SOUL BROTHERS:38.1","ゴールデンボンバー:40.5","関ジャニ∞:41","いきものがかり:41","AI:43"]],[25,63,["ゆりやんレトリィバァ:35","Da-iCE:35.6","STUTS:36","Perfume:36.7","Kis-My-Ft2:36.9","SUPER BEAVER:37","三浦大知:38","LiSA:38","back number:40.7","Superfly:41","ゴールデンボンバー:41.5","関ジャニ∞:42","いきものがかり:42","AI:44"]],[26,56,["Creepy Nuts:35.5","Da-iCE:36.6","SUPER BEAVER:38","絢香:39","三浦大知:39","LiSA:39","三代目 J SOUL BROTHERS:40.1","EXILE:40.7","木村カエラ:42","関ジャニ∞:43","いきものがかり:43"]]];
+
+// --- 種類別
+const EN=['水森かおり','氷川きよし','三山ひろし','山内惠介','北山たけし','坂本冬美','福田こうへい','市川由紀乃','島津亜矢','丘みどり','純烈','北島兄弟'],JN=['TOKIO','SMAP','関ジャニ∞','嵐','V6','KinKi Kids','KAT-TUN'];
+const inB=y=>K[y].filter(d=>d.a!==null&&d.a>=35&&d.a<45),TC=[['演歌・歌謡','var(--en)'],['旧ジャニーズ','var(--jn)'],['そのほか','var(--ot)']],tr=n=>EN.includes(n)?'var(--en)':JN.includes(n)?'var(--jn)':'var(--ot)',tc=n=>TC[EN.includes(n)?0:JN.includes(n)?1:2][1];
+const keyH=l=>l.map(b=>`<span><i style="background:${b[1]}"></i>${b[0]}</span>`).join('');$('tk').innerHTML=keyH(TC);
+const type=()=>{const s=$('type'),W=s.clientWidth,b=290,n=19,bw=W/n,h=v=>v*(b-24)/15,g=Math.max(1,bw*.12);
+ s.innerHTML=`<path d="M0 ${b}H${W}" stroke="var(--ink)"/>`+Array.from({length:n},(_,i)=>{const y=58+i,l=inB(y),q=[l.filter(d=>!EN.includes(d.n)&&!JN.includes(d.n)),l.filter(d=>JN.includes(d.n)),l.filter(d=>EN.includes(d.n))];let t=b;return q.map((c,j)=>{if(!c.length)return'';const hh=h(c.length);t-=hh;const T=TC[2-j];return `<rect x="${i*bw+g/2}" y="${t+1}" width="${bw-g}" height="${hh-2}" fill="${T[1]}" data-t="${1950+y}年 ${T[0]} ${c.length}組：${esc(c.map(d=>d.n).join('、'))}"/>`}).join('')+`<text x="${(i+.5)*bw}" y="${t-6}" text-anchor="middle" ${l.length?'font-size="14" font-weight="700"':'class="num" font-size="30" style="fill:var(--k)"'}>${l.length}</text>`+(W>620||i%3===0?`<text x="${(i+.5)*bw}" y="${b+20}" text-anchor="middle" font-size="13">${W>860?1950+y:`’${String(y-50).padStart(2,'0')}`}</text>`:'')}).join('')};
+onsize($('type'),type);
+// 翌年も出た割合を、常連（jr）と新しく入った組（kuwa）に分けて。2010〜19年と2020〜25年。Mステの組数（MK）だけは直接書いてある
+const inR=(d,a,b)=>d.a!==null&&d.a>=a&&d.a<b,prv=(D,y)=>new Set((D[y-1]||[]).map(d=>d.n));
+const jr=(D,y,a,b)=>{const p=prv(D,y);return D[y].filter(d=>inR(d,a,b)&&p.has(d.n))};
+const kuwa=(D,y,a,b)=>{const p=prv(D,y);return D[y].filter(d=>inR(d,a,b)&&!p.has(d.n))};
+onsize($('wari'),()=>{const s=$('wari'),W=s.clientWidth,sm=W<760,kp=(j,a,b,lo,hi)=>{let n=0,t=0;for(let y=a;y<=b;y++){const nx=new Set(K[y+1].map(d=>d.n));for(const d of (j?jr:kuwa)(K,y,lo,hi)){t++;n+=nx.has(d.n)}}return[n,t]},MK=[[[16, 43], [8, 24]], [[62, 78], [34, 55]]],
+ G=['新しく入った組','常連'].map((g,i)=>[g,[['紅白 34歳以下',0,35],['紅白 35〜44歳',35,45],['紅白 45歳以上',45,200]].map(([t,lo,hi])=>[t,kp(i,60,69,lo,hi),kp(i,70,75,lo,hi),kp(i,50,59,lo,hi)]).concat([['Mステ 35〜44歳',...MK[i]]])]);
+ const rh=sm?66:62,T=58,gh=T+rh*4,lw=sm?0:130,pw=sm?W:(W-lw-40)/2;let o='';
+ G.forEach(([g,rw],k)=>{const X0=sm?8:lw+k*(pw+40),Y0=sm?k*(gh+34):0,L=X0+(sm?0:6),x=v=>L+v/100*(pw-(sm?16:12));
+  o+=`<text x="${sm?0:X0}" y="${Y0+17}" font-size="16" font-weight="700">${g}</text>`+[0,50,100].map(v=>`<path d="M${x(v)} ${Y0+T-10}V${Y0+gh}" stroke="var(--line)"/><text x="${x(v)}" y="${Y0+T-16}" text-anchor="${v===100?'end':v?'middle':'start'}" font-size="13" style="fill:var(--sub)">${v}%</text>`).join('')
+  +rw.map(([t,p,q,z],i)=>{const hot=i===1,c=hot?'var(--k)':'var(--ink)',y0=Y0+T+rh*i,y=y0+(sm?45:26),P=p[0]/p[1]*100,Q=q[0]/q[1]*100,a=x(P),b=x(Q),lb=(X,v,r)=>`<text x="${X+(r?14:-14)}" y="${y+5}" text-anchor="${r?'start':'end'}" font-size="14" font-weight="700" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px;fill:${c}">${Math.round(v)}%</text>`,n=`${z&&(!sm||W>345)?`00年代 ${z.join('/')}　`:''}10年代 ${p.join('/')}　20年代 ${q.join('/')}`;
+   return `<g data-t="${t}の${g}：${z?`2000〜09年は${z[1]}組中${z[0]}組、`:''}2010〜19年は${p[1]}組中${p[0]}組、2020〜25年は${q[1]}組中${q[0]}組"><rect x="${X0-(sm?8:0)}" y="${y0}" width="${pw}" height="${rh}" fill="transparent"/><path d="M${sm?0:k?X0:0} ${y0}H${X0+pw-(sm?8:0)}" stroke="var(--line)"/>${sm||!k?`<text x="0" y="${sm?y0+21:y+5}" font-size="${sm?14:15}" font-weight="700" style="fill:${c}">${t}</text>`:''}<text x="${sm?W:X0+pw}" y="${sm?y0+21:y0+rh-8}" text-anchor="end" font-size="12" style="fill:var(--sub)">${n}</text><path d="M${a} ${y}H${b}" stroke="${c}" stroke-width="${hot?5:3}"/>${z?`<circle cx="${x(z[0]/z[1]*100)}" cy="${y}" r="5" fill="var(--none)" stroke="var(--bg)" stroke-width="1.5"/>`:''}<circle cx="${a}" cy="${y}" r="7" fill="var(--bg)" stroke="${c}" stroke-width="3"/><circle cx="${b}" cy="${y}" r="8.5" fill="${c}"/>${lb(a,P,P>=Q)}${lb(b,Q,Q>P)}</g>`}).join('')});
+ s.setAttribute('height',sm?gh*2+38:gh+4);s.innerHTML=o});
+
+// --- 出演の帯
+{const Ys=Array.from({length:11},(_,i)=>66+i),rw=Object.values(ACT).map(o=>{const at=Object.fromEntries(o.k.filter(d=>d.y>=66).map(d=>[d.y,d])),ib=o.k.filter(d=>d.y>=66&&d.a>=35&&d.a<45).map(d=>d.y);return{n:o.n,at,ib}}).filter(o=>o.ib.some(y=>y>=69)).sort((a,b)=>Math.min(...a.ib)-Math.min(...b.ib)||b.ib.length-a.ib.length||Math.max(...b.ib)-Math.max(...a.ib));
+$('gk').innerHTML=keyH(TC)+`<span>${TC.map(c=>`<i style="width:4px;margin-right:3px;background:${c[1]}"></i>`).join('')} 34歳以下か45歳以上で出演</span>`;
+const HY=Ys.map(y=>`<span class="h${y===76?' z':''}"><b style="font-weight:inherit">20</b><s>’</s>${y-50}</span>`).join('');$('gt').innerHTML='<span></span>'+HY+rw.map(o=>`<span class="n">${esc(o.n)}</span>`+Ys.map(y=>{const d=o.at[y],i=o.ib.includes(y);return `<span class="x${i?' on':d?' out':''}${y===76?' z':''}" style="--q:${tc(o.n)};--p:${tr(o.n)}" data-t="${esc(o.n)} ${1950+y}年：${d?fa(d.a)+(d.sp?'、特別企画':''):'出演なし'}"></span>`}).join('')).join('')+'<span></span>'+HY}
+// --- 年齢層ごとの席
+const BD=[[0,35,'34歳以下'],[35,45,'35〜44歳'],[45,55,'45〜54歳'],[55,200,'55歳以上']];
+$('seat').innerHTML=BD.map((b,i)=>`<div><p>${b[2]}</p><svg id="seat${i}" height="190" role="img" aria-label="${b[2]}の出演組数 2016年から2026年"></svg></div>`).join('');
+BD.forEach((q,i)=>onsize($('seat'+i),()=>{const s=$('seat'+i),W=s.clientWidth,b=164,bw=W/11,v=Array.from({length:11},(_,j)=>cnt(K[66+j],q[0],q[1])),av=(v[0]+v[1]+v[2]+v[3])/4,h=z=>z*(b-22)/25;
+ s.innerHTML=`<path d="M0 ${b}H${W}" stroke="var(--ink)"/>`+v.map((z,j)=>`<rect x="${j*bw+1}" y="${b-h(z)}" width="${bw-2}" height="${h(z)}" fill="var(--k)" opacity="${j===10?1:.5}"/><rect x="${j*bw}" y="0" width="${bw}" height="${b}" fill="transparent" data-t="${2016+j}年 ${q[2]} ${z}組"/>`).join('')+`<path d="M0 ${b-h(av)}H${bw*4}" stroke="var(--ink)" stroke-width="2"/><text x="${bw*2}" y="${b-h(av)-(Math.max(...v.slice(0,4))-av>.6?h(Math.max(...v.slice(0,4))-av):0)-7}" text-anchor="middle" font-size="13">平均${av.toFixed(1)}</text><text x="${W}" y="${b-h(v[10])-7}" text-anchor="end" class="num" font-size="${W<220?17:20}" style="fill:var(--k)">${v[10]}</text><text x="${W<220?W-bw-8:W-bw*1.5}" y="${b-h(v[9])-6}" text-anchor="${W<220?'end':'middle'}" font-size="13" font-weight="700">${v[9]}</text><text x="0" y="${b+20}" font-size="13">2016</text><text x="${W}" y="${b+20}" text-anchor="end" font-size="13" font-weight="700">2026</text>`}));
+// --- 平均と中央値
+onsize($('avg'),()=>{const s=$('avg'),W=s.clientWidth,sm=W<660,h=sm?34:46,g=scale(W,16,91,h),x=g.x,T=sm?48:58,l=pile(K[76],g,T,1),bt=Math.max(...l.map(d=>d.y))+h,H=bt+(sm?56:26),m=x(34.5),a=x(44.5),cx=x(35),dx=x(45),e=sm?H-24:H;s.setAttribute('height',H);
+ s.innerHTML=`<rect x="${cx}" y="${T}" width="${dx-cx}" height="${bt-T}" fill="var(--soft)"/>${tsuna(W,T,[0,cx/2,cx,dx,(dx+W)/2,W],sm?9:11,i=>i===2?(sm?6:9):(sm?2:4),sm?2.4:3,[[0,cx-1],[dx+1,W]],sm?46:92)}${[20,30,40,50,60,70,80].map(q=>`<text x="${x(q+.5)}" y="${T-(sm?12:15)}" text-anchor="middle" font-size="${sm?13:15}" font-weight="700" style="fill:${q===40?'var(--ink)':'#fff'}">${q}${q===80?'歳':''}</text>`).join('')}${l.map(d=>cloth(d,'var(--k)')).join('')}<path d="M${m} ${T+h*2+3}V${e}M${a} ${T}V${e}" stroke="var(--ink)" stroke-width="2"/>${sm?`<text x="${m}" y="${H-6}" text-anchor="middle" font-size="14" font-weight="700">中央値</text><text x="${a+4}" y="${H-6}" text-anchor="middle" font-size="14" font-weight="700">平均</text>`:''}`});
+$('avg').classList.add('dots');
+// --- 55歳以上の17組
+{const SG={'高田みづえ':'私はピアノ（1980）','TM NETWORK':'Get Wild Continual（原曲1987）','小林旭':'熱き心に（1985）','杏里':'悲しみがとまらない（1983）','ピンク・レディー':'50周年メドレー（1976〜）','森山良子':'涙そうそう（1998）','渡辺美里':'My Revolution（1986）','L\'Arc〜en〜Ciel':'35周年メドレー','西川貴教 (T.M.R.)':'HOT LIMIT（1998）','中島みゆき':'慕情（2017）','さだまさし':'北の国から（1981）','鈴木雅之':'ロンリー・チャップリン（1987）','石川さゆり':'天城越え（1986）','坂本冬美':'夜桜お七（1994）','天童よしみ':'ソーラン祭り節（2012）','福山雅治':'邂逅（2026）〜最愛（2008）','稲葉浩志':'タッチ（1985、岩崎良美のカバー）'};
+const l=ages(K[76]).filter(d=>d.a>=55).map(d=>{const y=ACT[d.n].k.map(q=>q.y).filter(q=>q<76);return{...d,y,last:y.length?Math.max(...y):null}}).sort((a,b)=>(a.last??200)-(b.last??200)||b.a-a.a);
+const AX=c=>`<div class="r ax ${c}"><span></span><div class="tr">${[1970,1980,1990,2000,2010].map(y=>`<span style="left:${(y-1968)/58*100}%">${y}</span>`).join('')}<span class="z">2026</span></div><span class="w1"></span></div>`;$('old').innerHTML=AX('')+l.map(d=>{const p=y=>(y-18)/58*100,g=d.last?76-d.last:0;return `<div class="r"><span><b>${esc(d.n==='西川貴教 (T.M.R.)'?'T.M.Revolution':d.n)}</b>（${Math.floor(d.a)}）<small>${SG[d.n]||''}</small></span><div class="tr">${d.y.filter(y=>y>=18).map(y=>`<i style="left:${p(y)}%" data-t="${esc(d.n)} ${1950+y}年"></i>`).join('')}${g>1?`<u style="left:${p(d.last)}%;right:0"></u>`:''}<i class="l" style="left:100%" data-t="${esc(d.n)} 2026年 ${fa(d.a)}"></i></div><span class="w1">${d.last?g>1?g+'年ぶり':'連続':'ソロ初'}</span></div>`}).join('')+AX('btm')}
+
+// --- 検索
+const VR={'髙':'高','﨑':'崎','德':'徳','惠':'恵','齋':'斎','澤':'沢','濱':'浜','邊':'辺','邉':'辺','廣':'広','嶋':'島'},norm=s=>s.normalize('NFKC').toLowerCase().replace(/[髙﨑德惠齋澤濱邊邉廣嶋]/g,c=>VR[c]).replace(/[\s・.’'!〜~\-]/g,'');
+const names=Object.keys(ACT),AK={'SUPER EIGHT':'関ジャニ∞','DOMOTO':'KinKi Kids','キンキ':'KinKi Kids','セカオワ':'SEKAI NO OWARI','ミスチル':'Mr.Children','ドリカム':'DREAMS COME TRUE','T.M.Revolution':'西川貴教 (T.M.R.)','TMR':'西川貴教 (T.M.R.)','サザン':'サザンオールスターズ','ラルク':"L'Arc〜en〜Ciel",'WEST.':'ジャニーズWEST','バンプ':'BUMP OF CHICKEN','バックナンバー':'back number','ヒゲダン':'Official髭男dism','キンプリ':'King & Prince','ミセス':'Mrs. GREEN APPLE','エグザイル':'EXILE','グレイ':'GLAY','スマップ':'SMAP','モー娘':'モーニング娘。','ももクロ':'ももいろクローバーZ','ヨアソビ':'YOASOBI','アド':'Ado','キングヌー':'King Gnu','リサ':'LiSA','パフューム':'Perfume','ラッドウィンプス':'RADWIMPS','スーパーフライ':'Superfly','ミーシャ':'MISIA','ブルーノ・マーズ':'Bruno Mars','ストーンズ':'SixTONES','スノーマン':'Snow Man','エルレ':'ELLEGARDEN','リトグリ':'Little Glee Monster','グリーン':'GReeeeN','ユーミン':'松任谷由実','荒井由実':'松任谷由実','ゴールデンボンバー':'ゴールデンボンバー','金爆':'ゴールデンボンバー'};
+const AL=Object.fromEntries(Object.entries(AK).filter(([,v])=>ACT[v]).map(([k,v])=>[norm(k),v]));
+$('pl').innerHTML=names.map(n=>`<option value="${esc(n)}">`).join('');
+let who='坂本冬美';
+const pick=ani=>{const o=ACT[who],s=$('ps'),W=s.clientWidth,H=230,pw=Math.min(6,Math.max(2.6,(W-50)/75*.62)),x=y=>34+(y-1)/75*(W-50),yy=a=>196-(a-5)/85*182,rg=l=>{const v=l.filter(d=>d.a!==null);if(!v.length)return '年齢は集計に入れていない';const a=Math.min(...v.map(d=>d.a)),b=Math.max(...v.map(d=>d.a));return a===b?fa(a):fa(a)+'から'+fa(b)};if(!o){s.innerHTML='';return}const ya=[...o.k,...o.c].map(d=>d.y),y0=Math.min(...ya),y1=Math.max(...ya),dl=y=>Math.round((y-y0)/(y1-y0||1)*220);s.classList.toggle('iri',!!ani&&!kbd);
+ $('pt').innerHTML=`<b>${esc(who)}</b>　${o.k.length?`<span class="kt">紅白</span>${o.k.length}回（${rg(o.k)}）`:'紅白の出演なし'}　${o.c.length?`<span class="ct">年間50位以内</span>${o.c.length}年（${rg(o.c)}）`:'年間50位以内なし'}`+(o.k.some(d=>d.sp)?`<br>紅白のうち${o.k.filter(d=>d.sp).map(d=>1950+d.y).join('、')}年は特別企画`:'');
+ s.innerHTML=`<rect x="34" y="${yy(45)}" width="${W-42}" height="${yy(35)-yy(45)}" fill="var(--soft)"/><text x="38" y="${yy(45)-5}" font-size="13">35〜44歳</text>`+[20,40,60,80].map(a=>`<text x="24" y="${yy(a)+5}" text-anchor="end" font-size="14">${a}</text><path d="M34 ${yy(a+.5)}H${W-8}" stroke="var(--line)"/>`).join('')+`<text x="0" y="12" font-size="13" style="fill:var(--sub)">歳</text><path d="M34 200H${W-8}" stroke="var(--ink)"/>`+[1960,1980,2000,2020].map(y=>`<text x="${x(y-1950)}" y="222" text-anchor="middle" font-size="14">${y}</text>`).join('')
+ +o.k.filter(d=>d.a!==null).map(d=>`<rect x="${x(d.y||2.5)-pw/2}" y="${yy(d.a)-6}" width="${pw}" height="12" fill="var(--k)" style="--d:${dl(d.y)}" data-t="${yname(d.y)}${d.y?'年':''} 紅白 ${fa(d.a)}"/>`).join('')+o.c.filter(d=>d.a!==null).map(d=>`<rect x="${x(d.y)-pw/2-3}" y="${yy(d.a)-10}" width="${pw+6}" height="20" fill="none" stroke="var(--c)" stroke-width="2" style="--d:${dl(d.y)}" data-t="${1950+d.y}年 年間50位以内 ${fa(d.a)}"/>`).join('')};
+onsize($('ps'),()=>{if(who)pick()});
+$('pf').addEventListener('submit',e=>{e.preventDefault();const q=norm($('pq').value);if(!q){who='';$('ps').innerHTML='';$('pt').textContent='歌手名を入れてください。';return}const raw=$('pq').value.trim(),ex=names.find(n=>n===raw)||names.find(n=>norm(n)===q)||AL[q];if(ex){who=ex;pick(1);return}
+ const c=[...new Set([...names.filter(n=>norm(n).startsWith(q)),...names.filter(n=>norm(n).includes(q))])];if(c.length===1){who=c[0];pick(1);return}
+ who='';$('ps').innerHTML='';$('pt').innerHTML=c.length?`${c.length}組が当てはまる。<br>`+c.slice(0,8).map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join('')+(c.length>8?'ほか':''):'見つからなかった。紅白か年間50位以内に入った歌手だけを収めている。'});
+$('pt').addEventListener('click',e=>{const n=e.target.dataset?.n;if(n){who=n;$('pq').value=n;pick(1)}});
+$('pr').addEventListener('click',()=>{const l=names.filter(n=>ACT[n].k.length>3&&ACT[n].c.length>1);who=l[Math.floor(Math.random()*l.length)];$('pq').value='';pick(1)});
+$('tb').tBodies[0].innerHTML=ys.slice().reverse().map(y=>`<tr><td>${yname(y)}</td><td>${cnt(K[y],35,45)}</td><td>${med(K[y]).toFixed(1)}</td><td>${C[y]?cnt(C[y],35,45):''}</td><td>${C[y]?med(C[y]).toFixed(1):''}</td></tr>`).join('');
+// --- 文章に合わせて動く図。段が変わると、その段の状態へ今の位置から移る
+const SCN=[],scene=(id,go)=>{const r=$(id),q=r.querySelector('.st .src').cloneNode(true);q.classList.add('srcm');r.querySelector('.sp').append(q);SCN.push({r,st:r.querySelector('.st'),s:[...r.querySelectorAll('.s')],i:-1,go})};
+const WQ=matchMedia('(min-width:1000px),(max-height:520px) and (min-width:640px)');
+const sync=()=>{const H=innerHeight,nar=!WQ.matches;for(const o of SCN){const b=o.r.getBoundingClientRect();if(o.i>=0&&(b.bottom<-H||b.top>2*H))continue;const sb=nar?o.st.getBoundingClientRect().bottom:0,R=o.s.map(e=>e.firstElementChild.getBoundingClientRect());let i=0;
+ // 広い画面は、中央に最も近い段。狭い画面は、図の下に最も広く見えている段。境目で行き来しないように、少し余裕を持たせる
+ if(nar){const v=R.map(q=>Math.min(q.bottom,H)-Math.max(q.top,sb)),m=v.indexOf(Math.max(...v));if(v[m]>48)i=o.i>=0&&v[o.i]>48&&v[m]<v[o.i]+40?o.i:m;else{R.forEach((q,k)=>{if(q.top<=sb+(H-sb)*.62)i=k});if(o.i>=0&&Math.abs(i-o.i)<=1)i=o.i}}else{const v=R.map(q=>Math.abs((q.top+q.bottom)/2-H/2));i=v.indexOf(Math.min(...v));if(o.i>=0&&v[o.i]-v[i]<40)i=o.i}
+ if(i===o.i)continue;const ani=o.i>=0&&b.top<H&&b.bottom>0&&!still;o.i=i;o.s.forEach((e,k)=>e.classList.toggle('on',k===i));hideTip();o.go(i,ani)}};
+let sq=0;addEventListener('scroll',()=>{if(!sq)sq=requestAnimationFrame(()=>{sq=0;sync()})},{passive:true});addEventListener('resize',sync);
+// 札を動かす画布。札ごとに x,y,幅,高さ と 紅,藍,灰,墨 の濃さを持つ
+const onh=(el,f)=>{let h=0;new ResizeObserver(()=>{if(el.clientHeight!==h){h=el.clientHeight;f()}}).observe(el)};
+const EZ=t=>t<.5?4*t*t*t:1-(2-2*t)**3/2,mixv=(a,b,t)=>a+(b-a)*t;
+const boxes=(id,N,M,lay,under,over,tipOf)=>{const cv=$(id),x=cv.getContext('2d'),c=new Float32Array(N*8),f=new Float32Array(N*8),t=new Float32Array(N*8),dl=new Float32Array(N);let pc=null,pf,pt,i=0,raf=0,W=0,H=0;
+ const paint=q=>{const dp=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(W*dp)||cv.height!==Math.round(H*dp)){cv.width=Math.round(W*dp);cv.height=Math.round(H*dp)}x.setTransform(dp,0,0,dp,0,0);x.clearRect(0,0,W,H);under(x,W,H,pc,i,q);['--k','--c','--none','--ink'].forEach((k,j)=>{x.fillStyle=css(k);for(let n=0,o=0;n<N;n++,o+=8){const a=c[o+4+j];if(a>.012){x.globalAlpha=Math.min(1,a);x.fillRect(c[o],c[o+1],c[o+2],c[o+3])}}});x.globalAlpha=1;over(x,W,H,pc,i,q)};
+ const go=(k,ani)=>{i=k;W=cv.clientWidth;H=cv.clientHeight;if(!W||!H)return;cancelAnimationFrame(raf);dl.fill(0);pt=lay(i,W,H,t,dl);if(!ani||!pc){c.set(t);pc={...pt};return paint(1)}
+  f.set(c);pf={...pc};let mx=0;for(const d of dl)mx=Math.max(mx,d);const T0=performance.now(),D=M;const st=now=>{const e=now-T0,z=Math.min(1,e/(D+mx));for(let n=0,o=0;n<N;n++,o+=8){const p=EZ(Math.max(0,Math.min(1,(e-dl[n])/D)));for(let j=0;j<8;j++)c[o+j]=f[o+j]+(t[o+j]-f[o+j])*p}const p=EZ(z);for(const k in pt)pc[k]=mixv(pf[k]??pt[k],pt[k],p);paint(z);if(z<1)raf=requestAnimationFrame(st)};raf=requestAnimationFrame(st)};
+ new ResizeObserver(()=>{if(cv.clientWidth!==W||cv.clientHeight!==H)go(i,0)}).observe(cv);draws.push(()=>go(i,0));calm.push(()=>go(i,0));
+ const near=e=>{const r=cv.getBoundingClientRect(),px=e.clientX-r.left,py=e.clientY-r.top;let b=-1,d=e.pointerType==='touch'?140:40;for(let n=0,o=0;n<N;n++,o+=8){if(c[o+4]+c[o+5]+c[o+6]+c[o+7]<.1)continue;const dx=Math.max(c[o]-px,0,px-c[o]-c[o+2]),dy=Math.max(c[o+1]-py,0,py-c[o+1]-c[o+3]),q=dx*dx+dy*dy;if(q<d||(q===d&&q===0)){d=q;b=n}}const s=b<0?'':tipOf(b,i);s?showTip(s,e.clientX,e.clientY):hideTip()};
+ cv.addEventListener('pointermove',near);cv.addEventListener('pointerdown',near);cv.addEventListener('pointerleave',e=>{if(e.pointerType!=='touch')hideTip()});return go};
+const lb=(x,s,px,py,o={})=>{const{al='left',z=15,w=700,c='--ink',a=1,m=0}=o;if(a<.02)return;x.save();x.globalAlpha=a;x.font=m?`800 ${z}px "Shippori Mincho B1","Hiragino Mincho ProN",serif`:F(w,z);x.textAlign=al;x.lineJoin='round';x.lineWidth=7;x.strokeStyle=css('--bg');x.strokeText(s,px,py);x.fillStyle=css(c);x.fillText(s,px,py);x.restore()};
+const hl=(x,x0,x1,y,o={})=>{const{c='--ink',a=1,w=1,d=[]}=o;x.save();x.globalAlpha=a;x.strokeStyle=css(c);x.lineWidth=w;x.setLineDash(d);x.beginPath();x.moveTo(x0,y);x.lineTo(x1,y);x.stroke();x.restore()};
+const late=q=>Math.max(0,Math.min(1,(q-.45)/.3));
+
+// 場面1：今年の1列から77回分へ
+{$('kA').innerHTML='同じ年齢の組数 '+[.28,.46,.64,.82,1].map((a,i)=>`<span><i style="background:var(--k);opacity:${a}"></i>${i+1}${i===4?'組以上':''}</span>`).join('');const AL=[.28,.25,.333,.5,1],A=[];ys.forEach((y,r)=>{const m={};ages(K[y]).slice().sort((p,q)=>p.a-q.a).forEach(d=>{const f=Math.floor(d.a);m[f]=(m[f]||0)+1;A.push({d,r,j:m[f]-1,k:1})})});CY.forEach((y,r)=>ages(C[y]).forEach(d=>A.push({d,r:r+18,k:0})));
+ const G=(W,H)=>{const L=34,R=W<560?8:14,T=8,B=30,n=77,cw=(W-L-R)/n,rh=(H-T-B)/86;return{L,cw,rh,X:r=>L+r*cw,Y:a=>H-B-(a-4)*rh}},KM=ys.map(y=>med(K[y])),CM=CY.map(y=>med(C[y])),YR=['2026年','1951〜2026年','1951〜2026年','1962〜79年','1980〜2001年','2001年','1951〜2026年'];
+ const go=boxes('cA',A.length,850,(i,W,H,t,dl)=>{const g=G(W,H),big=Math.min(30,(W-g.L-90)/8);A.forEach((b,n)=>{const o=n*8,y=b.d.y,in3=y>=12&&y<=29,in4=y>=30&&y<=51,kit=b.k&&b.d.n==='北島三郎';let k=0,c=0,v=0;const al=AL[Math.min(4,b.j||0)],us=al*.22;
+   if(b.k)k=i===0?(y===76?1:0):i===1?al:i===2?(kit?0:us):i===3?(in3?al:us):i===4?(in4?al:us):i===5?(y===51?.9:us*.6):al*.75;else if(i===5)c=y===51?.9:.1;if(i===2&&kit)v=1;
+   const f=Math.floor(b.d.a);if(i===0&&b.k&&y===76){t[o]=g.L+(W<560?70:118)+b.j*(big+3);t[o+2]=big;t[o+1]=g.Y(f+1)+.6;t[o+3]=Math.max(2,g.rh-1.2)}else{t[o]=g.X(b.r)+g.cw*.06;t[o+2]=g.cw*.88;t[o+1]=g.Y(f+1)+.3;t[o+3]=g.rh-.6}t[o+4]=k;t[o+5]=c;t[o+6]=0;t[o+7]=v;if(i===1)dl[n]=(76-b.r)*4});
+   const R=[[76,76,0],[76,76,0],[76,76,0],[0,ys.indexOf(29),1],[0,ys.indexOf(51),1],[0,76,1],[0,76,1]][i];return{band:i===0?1:0,ax:i===0?0:1,l0:i<3?ys.indexOf(12):R[0],l1:i<3?ys.indexOf(12):R[1],la:R[2],ca:i===5?1:0}},
+  (x,W,H,p)=>{const g=G(W,H);x.save();x.globalAlpha=p.band;x.fillStyle=css('--soft');x.fillRect(g.L,g.Y(45),W-g.L,g.rh*10);x.restore();for(const a of [20,40,60,80]){hl(x,g.L,W,g.Y(a),{a:.16});lb(x,a+(a===80?'歳':''),0,g.Y(a)+5,{z:13,w:400,c:'--sub'})}},
+  (x,W,H,p,i,q)=>{const g=G(W,H),sm=W<560,z=late(q);for(const y of sm?[1951,1970,1990,2010,2026]:[1951,1960,1970,1980,1990,2000,2010,2026])lb(x,y,y===2026?W:g.X(ys.indexOf(y-1950))+g.cw/2,H-9,{al:y===2026?'right':'center',z:13,w:400,c:'--sub',a:p.ax});
+   const line=(M,o,a,b,c,al)=>{if(al<.02||b<=a)return;x.save();x.globalAlpha=al;x.lineJoin='round';for(const [w,k] of [[7,'--bg'],[3,c]]){x.strokeStyle=css(k);x.lineWidth=w;x.beginPath();for(let r=Math.max(a,o);r<=b+1e-6;r=r+1>b&&r<b?b:r+1){const m=r-o,f=Math.floor(m),v=mixv(M[f],M[Math.min(M.length-1,f+1)],m-f);x.lineTo(g.X(r)+g.cw/2,g.Y(v))}x.stroke()}x.restore()};
+   line(KM,0,p.l0,p.l1,'--ink',p.la);line(CM,18,18,76,'--c',p.ca);
+   const pt=(y,t,dy,al,c='--ink',M=KM,o=0,dx=0)=>{const r=ys.indexOf(y),px=g.X(r)+g.cw/2,py=g.Y(M[r-o]);x.save();x.globalAlpha=z;if(Math.abs(dy)>25){x.strokeStyle=css(c);x.lineWidth=1.5;x.beginPath();x.moveTo(px,py);x.lineTo(px,py+dy-12);x.stroke()}x.fillStyle=css('--bg');x.beginPath();x.arc(px,py,7,0,7);x.fill();x.fillStyle=css(c);x.beginPath();x.arc(px,py,4.5,0,7);x.fill();x.restore();lb(x,t,px+dx,py+dy,{al,c,a:z,z:sm?14:16})};
+   if(i===0){const xx=g.L+(sm?70:118);lb(x,'0組',xx,g.Y(40)+10,{z:sm?24:32,m:1,a:z});lb(x,'35〜44歳',xx+(sm?52:72),g.Y(40)+7,{z:sm?14:16,a:z});{const l=ages(K[76]).slice().sort((a,b)=>a.a-b.a);for(const [d,dy] of [[l[0],0],[l[46],0]]){const f=Math.floor(d.a),n=A.findIndex(b=>b.k&&b.d===d);lb(x,`${TN(d.n)} ${f}歳`,g.L+(sm?70:118)+Math.min(30,(W-g.L-90)/8)*(A[n].j+1)+10,g.Y(f+.5)+5,{z:sm?13:15,a:z})}}const tx=sm?W-4:g.L+118+4*(Math.min(30,(W-g.L-90)/8)+3)+28,ta=sm?'right':'left';lb(x,'34歳以下 25組',tx,g.Y(27),{al:ta,z:sm?14:20,c:'--k',a:z});lb(x,'45歳以上 22組',tx,g.Y(58),{al:ta,z:sm?14:20,c:'--k',a:z})}
+   if(i===1)lb(x,'2026年',g.X(76)+g.cw,g.Y(90)+4,{al:'right',a:z});
+   if(i===2){lb(x,'1963年 27歳',g.X(ys.indexOf(13)),g.Y(16),{al:'center',a:z});lb(x,'2013年 77歳',g.X(ys.indexOf(63))-8,g.Y(79),{al:'right',a:z});lb(x,'2018年 特別企画',g.X(ys.indexOf(68))+g.cw,g.Y(86),{al:'right',a:z,z:sm?13:14,c:'--sub'})}
+   if(i===3){lb(x,'中央値は24〜28歳',g.X(ys.indexOf(20))+(sm?20:0),g.Y(12),{al:'center',z:sm?15:17,a:z})}
+   if(i===4){pt(51,'2001年 43歳',-16,'right');pt(39,'1989年 39歳',-16,'right')}
+   if(i===5){const X=g.X(ys.indexOf(51))+g.cw/2,ya=g.Y(43),yb=g.Y(23);x.save();x.globalAlpha=z;x.strokeStyle=css('--ink');x.lineWidth=2;x.beginPath();x.moveTo(X,ya);x.lineTo(X,yb);x.stroke();x.restore();lb(x,'差 20歳',X+10,(ya+yb)/2+6,{z:sm?17:24,a:z});pt(51,'紅白 43歳',-16,sm?'right':'center');pt(51,'ヒットした歌手 23歳',34,sm?'right':'center','--c',CM,18,sm?40:0)}
+   if(i===6){pt(51,'43歳',-16,'center');pt(76,'2026年 34歳',44,'right','--ink',KM,0,4);pt(20,'1970年 24歳',38,'center');if(!sm)pt(73,'2023年 42歳',-16,'center')}},
+  (n,i)=>{const b=A[n],f=Math.floor(b.d.a),l=A.filter(q=>q.r===b.r&&q.k===b.k&&Math.floor(q.d.a)===f).map(q=>q.d);return`<b>${yname(b.d.y)}${b.d.y?'年':''} ${b.k?'紅白':'ヒットチャート'} ${l.length>1?f+'歳 '+l.length+'組':fa(b.d.a)}</b><br>${esc(l.map(d=>TN(d.n)).join('、'))}`});
+ scene('sA',(i,a)=>{$('yA').textContent=YR[i];$('kA').style.visibility=i?'':'hidden';go(i,a)})}
+
+// 場面2：年ごとに吊り替わる幕
+{const ST=[[22,0,0],[22,1,0],[49,1,0],[76,1,0],[20,0,1],[41,0,1],[54,0,1],[69,0,1],[76,0,1]],L=ST.map(([y])=>ages(K[y]).slice().sort((a,b)=>a.a-b.a)),N=60;
+ const gm=(i,W)=>{const l=L[i],gap=i===8?8:0,x0=32,bw=(W-x0)/(l.length+gap);return{l,gap,x0,bw,X:n=>x0+(n+(gap&&l[n]?.a>=45?gap:0))*bw}},S=H=>(H-34)/90;
+ const go=boxes('cK',N,800,(i,W,H,t,dl)=>{const{l,bw,X}=gm(i,W),s=S(H),[,tr,ik]=ST[i];for(let n=0;n<N;n++){const o=n*8,d=l[n],g=Math.min(3,bw*.22);if(!d){t.set([W,0,0,0,0,0,0,0],o);continue}const mid=n>=l.length/4&&n<l.length*3/4,b=d.a>=35&&d.a<45;t.set([X(n)+g/2,0,bw-g,d.a*s,tr&&!mid||ik&&b?0:1,0,tr&&!mid?.55:0,ik&&b?1:0],o);dl[n]=n*3}return{q:tr,z:ik}},
+  (x,W,H)=>{const s=S(H);for(const a of [20,40,60,80]){hl(x,32,W,a*s,{a:.16});lb(x,a+(a===80?'歳':''),0,a*s+5,{z:13,w:400,c:'--sub'})}},
+  (x,W,H,p,i,q)=>{const z=late(q),s=S(H),{l,bw,X}=gm(i,W),sm=W<560,[,tr,ik]=ST[i],n=l.length;
+   if(tr){const a=qt(l,.25),b=qt(l,.75),m0=Math.ceil(n/4),m1=Math.ceil(n*3/4)-1,xa=X(m0),xb=X(m1)+bw;for(const v of [a,b])hl(x,xa-14,xb+14,v*s,{a:z,w:2});lb(x,`${r0(a)}歳`,xa-18,a*s+(sm?18:20),{al:'right',z:sm?17:22,a:z});lb(x,`${r0(b)}歳`,xb+18,b*s+6,{z:sm?17:22,a:z});lb(x,`幅 ${r0(b-a)}歳`,(xa+xb)/2,Math.min(H-8,b*s+(sm?30:38)),{al:'center',z:sm?17:22,a:z,c:'--k'})}
+   if(ik){for(const v of [35,45]){hl(x,32,W,v*s,{a:.7*z,d:[2,4]});lb(x,v,W<560?14:16,v*s+5,{z:13,a:z})}const gr=[[0,35,'34歳以下','--k'],[35,45,'35〜44歳','--ink'],[45,200,'45歳以上','--k']];gr.forEach(([lo,hi,t,c],j)=>{const v=l.map((d,k)=>[d,k]).filter(([d])=>d.a>=lo&&d.a<hi);if(!v.length){const xx=X(24)+bw+4*bw;lb(x,'35〜44歳',xx,40*s-(sm?14:24),{al:'center',z:sm?12:15,a:z});lb(x,'0組',xx,40*s+10,{al:'center',z:sm?26:38,m:1,a:z});return}const xx=(X(v[0][1])+X(v[v.length-1][1])+bw)/2,yy=Math.max(...v.map(([d])=>d.a))*s;const cx=j===2&&v.length<4?W-2:xx;if(j!==1&&v.length*bw>(sm?70:130)){x.save();x.globalAlpha=z;x.font=F(700,sm?14:20);const tw=x.measureText(`${t} ${v.length}組`).width+(sm?6:20);x.fillStyle=css('--maku');x.fillRect(xx-tw/2,10*s-(sm?12:18),tw,sm?24:36);x.fillStyle='#fff';x.textAlign='center';x.fillText(`${t} ${v.length}組`,xx,10*s+6);x.restore();return}if(j===1){const x1=X(v[v.length-1][1])+bw;lb(x,`35〜44歳 ${v.length}組`,Math.max(x1,32+(sm?120:190)),Math.min(H-6,yy+(sm?24:34)),{al:'right',z:sm?17:26,c,a:z});return}lb(x,`${v.length}組`,cx,Math.min(H-6,yy+(j===1?34:28)+(sm&&j===2&&v.length<4?14:0)),{al:j===2&&v.length<4?'right':'center',z:sm?15:18,c,a:z})})}
+   if(i===0)lb(x,'← 若い組',34,H-8,{a:z,c:'--sub'}),lb(x,'年上の組 →',W,H-8,{al:'right',a:z,c:'--sub'})},
+  (n,i)=>{const d=L[i][n];return d?`<b>${esc(TN(d.n))}</b><br>${1950+d.y}年 ${fa(d.a)}`:''});
+ onsize($('rK'),()=>{const W=$('rK').clientWidth;$('rK').innerHTML=`<g>${tsuna(W,34,[0,W/4,W/2,W*3/4,W],9,()=>5,2.6,[[32,W]],W<560?40:70)}</g>`});
+ scene('sK',(i,a)=>{$('yK').textContent=1950+ST[i][0]+'年';go(i,a)})}
+
+// 場面3：生まれた年代の山。話している年代だけを残す
+{const f=[[2],[3,4],[6,7],[7]];let i=0;const on=()=>document.querySelectorAll('#sedai .gy').forEach((e,r)=>e.classList.toggle('un',!f[i].includes(r)),$('sedai').classList.toggle('kuro',i>1));sedaiOn=on;onh($('sedai'),sedai);scene('sS',k=>{i=k;on()})}
+
+// 場面4：紅白とヒットチャート
+{const Yv=[20,51,69,76],b=document.createElement('button');let si=0;b.id='back';b.type='button';$('sB').querySelector('.st').append(b);
+ const chk=()=>{const o=Y!==Yv[si];b.classList.toggle('on',o);b.textContent=`本文の${1950+Yv[si]}年に戻る`;const kz=!o&&si>1&&!tm;fig.classList.toggle('kazu',kz);if(kz&&D2.n)D2.n.forEach(e=>{if(!e.textContent.endsWith('組'))e.textContent+='組'})};b.addEventListener('click',()=>{stop();Y=Yv[si];duo(1);lab();chk()});new MutationObserver(chk).observe($('yo'),{childList:true,characterData:true,subtree:true});addEventListener('resize',()=>duo());
+ scene('sB',(i,a)=>{si=i;if(tm)stop();Y=Yv[i];duo(a?1:0);$('band').classList.add('live');fit();lab();chk()})}
+
+// 場面5：Mステとの線。話している年まで引く
+{let i=0;const P=[11,14,18],msl=()=>{const s=$('msl'),W=s.clientWidth,H=s.clientHeight,sm=W<560,Rr=sm?58:86,b=H-32,x=k=>30+k*(W-30-Rr)/18,y=v=>b-v/42*(b-18),m=MS.map(q=>q[2].length/q[1]*100),k=MS.map(q=>pc(K[50+q[0]],35,45)),D=v=>v.map((q,j)=>x(j)+' '+y(q)).join('L');if(!W)return;
+  s.innerHTML=`<defs><clipPath id="mc"><rect x="0" y="-20" height="${H+40}" width="${x(P[i])}"/></clipPath></defs>`+[0,20,40].map(q=>`<path d="M30 ${y(q)}H${W-Rr+10}" stroke="var(--line)"/><text x="0" y="${y(q)+5}" font-size="13" style="fill:var(--sub)">${q}%</text>`).join('')+`<g clip-path="url(#mc)"><path d="M${D(m)}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/><path d="M${D(k)}" fill="none" stroke="var(--k)" stroke-width="4" stroke-linejoin="round"/></g>`
+  +[8,11,14,17,19,22,26].filter(q=>!sm||[8,14,19,26].includes(q)).map(q=>`<text class="tk" data-q="${q}" x="${x(q-8)}" y="${b+24}" text-anchor="middle" font-size="13">${2000+q}</text>`).join('')
+  +P.map((n,j)=>`<g class="mp" data-j="${j}"><path d="M${x(n)} 0V${b}" stroke="var(--sub)" stroke-dasharray="2 4"/>${j===2?'':`<text x="${x(n)}" y="${b+24}" text-anchor="middle" font-size="14" font-weight="900" style="paint-order:stroke;stroke:var(--bg);stroke-width:14px">${2008+n}年</text>`}`+[[m,'Mステ','--ink',m[n]>=k[n]],[k,'紅白','--k',m[n]<k[n]]].map(([v,t,c,u])=>`<circle cx="${x(n)}" cy="${y(v[n])}" r="6" fill="var(${c})" stroke="var(--bg)" stroke-width="2"/><text x="${x(n)+12}" y="${y(v[n])+(j===2?(u?2:-22):u?0:14)}" text-anchor="start" font-size="${sm?15:18}" font-weight="900" style="paint-order:stroke;stroke:var(--bg);stroke-width:5px;fill:var(${c})">${j===2?`${t}<tspan x="${x(n)+12}" dy="1.25em">${Math.round(v[n])}%</tspan>`:`${t} ${Math.round(v[n])}%`}</text>`).join('')+'</g>').join('')
+  +MS.map((q,j)=>{const kk=ages(K[50+q[0]]).filter(d=>d.a>=35&&d.a<45),w=(W-30-Rr)/18;return`<rect x="${x(j)-w/2}" y="0" width="${w}" height="${b}" fill="transparent" data-t="${2000+q[0]}年　紅白 ${kk.length}組/${ages(K[50+q[0]]).length}組　Mステ ${q[2].length}組/${q[1]}組"/>`}).join('');on()};
+ const on=()=>{const W=$('msl').clientWidth,Rr=W<560?58:86,r=$('msl').querySelector('#mc rect');if(r)r.style.width=30+P[i]*(W-30-Rr)/18+'px';document.querySelectorAll('.mp').forEach((e,j)=>e.classList.toggle('on',j===i));$('msl').querySelectorAll('rect[data-t]').forEach((e,j)=>e.style.pointerEvents=j>P[i]?'none':'');document.querySelectorAll('.tk').forEach(e=>{const d=Math.abs(e.dataset.q-8-P[i]);e.style.opacity=i<2&&(d===0||W<560&&d<4)?0:1})};
+ onsize($('msl'),msl);onh($('msl'),msl);scene('sM',(k,a)=>{i=k;$('msl').classList.toggle('ani',!!a);on()})}
+
+// 場面6：名前の布が1年に1列ずつ右へ動く
+{const YS=[69,70,71,72,73,74,75,76,76],box=$('isu'),el={},inb=a=>a!==null&&a>=35&&a<45,at_=(n,y)=>ACT[n].k.find(d=>d.y===y);$('kC').innerHTML=keyH(TC);
+ const nms=[...new Set([69,70,71,72,73,74,75].flatMap(y=>inB(y).map(d=>d.n)))];
+ box.innerHTML='<div class="cols">'+Array.from({length:10},(_,i)=>`<span>${35+i}</span>`).join('')+'</div>'+nms.map(n=>`<b data-t="${esc(n)}" class="${/[A-Za-z]/.test(n)?'la ':''}${JN.includes(n)?'j':EN.includes(n)?'e':'k'}">${esc(n)}</b>`).join('')+'<p class="shelf"><i></i>出演せず（前の年の年齢の列）<i class="w"></i>45歳になって出演</p><p class="zero num">0組</p><div class="door"><p>前の年に34歳で出演した組の翌年</p>'+[70,71,72,73,74,75,76].flatMap(y=>K[y-1].filter(d=>d.a!==null&&d.a>=34&&d.a<35).map(d=>`<div><span>${1950+y}年</span><b>${esc(TN(d.n))}</b><span>${K[y].some(q=>q.n===d.n)?'出演':'出演せず'}</span></div>`)).join('')+'</div>';
+ const bs=[...box.querySelectorAll('b.k,b.j,b.e')];nms.forEach((n,i)=>el[n]=bs[i]);let i=0,pi=0;
+ const put=(k,ani)=>{const W=box.clientWidth,H=box.clientHeight;if(!W)return;const y=YS[k],py=YS[Math.max(0,k-1)],cw=W/10,sm=W<560,bw=Math.min(28,cw/2-3),ch=Math.min(148,(H-66)/3-6),cnt_={};box.classList.toggle('ani',!!ani);box.style.setProperty('--bw',bw+'px');box.style.setProperty('--ch',ch+'px');
+  const now=inB(y).slice().sort((a,b)=>a.a-b.a||a.b-b.b);const col={};now.forEach(d=>{const c=Math.floor(d.a)-35;(col[c]??=[]).push(d.n)});
+  nms.forEach(n=>{const em=[...n].reduce((s,c)=>s+(/[ -~]/.test(c)?.62:1.03),0);el[n].style.fontSize=Math.min(15,bw-3,(ch-10)/em).toFixed(1)+'px'});const start=[],lv={};if(k)inB(y-1).filter(d=>{const o=at_(d.n,y);return!o||o.a>=45}).sort((a,b)=>a.a-b.a).forEach(d=>(lv[at_(d.n,y)?9:Math.min(9,Math.floor(d.a)-35)]??=[]).push(d.n));box.style.setProperty('--sy',H-ch-34+'px');box.classList.toggle('sh',k>0&&Object.keys(lv).length>0);for(const n of nms){const e=el[n],d=now.find(q=>q.n===n);if(d){const c=Math.floor(d.a)-35,l=col[c],j=l.indexOf(n),row=Math.floor(j/2),inrow=Math.min(2,l.length-row*2),xx=c*cw+cw/2+(j%2-(inrow-1)/2)*(bw+3)-bw/2,to=`translate(${xx}px,${30+row*(ch+8)}px)`;if(ani&&!e.classList.contains('in')&&!e.classList.contains('ou')&&!e.classList.contains('up')){e.style.transition='none';const o=at_(n,py);e.style.transform=`translate(${o&&o.a>=45?W:xx}px,${o&&o.a>=45?30+row*(ch+8):-90}px)`;start.push([e,to])}else e.style.transform=to;e.classList.add('in');e.classList.remove('ou','up','fou','fup')}
+   else{const o=at_(n,y),pr=k&&at_(n,y-1),was=k&&pr&&inb(pr.a);const lo=!!(was&&!o),ag=!!(was&&o&&o.a>=45),hadO=e.classList.contains('ou')||e.classList.contains('fou'),hadU=e.classList.contains('up')||e.classList.contains('fup');e.classList.toggle('ou',lo);e.classList.toggle('up',ag);e.classList.toggle('fou',!lo&&!ag&&hadO);e.classList.toggle('fup',!lo&&!ag&&hadU);if(lo||ag){const c=ag?9:Math.min(9,Math.floor(pr.a)-35),l=lv[c],j=l.indexOf(n);if(ani&&!e.classList.contains('in'))e.style.transform=`translate(${c*cw}px,30px)`;start.push([e,`translate(${Math.min(c*cw+cw/2+(j-(l.length-1)/2)*(bw+3)-bw/2,W-(l.length-j)*(bw+3))}px,${H-ch-6}px)`])}e.classList.remove('in')}}
+  if(start.length){box.offsetWidth;for(const [e,to] of start){e.style.transition='';e.style.transform=to}}
+  box.classList.toggle('nil',!now.length);box.classList.toggle('dr',k===8);$('yC').textContent=k===8?'2020〜26年':1950+y+'年';$('led').style.visibility=k===8?'hidden':'';$('nC').textContent=now.length+'組';
+  if(k===0){$('led').innerHTML='<span>1枚が1組。列は年齢</span>'}else{const P=inB(y-1),pn=new Set(P.map(d=>d.n)),nn=new Set(now.map(d=>d.n)),out=P.filter(d=>!nn.has(d.n)),ag=out.filter(d=>K[y].some(q=>q.n===d.n)).length,add=now.filter(d=>!pn.has(d.n)).length;$('led').innerHTML=`<span class="pc">前の年から</span><span>入った <b>${add}</b></span><span>出演せず <b>${out.length-ag}</b></span><span>45歳以上で続けて出演 <b>${ag}</b></span>`}};
+ new ResizeObserver(()=>put(i,0)).observe(box);scene('sC',(k,a)=>{i=k;put(k,a)})}
+
+// 35歳になった常連の名前
+{const s=$('na35'),naN=$('naN'),b2=a=>a!==null&&a>=35&&a<45,f=()=>{const W=s.clientWidth,y0=W<700?53:40;naN.textContent=1950+y0;const n=77-y0,cw=W/n,l=[];for(let y=y0;y<77;y++){const p=new Map(K[y-1].map(d=>[d.n,d.a]));l.push(K[y].filter(d=>b2(d.a)&&p.has(d.n)&&p.get(d.n)!==null&&p.get(d.n)<35).map(d=>d.n))}
+  s.innerHTML=`<div class="g" style="grid-template-columns:repeat(${n},1fr)">`+l.map((v,i)=>`<div class="${y0+i>=70?'z':''}">${v.map(q=>`<b class="${/[A-Za-z]/.test(q)?'la':''}">${esc(q)}</b>`).join('')}</div>`).join('')+`</div><p class="none7" style="width:${7*cw}px"><b class="num">0組</b><span>2020年から<br>7年続けて</span></p><div class="ax">${l.map((_,i)=>y0+i).filter(y=>(y%5===0&&y<75)||y===76).map(y=>`<span style="left:${(y-y0+.5)*cw}px">${1950+y}</span>`).join('')}</div>`};onsize(s,f)}
+// 新しく入った組の翌年
+{const cn=(fn,a,b)=>{const o=[];for(let y=a;y<=b;y++){const nx=new Set(K[y+1].map(d=>d.n));for(const d of fn(K,y,35,45))o.push([d,nx.has(d.n)])}return o.sort((p,q)=>q[1]-p[1])};
+ $('un35').innerHTML=[['新しく入った組','2000〜09年',kuwa,50,59],['','2010〜19年',kuwa,60,69],['','2020〜25年',kuwa,70,75],['常連','2020〜25年',jr,70,75]].map(([h,t,fn,a,b])=>{const v=cn(fn,a,b),k=v.filter(q=>q[1]).length;return `${h?`<h4>${h}</h4>`:''}<div class="u${a===70?' hot':''}"><span>${t}</span><span class="sq">${v.map(([d,g])=>`<i class="${g?'g':''}" data-t="${esc(d.n)} ${1950+d.y}年：翌年も${g?'出演':'出演せず'}"></i>`).join('')}</span><span class="n">${v.length}組中<b>${k}組</b></span></div>`}).join('')}
+
+// 場面7：平均のまわりに人はいるか
+{const Z=[[20,'m'],[76,'m'],[75,'c'],[76,'c']],L=Z.map(([y])=>ages(K[y]).slice().sort((a,b)=>a.a-b.a)),N=60,MX=Math.max(...L.flatMap(l=>{const c={};l.forEach(d=>c[Math.floor(d.a)]=(c[Math.floor(d.a)]||0)+1);return Object.values(c)})),avgOf=l=>l.reduce((s,d)=>s+d.a,0)/l.length;
+ const gm=(W,H)=>{const u=(W-8)/76,h=Math.min(34,(H-34-(W<560?66:84))/MX);return{u,h,X:a=>4+(a-14)*u,B:H-34}};
+ const go=boxes('cD',N,800,(i,W,H,t,dl)=>{const g=gm(W,H),l=L[i],m=avgOf(l),co={},mv=med(l);for(let n=0;n<N;n++){const o=n*8,d=l[n];if(!d){t.set([W/2,0,0,0,0,0,0,0],o);continue}const f=Math.floor(d.a);co[f]=(co[f]||0)+1;const near=Math.abs(d.a-m)<=5,mc=Z[i][1]==='m';t.set([g.X(f)+g.u*.08,g.B-co[f]*g.h,g.u*.84,g.h-2,mc?(near?1:0):(d.a<mv?.45:d.a>mv?1:0),0,mc&&!near?.8:0,!mc&&d.a===mv?1:0],o);dl[n]=n*4}return{x:g.X(Z[i][1]==='m'?m:Math.floor(med(l))+.5),b:Z[i][1]==='m'?1:0}},
+  (x,W,H,p)=>{const g=gm(W,H);x.save();x.globalAlpha=p.b*.12;x.fillStyle=css('--k');x.fillRect(p.x-5*g.u,44,10*g.u,g.B-44);x.restore()},
+  (x,W,H,p,i,q)=>{const g=gm(W,H),z=late(q),sm=W<560,l=L[i],mc=Z[i][1]==='m',n=l.length,mid=Math.floor((n-1)/2);hl(x,0,W,g.B,{});for(const a of [20,30,40,50,60,70,80])lb(x,a+(a===80?'歳':''),g.X(a+.5),H-12,{al:'center',z:13,w:400,c:'--sub'});
+   x.save();x.strokeStyle=css('--ink');x.lineWidth=2.5;x.beginPath();x.moveTo(p.x,44);x.lineTo(p.x,mc?g.B:g.B-(l.filter(d=>Math.floor(d.a)===Math.floor(med(l))).length+.3)*g.h);x.stroke();x.restore();const v=mc?avgOf(l):med(l);
+   lb(x,`${mc?'平均':'中央値'} ${fa(Math.round(v*10)/10)}`,p.x,22,{al:p.x<W*.3?'left':'center',z:sm?18:24,a:z});if(mc){const c=l.filter(d=>Math.abs(d.a-v)<=5).length;lb(x,`前後5歳に ${c}組`,p.x+5*g.u+8,40+(sm?22:26),{z:sm?16:20,c:'--k',a:z})}
+   else{lb(x,`若い側 ${l.filter(d=>d.a<v).length}組`,p.x-12,sm?64:70,{al:'right',z:sm?15:18,c:'--k',a:z});lb(x,`年上側 ${l.filter(d=>d.a>v).length}組`,p.x+12,sm?64:70,{z:sm?15:18,c:'--k',a:z})}},
+  (n,i)=>{const d=L[i][n];return d?`<b>${esc(TN(d.n))}</b><br>${1950+d.y}年 ${fa(d.a)}`:''});
+ scene('sD',(i,a)=>{$('yD').textContent=1950+Z[i][0]+'年';go(i,a)})}
+document.querySelectorAll('details.more').forEach(d=>d.addEventListener('toggle',()=>{sync();dispatchEvent(new Event('resize'))}));
+sync();document.fonts?.ready.then(sync);
+const redraw=()=>draws.forEach(f=>f());
+const mo=new MutationObserver(redraw);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',redraw);document.fonts?.ready.then(redraw);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({Y,lo,who,q:$('pq').value}));const back=d=>{if(d?.Y){Y=d.Y;if(d.lo){lo=d.lo;$('wr').value=lo;strip()}if(ACT[d.who]){who=d.who;pick()}$('pq').value=d.q||'';duo();lab()}};hot?.ready?hot.ready(back):back(hot?.data);
+}
+</script>
+</body></html>
