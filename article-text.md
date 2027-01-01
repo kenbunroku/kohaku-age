@@ -9,7 +9,8 @@
 > **冒頭の幕の注記**  
 > 幕の1枚が出演者1組、全48組。幕の長さ（丈）は年齢で、グループはメンバーの平均。触れると名前が表示される。  
 > データ収集、集計、文：Claude（2026年12月28日時点の発表による）  
-> この記事は[UMT株式会社](https://umt.jp/)のデータ可視化研究の一部として公開しています。
+> この記事は[UMT株式会社](https://umt.jp/)のデータ可視化研究の一部として公開しています。  
+> [そのほかの記事を見る](https://umt.jp/lab/)　[X](https://x.com/UMT_jp) | [Instagram](https://www.instagram.com/umt_viz/) | [Facebook](https://www.facebook.com/umtviz) | [YouTube](https://www.youtube.com/@umt_jp)
 
 ---
 
